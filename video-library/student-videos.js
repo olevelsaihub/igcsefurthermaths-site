@@ -5,11 +5,11 @@
   window.olvFurtherMathsVideosLoaded = true;
   const base = '/igcsefurthermaths/video-library/';
   const style = document.createElement('link');
-  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=d41fe7dec5'; document.head.append(style);
+  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=20261224f1'; document.head.append(style);
   const chapterPlayerReady = new Promise(resolve => {
     if (window.olvCreateChapterPlayer) { resolve(window.olvCreateChapterPlayer); return; }
     const script = document.createElement('script');
-    script.src = base + 'chapter-player.js?v=d41fe7dec5';
+    script.src = base + 'chapter-player.js?v=20261224f1';
     script.onload = () => resolve(window.olvCreateChapterPlayer);
     script.onerror = () => resolve(null);
     document.head.append(script);
@@ -19,8 +19,8 @@
   function loadGuidedPlayer() {
     guidedAssets ||= chapterPlayerReady.then(() => new Promise(resolve => {
       if (window.olvMountGuidedPlayer) { resolve(window.olvMountGuidedPlayer); return; }
-      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=d41fe7dec5'; document.head.append(css);
-      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=d41fe7dec5';
+      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=20261224f1'; document.head.append(css);
+      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=20261224f1';
       script.onload = () => resolve(window.olvMountGuidedPlayer); script.onerror = () => resolve(null); document.head.append(script);
     }));
     return guidedAssets;
