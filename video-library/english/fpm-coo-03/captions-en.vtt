@@ -1,58 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.055
-Idea. A skate ramp is steep or gentle. We measure steepness with the gradient: the change in y divided by the change in x. Up three, across four, is a gradient of three quarters.
+00:00:01.200 --> 00:00:15.387
+Think of a ramp outside a shop. Some ramps are gentle. Some are very steep. How can we measure how steep it is? That number is the gradient. In the exam, you write: gradient.
 
-00:00:13.640 --> 00:00:25.085
-A straight line is fixed by a gradient m and one point on it, x one, y one. Its equation is y minus y one equals m times, x minus x one.
+00:00:16.337 --> 00:00:28.422
+Gradient means how far you go up, for every step across. Up divided by across. In maths, up is the change in y, and across is the change in x.
 
-00:00:25.640 --> 00:00:37.207
-Questions often ask for the form a x plus b y plus c equals zero, with a, b and c whole numbers. So clear the fractions, then move every term to one side.
+00:00:29.372 --> 00:00:38.844
+Now, one straight line goes through two dots, and only one. Its equation is a rule that every point on the line obeys.
 
-00:00:37.760 --> 00:00:43.945
-So these questions give two points and ask for the equation of the line through them, often in that form.
+00:00:39.444 --> 00:00:47.148
+Here m is the gradient, and x one, y one is a point you know. So a gradient and one point are enough.
 
-00:00:45.080 --> 00:01:01.367
-Method. Step one: find the gradient, change in y over change in x. Use the same order of points on top and bottom. Step two: put the gradient and one point into y minus y one equals m, x minus x one.
+00:00:49.898 --> 00:00:59.728
+Copy these. Gradient equals y two minus y one, over x two minus x one. Keep the same order on top and bottom.
 
-00:01:01.920 --> 00:01:14.580
-Step three: multiply out, clear fractions and rearrange into the form asked. Step four: put the other point in to check it gives zero. The trap is the sign when a coordinate is negative.
+00:01:00.328 --> 00:01:12.437
+Then the line: y minus y one equals m times, x minus x one. And when the question says integers, that means whole numbers, with no fractions.
 
-00:01:15.680 --> 00:01:31.935
-Worked example. June twenty twenty three. A is minus six, eight. B is twelve, two. Find an equation of the line through A and B in the form a x plus b y plus c equals zero, with a, b and c whole numbers. Three marks.
+00:01:15.187 --> 00:01:18.589
+Step one. Find the gradient from the two points.
 
-00:01:32.520 --> 00:01:46.823
-Step one: the gradient. Y goes from eight to two, a change of minus six. X goes from minus six to twelve, a change of eighteen. So the gradient is minus six over eighteen, which is minus one third.
+00:01:19.189 --> 00:01:24.363
+Step two. Put the gradient, and one of the points, into the line formula.
 
-00:01:47.400 --> 00:01:57.959
-Step two: use point A. Y minus eight equals minus one third, times, x plus six. Notice that x minus minus six becomes x plus six.
+00:01:24.963 --> 00:01:30.816
+Step three. Multiply to remove fractions, and move everything into the form asked.
 
-00:01:58.520 --> 00:02:06.380
-Step three: multiply by three to clear the fraction. Three y minus twenty four equals minus x minus six.
+00:01:31.416 --> 00:01:37.339
+Step four. Check with the other point. If it fits, your line is right.
 
-00:02:06.960 --> 00:02:16.346
-Now move everything to one side: x plus three y minus eighteen equals zero. So a is one, b is three and c is minus eighteen.
+00:01:40.089 --> 00:01:49.333
+Exam trap! Do not turn the gradient upside down. It is change in y on top, not change in x.
 
-00:02:16.920 --> 00:02:29.523
-Check with B: twelve, plus three times two, minus eighteen, is zero. A tempting wrong route turns the gradient upside down, to minus three. That line misses B, so the check catches it.
+00:01:49.933 --> 00:02:00.690
+Second trap: minus numbers. Take away minus six is the same as add six. So x minus minus six becomes x plus six.
 
-00:02:30.080 --> 00:02:39.466
-So the line is x plus three y minus eighteen equals zero. This explanation is by olevels dot com, not an official mark scheme.
+00:02:03.440 --> 00:02:20.710
+A real exam question, June twenty twenty-three, Paper two. A is minus six, eight. B is twelve, two. Find an equation of the straight line passing through A and B, with integers. Three marks.
 
-00:02:40.600 --> 00:02:54.241
-Common mistake. A common mistake is mixing the order of the points. Two minus eight, over, minus six minus twelve, gives plus one third. The bottom must be twelve minus minus six. Keep the same order.
+00:02:21.660 --> 00:02:35.759
+Gradient first. Y goes from eight to two. X goes from minus six to twelve. So it is minus six over eighteen, which is minus one third. This earns the first M mark.
 
-00:02:55.360 --> 00:03:13.851
-Your turn. Now you try, from January twenty twenty two. A is minus seven, minus one. B is three, four. Find an equation of the line through A and B in the form a x plus b y plus c equals zero, with whole numbers. Write your answer, then choose Continue to Answer.
+00:02:36.359 --> 00:02:50.640
+Now use point A. Y minus eight equals minus one third, times, x plus six. Multiply by three. Three y minus twenty four equals minus x minus six.
 
-00:03:14.960 --> 00:03:23.715
-Answer. The gradient is four minus minus one, over, three minus minus seven. That is five over ten, which is one half.
+00:02:51.590 --> 00:02:57.801
+Move everything to one side. X plus three y minus eighteen equals zero.
 
-00:03:24.280 --> 00:03:38.589
-Use point A. Y plus one equals one half, times, x plus seven. Multiply by two: two y plus two equals x plus seven. Move to one side: x minus two y plus five equals zero.
+00:02:58.751 --> 00:03:04.472
+The mark scheme. Gradient, then the line, then the final equation.
 
-00:03:39.160 --> 00:03:52.352
-The most common wrong answer writes x minus seven instead of x plus seven. That line is x minus two y minus nine equals zero. Put A in, and you do not get zero, so the check shows the slip.
+00:03:05.072 --> 00:03:07.857
+Take a moment... and read the mark scheme.
 
-00:03:52.920 --> 00:03:59.648
-Remember: gradient with the same order, equation with one point, clear fractions, rearrange, and check.
+00:03:18.607 --> 00:03:34.051
+Your turn! January twenty twenty-two, Paper two R. A is minus seven, minus one. B is three, four. Find an equation of the line through A and B, with integers. Three marks.
+
+00:03:34.651 --> 00:03:38.898
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:44.648 --> 00:03:51.995
+Answer. The change in y is five. The change in x is ten. So the gradient is one half.
+
+00:03:52.595 --> 00:04:04.223
+Use point A. Y plus one equals one half, x plus seven. Multiply by two, and rearrange. X minus two y plus five equals zero.
+
+00:04:04.823 --> 00:04:12.331
+Remember. Gradient, one point, clear the fractions. Then check with the other point.

@@ -1,11 +1,26 @@
-Idea. A map says the chest is ten steps from the tree, along a straight path. There are two such places, one each side of the tree. A point on a line at a fixed distance from a given point works the same way. Distance comes from the distance formula, which uses squares. So square the given length. Six root five, squared, is thirty six times five, which is one hundred and eighty. The line gives one coordinate using the other, so the equation has one unknown. It is a quadratic, so it gives two points. A sign condition may pick just one. These questions give an unknown point, a line it lies on, and a length. They ask for the coordinates, often both pairs.
-
-Method. Step one: use the line or gradient to write one coordinate using the other. Step two: if the length is not given, find it first. Step three: use the distance formula, set it equal to the length squared, and solve. Step four: find both points, then use any sign condition. The traps are not squaring the length, and using the wrong line.
-
-Worked example. January twenty twenty. The line l one is y plus two x minus four equals zero, through P, a, six. The line l two is through P, perpendicular to l one. R, e, f, is on l two with P R equal to six root five. Find the two possible pairs. Eight marks. From part a, P is minus one, six. Line l one has gradient minus two, so l two has gradient one half. Through P, f is e plus thirteen over two. Step two: P R squared is one hundred and eighty. The change in x is e plus one. The change in y is e plus one over two. So e plus one squared, plus a quarter of it, equals one hundred and eighty. Step three: five quarters of e plus one squared is one hundred and eighty. So e plus one squared is one hundred and forty four, and e plus one is twelve or minus twelve. So e is eleven or minus thirteen. Step four: find f. When e is eleven, f is twelve. When e is minus thirteen, f is nought. A tempting wrong route is to use l one, because its equation is printed. But R is on l two, the perpendicular line. So the pairs are eleven, twelve, and minus thirteen, nought. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is not squaring a surd properly. Six root five, squared, is not thirty. It is thirty six times five, which is one hundred and eighty.
-
-Your turn. Now you try, from June twenty nineteen. A is minus one, three. B is five, six. P is three, five. C is m, n, with m positive, and C P is perpendicular to A B. The circle through A, P and C has radius five. Find m and n. Write your answer, then choose Continue to Answer.
-
-Answer. A B has gradient one half, so C P has gradient minus two, through P. That gives n equals minus two m plus eleven. The angle at P is ninety degrees, so A C is a diameter. The radius is five, so A C is ten. A C squared is one hundred, so m plus one squared, plus n minus three squared, equals one hundred. That gives m minus seven, times, m plus one, equals zero. M is positive, so m is seven, and n is minus three. The most common wrong answer takes five as the distance A C. But five is the radius, so A C is ten. Remember: use the line, square the length, solve, find both points, and use the sign condition.
+Your friend says: stand on this straight road, exactly ten steps from the shop. Where do you stand? You could go left, or right. There are two places.
+In maths, the road is a line, and the shop is a known point. The steps are a distance. In the exam, you write: distance.
+Distance comes from Pythagoras. Square the change in x, square the change in y, and add. That gives the distance squared.
+And squaring brings two answers. Three squared is nine. Minus three squared is nine too.
+Copy these. Distance squared equals the change in x squared, plus the change in y squared.
+To square a length with a root, square both parts. Six root five, squared, is thirty-six times five. That is one hundred and eighty.
+The line gives you a second equation. Solve them together. These are simultaneous equations.
+Step one. Use the line to write one letter using the other.
+Step two. Write the distance equation, with the length squared.
+Step three. Put the line into it, and solve the quadratic. A quadratic has a squared letter.
+Step four. Find both points. If the question gives a sign, keep only that one.
+Exam trap! Forgetting to square the length. Or squaring the root part wrongly.
+Second trap. Read the condition. If it says e is less than zero, only the negative one is left.
+A real exam question, January twenty twenty, Paper one R. L one is y plus two x minus four equals zero. L two goes through P and is perpendicular to it. R is e, f, on L two, and P R is six root five. Find the two possible pairs of values of e and f. Eight marks.
+First P. y is six, so a is minus one. The gradient of L one is minus two. So L two has gradient one half. That is two B marks.
+So on L two, f minus six equals half of e plus one. The distance equation is one hundred and eighty equals e plus one squared, plus f minus six squared.
+Put one into the other. Five quarters of e plus one squared is one hundred and eighty. So e plus one squared is one hundred and forty-four.
+So e plus one is plus or minus twelve. e is eleven and f is twelve, or e is minus thirteen and f is zero.
+The mark scheme. Eight marks.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-four, Paper one R. C is four, seven, from the earlier part. D is p, q, with p less than zero, on the line through C perpendicular to k. C D is eight root five. Find the coordinates of D. Six marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The gradient of k is one half, so the gradient of l is minus two. That gives q equals fifteen minus two p.
+Eight root five squared is three hundred and twenty. So four minus p squared, plus two p minus eight squared, equals that.
+That gives five lots of p minus four squared. So p minus four squared is sixty-four. p is minus four or twelve. p is negative, so D is minus four, twenty-three.
+Remember. Line, length squared, solve. Then keep the point that fits.

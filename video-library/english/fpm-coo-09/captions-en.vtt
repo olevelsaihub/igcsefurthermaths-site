@@ -1,61 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.029
-Idea. A football pitch is a hundred metres by sixty. Its area is the flat space inside it, in square metres. For a rectangle, that is length times width.
+00:00:01.200 --> 00:00:13.197
+Think of the floor of your room, covered with square tiles. The number of tiles is the area: the flat space inside a shape. In the exam, you write: area.
 
-00:00:11.600 --> 00:00:25.337
-Cut a rectangle along its diagonal and you get two triangles. So the area of a triangle is a half times base times height. The height must be perpendicular to the base. Perpendicular means at a right angle.
+00:00:14.147 --> 00:00:21.711
+Cut a rectangle from corner to corner. You get two equal triangles. So a triangle is half of base times height.
 
-00:00:25.920 --> 00:00:40.197
-A vertex is a corner. Each is given as an address, x across and y up. When no side is horizontal or vertical, use the shoelace method. Multiply across, subtract, add round the shape, then halve.
+00:00:22.311 --> 00:00:28.106
+The height must be perpendicular to the base. That means it meets the base at a square corner.
 
-00:00:40.760 --> 00:00:51.874
-This question gives you the vertices and asks for the area of a triangle or quadrilateral. A quadrilateral has four straight sides. Choose a method and work out the area.
+00:00:29.056 --> 00:00:41.712
+A kite has two lines across it, corner to corner. They are called diagonals. In a kite they cross at a square corner. So its area is half of one diagonal times the other.
 
-00:00:53.000 --> 00:01:06.242
-Method. Step one: list the corners in order round the shape. Step two: choose a method. A right angle or a horizontal side makes base times height easy. Otherwise use the shoelace method.
+00:00:44.462 --> 00:00:50.570
+Copy these. Triangle: half, times base, times perpendicular height.
 
-00:01:06.800 --> 00:01:13.120
-Step three: if you need a length, use the distance formula. Step four: calculate and give the area.
+00:00:51.170 --> 00:00:58.319
+Kite: half, times the product of the two diagonals. Product means multiply them.
 
-00:01:13.680 --> 00:01:19.461
-The trap is the half. Base times height gives the rectangle. A triangle needs half of it.
+00:00:58.919 --> 00:01:07.729
+For any other shape, there is the determinant method, often called the shoelace method. You list the corners in order, and cross multiply.
 
-00:01:20.600 --> 00:01:35.017
-Worked example. November twenty twenty. The points P, Q, R and S have coordinates four, seven; three, nought; ten, one; and eleven, eight. Find the area of the quadrilateral PQRS. Two marks.
+00:01:10.479 --> 00:01:13.875
+Step one. Sketch the points and join them in order.
 
-00:01:35.600 --> 00:01:43.450
-First, a quick picture. Go from P to Q to R to S and back to P. The corners are already in order round the shape.
+00:01:14.475 --> 00:01:19.672
+Step two. Look for a square corner, or diagonals that are perpendicular.
 
-00:01:44.000 --> 00:01:57.349
-Step two: no side is horizontal or vertical, so use the shoelace method. Four times nought, minus three times seven, is minus twenty one. Three times one, minus ten times nought, is three.
+00:01:20.272 --> 00:01:26.039
+Step three. Find the lengths you need with Pythagoras, then multiply and halve.
 
-00:01:57.920 --> 00:02:10.815
-Ten times eight, minus eleven times one, is sixty nine. Eleven times seven, minus four times eight, is forty five. The total is ninety six. Half of ninety six is forty eight.
+00:01:26.639 --> 00:01:31.561
+Step four. No square corner? Use the determinant method instead.
 
-00:02:11.400 --> 00:02:23.505
-A tempting wrong route is to multiply two sides, PQ times QR. Both are root fifty, so that gives fifty. But those sides are not at a right angle, so one is not the height.
+00:01:34.311 --> 00:01:41.719
+Exam trap! Forgetting the half. Base times height gives the whole rectangle, not the triangle.
 
-00:02:24.080 --> 00:02:34.991
-Here is a check. The diagonals PR and QS meet at right angles. PR is six root two, QS is eight root two. Half times those is forty eight again.
+00:01:42.319 --> 00:01:49.288
+Second trap. A slanted side is not the height. The height must be perpendicular.
 
-00:02:35.560 --> 00:02:44.444
-So the area of PQRS is forty eight square units. This explanation is by olevels dot com, not an official mark scheme.
+00:01:52.038 --> 00:02:10.229
+A real exam question, November twenty twenty, Paper one. P is four, seven. Q is three, zero. R is ten, one. S is eleven, eight. Find the area of the quadrilateral P Q R S. Two marks.
 
-00:02:45.560 --> 00:02:56.655
-Common mistake. A common mistake is the wrong order, so the lines cross. Using P, Q, S, R, the four terms add to zero. Always go round the shape.
+00:02:11.179 --> 00:02:23.198
+The diagonals P R and Q S are perpendicular, so use them. From four, seven to ten, one, the changes are six and six. So P R is six root two.
 
-00:02:57.760 --> 00:03:16.570
-Your turn. Now you try, from January twenty twenty two. A is one, seven. B is nine, three. The line l is the perpendicular bisector of AB, and crosses the x axis at C. Find the area of triangle ABC. Write your answer, then choose Continue to Answer.
+00:02:23.798 --> 00:02:31.393
+From three, zero to eleven, eight, the changes are eight and eight. So Q S is eight root two.
 
-00:03:17.680 --> 00:03:33.964
-Answer. A perpendicular bisector passes through the midpoint at a right angle. The midpoint of AB is five, five. The gradient of AB is minus a half, so the gradient of l is two. The line l is y equals two x minus five.
+00:02:31.993 --> 00:02:39.799
+Now half the product. Half of six root two times eight root two is forty-eight. That earns both marks.
 
-00:03:34.520 --> 00:03:48.509
-C is on the x axis, so y is nought, and x is two and a half. Shoelace gives minus sixty, minus seven and a half, and seventeen and a half. The total is minus fifty. Half its size is twenty five.
+00:02:40.749 --> 00:02:46.330
+The mark scheme. One method mark for using the kite, and one accuracy mark.
 
-00:03:49.080 --> 00:03:55.969
-The most common wrong answer leaves out the half and gives fifty. The triangle is half of that. Always halve.
+00:02:46.930 --> 00:02:49.714
+Take a moment... and read the mark scheme.
 
-00:03:56.520 --> 00:04:03.257
-Remember: list the corners in order, choose a method, calculate with the half, and give the area with its units.
+00:03:00.464 --> 00:03:23.297
+Your turn! June twenty twenty-four, Paper one R. From the earlier parts, A is minus four, three. C is four, seven. D is minus four, twenty-three. C D is perpendicular to the line through A and C. Find the area of triangle A C D. Two marks.
+
+00:03:23.897 --> 00:03:28.144
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:33.894 --> 00:03:42.174
+Answer. The angle at C is a square corner. A C has changes eight and four, so it is four root five.
+
+00:03:42.774 --> 00:03:50.473
+C D is given: eight root five. So the area is half of four root five times eight root five.
+
+00:03:51.073 --> 00:03:55.736
+Root five times root five is five. So the area is eighty.
+
+00:03:56.336 --> 00:04:02.539
+Remember. Find the square corner. Then multiply the two sides, and halve.

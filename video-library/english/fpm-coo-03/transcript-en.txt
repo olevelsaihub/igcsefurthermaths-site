@@ -1,11 +1,23 @@
-Idea. A skate ramp is steep or gentle. We measure steepness with the gradient: the change in y divided by the change in x. Up three, across four, is a gradient of three quarters. A straight line is fixed by a gradient m and one point on it, x one, y one. Its equation is y minus y one equals m times, x minus x one. Questions often ask for the form a x plus b y plus c equals zero, with a, b and c whole numbers. So clear the fractions, then move every term to one side. So these questions give two points and ask for the equation of the line through them, often in that form.
-
-Method. Step one: find the gradient, change in y over change in x. Use the same order of points on top and bottom. Step two: put the gradient and one point into y minus y one equals m, x minus x one. Step three: multiply out, clear fractions and rearrange into the form asked. Step four: put the other point in to check it gives zero. The trap is the sign when a coordinate is negative.
-
-Worked example. June twenty twenty three. A is minus six, eight. B is twelve, two. Find an equation of the line through A and B in the form a x plus b y plus c equals zero, with a, b and c whole numbers. Three marks. Step one: the gradient. Y goes from eight to two, a change of minus six. X goes from minus six to twelve, a change of eighteen. So the gradient is minus six over eighteen, which is minus one third. Step two: use point A. Y minus eight equals minus one third, times, x plus six. Notice that x minus minus six becomes x plus six. Step three: multiply by three to clear the fraction. Three y minus twenty four equals minus x minus six. Now move everything to one side: x plus three y minus eighteen equals zero. So a is one, b is three and c is minus eighteen. Check with B: twelve, plus three times two, minus eighteen, is zero. A tempting wrong route turns the gradient upside down, to minus three. That line misses B, so the check catches it. So the line is x plus three y minus eighteen equals zero. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is mixing the order of the points. Two minus eight, over, minus six minus twelve, gives plus one third. The bottom must be twelve minus minus six. Keep the same order.
-
-Your turn. Now you try, from January twenty twenty two. A is minus seven, minus one. B is three, four. Find an equation of the line through A and B in the form a x plus b y plus c equals zero, with whole numbers. Write your answer, then choose Continue to Answer.
-
-Answer. The gradient is four minus minus one, over, three minus minus seven. That is five over ten, which is one half. Use point A. Y plus one equals one half, times, x plus seven. Multiply by two: two y plus two equals x plus seven. Move to one side: x minus two y plus five equals zero. The most common wrong answer writes x minus seven instead of x plus seven. That line is x minus two y minus nine equals zero. Put A in, and you do not get zero, so the check shows the slip. Remember: gradient with the same order, equation with one point, clear fractions, rearrange, and check.
+Think of a ramp outside a shop. Some ramps are gentle. Some are very steep. How can we measure how steep it is? That number is the gradient. In the exam, you write: gradient.
+Gradient means how far you go up, for every step across. Up divided by across. In maths, up is the change in y, and across is the change in x.
+Now, one straight line goes through two dots, and only one. Its equation is a rule that every point on the line obeys.
+Here m is the gradient, and x one, y one is a point you know. So a gradient and one point are enough.
+Copy these. Gradient equals y two minus y one, over x two minus x one. Keep the same order on top and bottom.
+Then the line: y minus y one equals m times, x minus x one. And when the question says integers, that means whole numbers, with no fractions.
+Step one. Find the gradient from the two points.
+Step two. Put the gradient, and one of the points, into the line formula.
+Step three. Multiply to remove fractions, and move everything into the form asked.
+Step four. Check with the other point. If it fits, your line is right.
+Exam trap! Do not turn the gradient upside down. It is change in y on top, not change in x.
+Second trap: minus numbers. Take away minus six is the same as add six. So x minus minus six becomes x plus six.
+A real exam question, June twenty twenty-three, Paper two. A is minus six, eight. B is twelve, two. Find an equation of the straight line passing through A and B, with integers. Three marks.
+Gradient first. Y goes from eight to two. X goes from minus six to twelve. So it is minus six over eighteen, which is minus one third. This earns the first M mark.
+Now use point A. Y minus eight equals minus one third, times, x plus six. Multiply by three. Three y minus twenty four equals minus x minus six.
+Move everything to one side. X plus three y minus eighteen equals zero.
+The mark scheme. Gradient, then the line, then the final equation.
+Take a moment... and read the mark scheme.
+Your turn! January twenty twenty-two, Paper two R. A is minus seven, minus one. B is three, four. Find an equation of the line through A and B, with integers. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The change in y is five. The change in x is ten. So the gradient is one half.
+Use point A. Y plus one equals one half, x plus seven. Multiply by two, and rearrange. X minus two y plus five equals zero.
+Remember. Gradient, one point, clear the fractions. Then check with the other point.

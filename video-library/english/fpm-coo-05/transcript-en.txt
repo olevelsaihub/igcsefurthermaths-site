@@ -1,11 +1,25 @@
-Idea. Railway tracks never meet because they have the same steepness. Lines with the same gradient are parallel. A door meets its frame at a right angle. Lines at a right angle are perpendicular. For perpendicular lines, flip the gradient upside down and change its sign. That is the negative reciprocal. Two becomes minus one half. Multiply them to get minus one. Gradients come from two points, change in y over change in x, or from rearranging the equation to y equals m x plus c. These questions say show that two lines are perpendicular or parallel, or find an unknown so that they are. For an unknown, write the condition as an equation.
-
-Method. Step one: find each gradient. Step two: for a proof, compare them if parallel, or multiply them if perpendicular. For an unknown, write the condition as an equation and solve. Step three: solve any unknown. Step four: reject any root that breaks a condition, and write a conclusion. The trap is the sign: the perpendicular to two is minus one half, not one half.
-
-Worked example. November twenty twenty. P is four, seven. Q is three, nought. R is ten, one. S is eleven, eight. Show, by calculation, that the lines P R and Q S are perpendicular. Three marks. Step one: the gradient of P R. Y goes from seven to one, a change of minus six. X goes from four to ten, a change of six. So the gradient is minus six over six, which is minus one. Step two: the gradient of Q S. Y goes from nought to eight, a change of eight. X goes from three to eleven, a change of eight. So the gradient is eight over eight, which is one. Step three: multiply the gradients. Minus one times one is minus one. That is the test for perpendicular lines. Step four: the conclusion. Since the product of the gradients is minus one, P R and Q S are perpendicular. Without this sentence, the last mark is lost. A tempting wrong route is to say the gradients are equal in size, so the lines are parallel. That mixes up the tests. Parallel needs equal gradients. Perpendicular needs a product of minus one. So the lines P R and Q S are perpendicular. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is the sign. The perpendicular to a gradient of two is not one half. It is minus one half. Then the product is minus one.
-
-Your turn. Now you try, from November twenty twenty one. A is minus three, minus five. B is seven, five. C is p, one, where p is negative. A C and B C are perpendicular. Prove that p is minus five. Write your answer, then choose Continue to Answer.
-
-Answer. The gradient of A C is six over p plus three. The gradient of B C is minus four over p minus seven. Multiply them and set the product equal to minus one. So the brackets multiply to twenty four. Expand and tidy: p squared, minus four p, minus forty five, equals zero. Factorise: p minus nine, times, p plus five. So p is nine or minus five. The question says p is negative, so reject nine. The most common wrong answer keeps both roots, and loses the final mark. Remember: gradients, the test, solve, reject any root that breaks a condition, and conclude.
+Think of a railway track. The two rails run side by side and never meet. They have the same steepness. In maths, these are parallel lines. In the exam, you write: parallel.
+So parallel lines have equal gradients. Gradient means how far up, for every step across.
+Now look at the corner of your book. Two edges meet in a perfect square corner. Lines like that are perpendicular. In the exam, you write: perpendicular.
+For these lines, multiply the two gradients, and you always get minus one.
+So if one gradient is two, the other is minus one half. Flip it, then change the sign.
+Copy these. Parallel means the gradients are equal.
+Perpendicular means the product of the gradients is minus one. Product means the answer when you multiply.
+Step one. Find each gradient, change in y over change in x.
+Step two. To show parallel, compare them. To show perpendicular, multiply them.
+Step three. If there is a letter to find, turn the rule into an equation, and solve it.
+Step four. Finish with a sentence that says what you have shown.
+Exam trap! The perpendicular of two is not one half. You must also change the sign.
+Second trap. In a show question, numbers alone are not enough. Write the word at the end. So the lines are perpendicular.
+A real exam question, November twenty twenty, Paper one. P is four, seven. Q is three, zero. R is ten, one. S is eleven, eight. Show, by calculation, that the lines P R and Q S are perpendicular. Three marks.
+First P R. Y goes from seven to one. X goes from four to ten. So the gradient is minus six over six, which is minus one. That earns the M mark.
+Then Q S. Y goes from zero to eight. X goes from three to eleven. Eight over eight is one.
+Now multiply. Minus one times one is minus one, so the lines are perpendicular. That sentence earns the A mark.
+The mark scheme. Both gradients, then the product with a conclusion.
+Take a moment... and read the mark scheme.
+Your turn! January twenty twenty-two, Paper two R. A is minus seven, minus one. B is three, four. C is minus three, seven. D is three, p. C D is perpendicular to A B. Find the value of p. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The gradient of A B is five over ten, which is one half. So the gradient of C D must be minus two.
+The gradient of C D is p minus seven, over six. Set it equal to minus two. So p minus seven equals minus twelve.
+So p equals minus five.
+Remember. Parallel, equal gradients. Perpendicular, the product is minus one.

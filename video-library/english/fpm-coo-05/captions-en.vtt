@@ -1,58 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.243
-Idea. Railway tracks never meet because they have the same steepness. Lines with the same gradient are parallel. A door meets its frame at a right angle. Lines at a right angle are perpendicular.
+00:00:01.200 --> 00:00:14.940
+Think of a railway track. The two rails run side by side and never meet. They have the same steepness. In maths, these are parallel lines. In the exam, you write: parallel.
 
-00:00:13.800 --> 00:00:25.948
-For perpendicular lines, flip the gradient upside down and change its sign. That is the negative reciprocal. Two becomes minus one half. Multiply them to get minus one.
+00:00:15.540 --> 00:00:22.192
+So parallel lines have equal gradients. Gradient means how far up, for every step across.
 
-00:00:26.520 --> 00:00:35.499
-Gradients come from two points, change in y over change in x, or from rearranging the equation to y equals m x plus c.
+00:00:23.142 --> 00:00:35.210
+Now look at the corner of your book. Two edges meet in a perfect square corner. Lines like that are perpendicular. In the exam, you write: perpendicular.
 
-00:00:36.080 --> 00:00:46.692
-These questions say show that two lines are perpendicular or parallel, or find an unknown so that they are. For an unknown, write the condition as an equation.
+00:00:35.810 --> 00:00:41.273
+For these lines, multiply the two gradients, and you always get minus one.
 
-00:00:47.800 --> 00:01:01.031
-Method. Step one: find each gradient. Step two: for a proof, compare them if parallel, or multiply them if perpendicular. For an unknown, write the condition as an equation and solve.
+00:00:41.873 --> 00:00:48.608
+So if one gradient is two, the other is minus one half. Flip it, then change the sign.
 
-00:01:01.600 --> 00:01:14.669
-Step three: solve any unknown. Step four: reject any root that breaks a condition, and write a conclusion. The trap is the sign: the perpendicular to two is minus one half, not one half.
+00:00:51.358 --> 00:00:55.280
+Copy these. Parallel means the gradients are equal.
 
-00:01:15.800 --> 00:01:31.251
-Worked example. November twenty twenty. P is four, seven. Q is three, nought. R is ten, one. S is eleven, eight. Show, by calculation, that the lines P R and Q S are perpendicular. Three marks.
+00:00:55.880 --> 00:01:03.546
+Perpendicular means the product of the gradients is minus one. Product means the answer when you multiply.
 
-00:01:31.840 --> 00:01:45.641
-Step one: the gradient of P R. Y goes from seven to one, a change of minus six. X goes from four to ten, a change of six. So the gradient is minus six over six, which is minus one.
+00:01:06.296 --> 00:01:11.495
+Step one. Find each gradient, change in y over change in x.
 
-00:01:46.200 --> 00:01:58.610
-Step two: the gradient of Q S. Y goes from nought to eight, a change of eight. X goes from three to eleven, a change of eight. So the gradient is eight over eight, which is one.
+00:01:12.095 --> 00:01:18.578
+Step two. To show parallel, compare them. To show perpendicular, multiply them.
 
-00:01:59.160 --> 00:02:07.329
-Step three: multiply the gradients. Minus one times one is minus one. That is the test for perpendicular lines.
+00:01:19.178 --> 00:01:25.187
+Step three. If there is a letter to find, turn the rule into an equation, and solve it.
 
-00:02:07.880 --> 00:02:18.747
-Step four: the conclusion. Since the product of the gradients is minus one, P R and Q S are perpendicular. Without this sentence, the last mark is lost.
+00:01:25.787 --> 00:01:29.850
+Step four. Finish with a sentence that says what you have shown.
 
-00:02:19.320 --> 00:02:32.705
-A tempting wrong route is to say the gradients are equal in size, so the lines are parallel. That mixes up the tests. Parallel needs equal gradients. Perpendicular needs a product of minus one.
+00:01:32.600 --> 00:01:39.939
+Exam trap! The perpendicular of two is not one half. You must also change the sign.
 
-00:02:33.280 --> 00:02:42.015
-So the lines P R and Q S are perpendicular. This explanation is by olevels dot com, not an official mark scheme.
+00:01:40.539 --> 00:01:50.893
+Second trap. In a show question, numbers alone are not enough. Write the word at the end. So the lines are perpendicular.
 
-00:02:43.120 --> 00:02:53.914
-Common mistake. A common mistake is the sign. The perpendicular to a gradient of two is not one half. It is minus one half. Then the product is minus one.
+00:01:53.643 --> 00:02:13.794
+A real exam question, November twenty twenty, Paper one. P is four, seven. Q is three, zero. R is ten, one. S is eleven, eight. Show, by calculation, that the lines P R and Q S are perpendicular. Three marks.
 
-00:02:55.040 --> 00:03:13.275
-Your turn. Now you try, from November twenty twenty one. A is minus three, minus five. B is seven, five. C is p, one, where p is negative. A C and B C are perpendicular. Prove that p is minus five. Write your answer, then choose Continue to Answer.
+00:02:14.744 --> 00:02:26.959
+First P R. Y goes from seven to one. X goes from four to ten. So the gradient is minus six over six, which is minus one. That earns the M mark.
 
-00:03:14.400 --> 00:03:26.873
-Answer. The gradient of A C is six over p plus three. The gradient of B C is minus four over p minus seven. Multiply them and set the product equal to minus one.
+00:02:27.559 --> 00:02:35.221
+Then Q S. Y goes from zero to eight. X goes from three to eleven. Eight over eight is one.
 
-00:03:27.440 --> 00:03:39.890
-So the brackets multiply to twenty four. Expand and tidy: p squared, minus four p, minus forty five, equals zero. Factorise: p minus nine, times, p plus five.
+00:02:35.821 --> 00:02:44.874
+Now multiply. Minus one times one is minus one, so the lines are perpendicular. That sentence earns the A mark.
 
-00:03:40.440 --> 00:03:51.170
-So p is nine or minus five. The question says p is negative, so reject nine. The most common wrong answer keeps both roots, and loses the final mark.
+00:02:45.824 --> 00:02:50.557
+The mark scheme. Both gradients, then the product with a conclusion.
 
-00:03:51.720 --> 00:03:57.874
-Remember: gradients, the test, solve, reject any root that breaks a condition, and conclude.
+00:02:51.157 --> 00:02:53.942
+Take a moment... and read the mark scheme.
+
+00:03:04.692 --> 00:03:25.717
+Your turn! January twenty twenty-two, Paper two R. A is minus seven, minus one. B is three, four. C is minus three, seven. D is three, p. C D is perpendicular to A B. Find the value of p. Three marks.
+
+00:03:26.317 --> 00:03:30.564
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:36.314 --> 00:03:45.233
+Answer. The gradient of A B is five over ten, which is one half. So the gradient of C D must be minus two.
+
+00:03:45.833 --> 00:03:55.843
+The gradient of C D is p minus seven, over six. Set it equal to minus two. So p minus seven equals minus twelve.
+
+00:03:56.443 --> 00:03:58.666
+So p equals minus five.
+
+00:03:59.266 --> 00:04:06.799
+Remember. Parallel, equal gradients. Perpendicular, the product is minus one.

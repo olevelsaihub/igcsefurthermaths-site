@@ -1,11 +1,24 @@
-Idea. On a street grid, a friend walks three blocks east and four blocks north. The straight path is five blocks, by Pythagoras. The length between two points on a graph is found the same way. The distance formula is the square root of: change in x squared, plus change in y squared. A change is the second value minus the first. Exact means we leave the answer as a surd, not a decimal. A surd is a square root that is not a whole number. To simplify, take out the largest square number: root twenty is root four times root five, which is two root five. These questions ask for an exact length, or to show a triangle is isosceles. The length is a tool. Always finish by saying what the lengths prove.
-
-Method. Step one: write the two points and find the change in x and the change in y. Take care with negatives: three minus minus four is seven. Step two: square each, add, and take the square root. Step three: simplify the surd with the largest square factor. Step four: if lengths are compared, use them and write a conclusion. The trap is squaring only one change.
-
-Worked example. June twenty nineteen. A is two, six. B is six, eight. C is four, two. Find the exact length of A B, B C and A C. Four marks. A B: the change in x is six minus two, which is four. The change in y is eight minus six, which is two. So A B is the square root of sixteen plus four, which is root twenty. Root twenty is not simplest. Twenty is four times five, and four is a square. So A B is two root five. B C: the change in x is four minus six, which is minus two. The change in y is two minus eight, which is minus six. Squares are positive: four plus thirty six is forty. Root forty is two root ten. A C: the changes are two and minus four. Four plus sixteen is twenty. So A C is also two root five. Notice A B and A C are equal. A tempting wrong route is to use the calculator and write four point four seven. The question says exact, so a decimal loses the accuracy mark. Leave it as two root five. So A B is two root five, B C is two root ten, and A C is two root five. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to write the root of sixteen plus four as four plus two. It is root twenty, not six. You cannot take the root of each part.
-
-Your turn. Now you try, from June twenty twenty five. A is three, two. B is eight, three. C is four, seven. Show that A B C is an isosceles triangle. Write your answer, then choose Continue to Answer.
-
-Answer. A B: changes five and one, so root twenty five plus one, which is root twenty six. A C: changes one and five, so root one plus twenty five, also root twenty six. A B and A C are both root twenty six, so they are equal. Two sides are equal, so the triangle is isosceles. That sentence is the conclusion the mark needs. The most common wrong answer checks only A B and B C. B C is root thirty two, so the student wrongly says not isosceles. Check every pair of sides. Remember: changes in x and y, square, add, root, simplify, then use the lengths and conclude.
+Walking to the bazaar, you go four blocks across. Then two blocks up. But a bird can fly straight there. How long is that straight path?
+The two walks and the straight path make a triangle with a square corner. So we use Pythagoras. Square each walk, then add them. In the exam, you write: use Pythagoras with a plus sign.
+Four squared plus two squared is twenty. The path is the square root of twenty. A square root that is not a whole number is a surd.
+Twenty is four times five, and the square root of four is two. So the square root of twenty equals two root five. That is the exact length, with no decimals.
+Copy these. The length is the square root of: the change in x squared, plus the change in y squared.
+The scheme says: use Pythagoras with a plus sign. And there is one accuracy mark for each correct length.
+Step one. Find the change in x, and the change in y. Change means take away.
+Step two. Square both changes, add them, and take the square root.
+Step three. Make the surd as simple as you can.
+Step four. If the question asks you to show something, use your lengths and write the ending in words.
+Exam trap! The question says exact. A student types root twenty into the calculator and writes four point four seven. That decimal is not exact.
+The scheme says: if all three lengths are decimals, correct to at least three significant figures, the last accuracy mark is lost.
+And never split a square root. The square root of sixteen plus four is not four plus two. Add first, then take the root.
+A real exam question, June twenty nineteen, Paper two. The point A has coordinates two, six. B has coordinates six, eight. C has coordinates four, two. Find the exact length of A B, B C and A C. Four marks.
+Start with A B. The change in x is six take away two, which is four. The change in y is eight take away six, which is two. This substitution earns the M mark. So A B is two root five.
+Now B C. The changes are minus two and minus six. A minus number squared is positive. Four plus thirty six is forty, so B C is two root ten.
+Last, A C. The changes are two and minus four. Four plus sixteen is twenty, so A C is two root five as well.
+The mark scheme. One method mark, then an accuracy mark per length.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. A is three, two. B is eight, three. C is four, seven. Show that A B C is an isosceles triangle. Isosceles means two equal sides. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. For A B, the changes are five and one, so A B is root twenty six. For A C, the changes are one and five. That is root twenty six too.
+Now write the ending. A B equals A C, hence isosceles. Without that ending, you lose the accuracy mark.
+Remember. Change in x, change in y, square, add, root. Keep it exact, and finish with your conclusion.

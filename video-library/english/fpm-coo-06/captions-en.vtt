@@ -1,58 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.329
-Idea. A road crosses a railway at right angles. The road is perpendicular to the railway. A perpendicular gradient is the negative reciprocal: flip it, and change the sign.
+00:00:01.200 --> 00:00:12.288
+Think of a small street that leaves the main road at a perfect square corner. The street is perpendicular to the road. In the exam, you write: perpendicular.
 
-00:00:12.880 --> 00:00:23.930
-A perpendicular bisector cuts a line segment in half, at a right angle. So it passes through the midpoint, and its gradient is the negative reciprocal of the segment's gradient.
+00:00:13.238 --> 00:00:21.433
+A line needs two things before you can write its rule. A steepness, called the gradient, and one point that it goes through.
 
-00:00:24.480 --> 00:00:36.339
-Any line needs a gradient and a point. For a perpendicular line, the gradient comes from the perpendicular rule. The point is given, or is the midpoint, or comes from a ratio.
+00:00:22.033 --> 00:00:27.807
+For a perpendicular line, take the old gradient, flip it upside down, and change the sign.
 
-00:00:36.920 --> 00:00:46.199
-These questions say a line is perpendicular to another and passes through a point. Often the equation is printed, so you must reach it exactly.
+00:00:28.757 --> 00:00:41.729
+One more word. A bisector cuts something into two equal halves, like cutting one roti down the middle. A perpendicular bisector cuts a line in half, at a square corner.
 
-00:00:47.320 --> 00:00:58.581
-Method. Step one: find the gradient of the given line or segment. Step two: take the negative reciprocal. Step three: find the point the new line goes through.
+00:00:44.479 --> 00:00:49.372
+Copy these. The perpendicular gradient is minus one over m.
 
-00:00:59.160 --> 00:01:13.697
-Step four: put the gradient and the point into y minus y one equals m, x minus x one. Clear fractions and rearrange to the form asked. The trap is using the wrong point, or the wrong gradient.
+00:00:49.972 --> 00:01:00.348
+A perpendicular bisector goes through the midpoint. The midpoint is the halfway point: add the two x numbers and halve, then do the same for y.
 
-00:01:14.800 --> 00:01:35.931
-Worked example. January twenty twenty two. L one is y minus two x minus six equals zero. The point P, two, a, lies on L one. L two is perpendicular to L one and goes through P. Show that an equation of L two is x plus two y minus twenty two equals zero. Four marks.
+00:01:03.098 --> 00:01:06.643
+Step one. Find the gradient of the line you are given.
 
-00:01:36.520 --> 00:01:45.323
-First, the point P. Put x equals two into L one: a minus four minus six equals zero. So a is ten, and P is two, ten.
+00:01:07.243 --> 00:01:10.641
+Step two. Flip it, and change the sign.
 
-00:01:45.880 --> 00:01:56.215
-Now the gradient. Rearrange L one to y equals two x plus six. Its gradient is two. The perpendicular gradient is minus one half.
+00:01:11.241 --> 00:01:18.188
+Step three. Find the point the new line goes through. It may be given, or it may be the midpoint.
 
-00:01:56.800 --> 00:02:06.035
-Now the equation. Y minus ten equals minus one half, times, x minus two. This line goes through P with the right gradient.
+00:01:18.788 --> 00:01:24.407
+Step four. Put them into the line formula, and rearrange into the form asked.
 
-00:02:06.600 --> 00:02:20.241
-Multiply by two to clear the fraction: two y minus twenty equals minus x plus two. Move everything to one side: x plus two y minus twenty two equals zero. That is the printed equation.
+00:01:27.157 --> 00:01:38.825
+Exam trap! Doing only half the job. For two, just flipping gives one half. That is wrong. You need minus one half.
 
-00:02:20.800 --> 00:02:31.691
-A tempting wrong route is to use the reciprocal only, one half. Then the line is x minus two y plus eighteen equals zero, which is not the printed equation.
+00:01:39.425 --> 00:01:46.865
+Second trap. For a perpendicular bisector, do not use an end of the line. Use the middle.
 
-00:02:32.280 --> 00:02:43.767
-So an equation of L two is x plus two y minus twenty two equals zero, as required. This explanation is by olevels dot com, not an official mark scheme.
+00:01:49.615 --> 00:02:15.513
+A real exam question, January twenty twenty-two, Paper one. L one is y minus two x minus six equals zero. P is two, a, and lies on it. L two is perpendicular to L one and passes through P. Show that an equation of L two is x plus two y minus twenty-two equals zero. Four marks.
 
-00:02:44.880 --> 00:02:57.712
-Common mistake. A common mistake is doing half the rule. Some students only change the sign, or only flip. The perpendicular gradient to two is minus one half. Both steps are needed.
+00:02:16.463 --> 00:02:31.781
+First find P. Put x equals two. a minus four minus six is zero, so a is ten. Now rearrange L one. y equals two x plus six, so its gradient is two.
 
-00:02:58.840 --> 00:03:19.900
-Your turn. Now you try, from January twenty twenty three. The line l has gradient minus one twelfth and passes through A, three, ten. The line k is perpendicular to l and passes through A. Find an equation for k in the form y equals m x plus c. Write your answer, then choose Continue to Answer.
+00:02:32.381 --> 00:02:43.429
+So the gradient of L two is minus one half. That is the B mark. Then y minus ten equals minus one half, times, x minus two.
 
-00:03:21.000 --> 00:03:33.704
-Answer. The gradient of l is minus one twelfth. Flip it to get minus twelve, then change the sign, to get plus twelve. So the gradient of k is twelve. The point A is three, ten.
+00:02:44.379 --> 00:02:53.981
+Multiply by two. Two y minus twenty equals minus x plus two. Move everything to one side, and you reach the printed line.
 
-00:03:34.280 --> 00:03:50.654
-Use y minus ten equals twelve, times, x minus three. Multiply out: y minus ten equals twelve x minus thirty six. So y equals twelve x minus twenty six. Check A: twelve times three, minus twenty six, is ten.
+00:02:54.931 --> 00:03:01.082
+The mark scheme. One mark for the gradient, then the line, then the exact printed answer.
 
-00:03:51.240 --> 00:04:00.081
-The most common wrong answer only changes the sign, using one twelfth. That line is not perpendicular. Flip and change the sign.
+00:03:01.682 --> 00:03:04.467
+Take a moment... and read the mark scheme.
 
-00:04:00.640 --> 00:04:06.531
-Remember: gradient, negative reciprocal, a point, then the equation in the form asked.
+00:03:15.217 --> 00:03:31.524
+Your turn! January twenty twenty-two, Paper one R. A is one, seven. B is nine, three. The line l is the perpendicular bisector of A B. Find an equation of l. Five marks.
+
+00:03:32.124 --> 00:03:36.371
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:42.121 --> 00:03:46.062
+Answer. The midpoint of A B is five, five.
+
+00:03:46.662 --> 00:03:54.600
+The gradient of A B is minus four over eight, which is minus one half. So the gradient of l is two.
+
+00:03:55.200 --> 00:04:03.372
+So y minus five equals two times x minus five. That gives y equals two x minus five.
+
+00:04:03.972 --> 00:04:11.859
+Remember. Flip, change the sign, pick the right point. Then give the form they asked for.

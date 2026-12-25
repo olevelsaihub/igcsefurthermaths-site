@@ -1,61 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.442
-Idea. Walk over a hill. At the very top, for a moment, the path is level. It is not going up or down. On a curve, a point like that is called a stationary point, and the gradient there is zero.
+00:00:01.200 --> 00:00:11.285
+Riding a bike over a small hill, you go up, then down. But at the very top, what happens? For a moment, the road is flat.
 
-00:00:14.000 --> 00:00:25.444
-The gradient is d y by d x. So to find stationary points, set d y by d x equal to nought and solve for x. Then put each x into the curve to get y.
+00:00:12.235 --> 00:00:21.642
+A flat spot on a curve is a stationary point. Stationary means not moving up or down. The gradient, or steepness, is zero there.
 
-00:00:26.000 --> 00:00:36.090
-For a fraction, there is a shortcut. A fraction equals zero only when its top is zero. So after the quotient rule, set the numerator equal to nought.
+00:00:22.242 --> 00:00:33.528
+We write the gradient as d y by d x. It comes from differentiating. In the exam, you write: d y by d x equals zero.
 
-00:00:36.640 --> 00:00:46.251
-So these questions say use calculus to find the stationary points. Give the full coordinates, both x and y, for every stationary point.
+00:00:34.478 --> 00:00:47.325
+Try y equals x squared minus four x. The gradient is two x minus four. It is zero when x equals two. Put two back into the curve, and y is minus four.
 
-00:00:47.360 --> 00:01:00.421
-Method. Step one: differentiate. Step two: set d y by d x to nought. For a fraction, set only the numerator to nought, because a fraction is zero only when its top is zero.
+00:00:50.075 --> 00:00:55.613
+Copy these. A stationary point is where d y by d x equals zero.
 
-00:01:01.000 --> 00:01:08.866
-Step three: solve for every x. A square gives two answers, plus and minus. Missing one root loses a whole point.
+00:00:56.213 --> 00:01:03.305
+For a fraction, the top must equal zero. A fraction is zero only when its numerator is zero.
 
-00:01:09.440 --> 00:01:16.895
-Step four: put each x into the original curve for y. Never into d y by d x, which just gives nought again.
+00:01:03.905 --> 00:01:10.552
+Coordinates means both numbers, x and y. The question asks for the coordinates, so give both.
 
-00:01:18.000 --> 00:01:31.545
-Worked example. A real question from June twenty twenty one. The curve is y equals x over x squared plus four. Using calculus, find the coordinates of the stationary points. Five marks.
+00:01:13.302 --> 00:01:16.050
+Step one. Differentiate the curve.
 
-00:01:32.120 --> 00:01:44.557
-Step one: differentiate with the quotient rule. u is x, with derivative one. v is x squared plus four, with derivative two x. The top simplifies to four minus x squared.
+00:01:16.650 --> 00:01:21.229
+Step two. Set d y by d x equal to zero.
 
-00:01:45.120 --> 00:01:55.829
-Step two: set d y by d x to nought. A fraction is zero when its top is zero, so four minus x squared equals nought. The bottom is never zero.
+00:01:21.829 --> 00:01:26.096
+Step three. Solve, and keep every answer for x.
 
-00:01:56.400 --> 00:02:07.609
-Step three: x squared equals four gives x equals plus or minus two. A tempting wrong route is to take only x equals two. That misses a whole stationary point.
+00:01:26.696 --> 00:01:31.474
+Step four. Put each x into the curve itself, to get y.
 
-00:02:08.160 --> 00:02:19.313
-Step four: put each x into the curve. At x equals two, y is two over eight, a quarter. At x equals minus two, y is minus two over eight, minus a quarter.
+00:01:34.224 --> 00:01:47.412
+Exam trap! x squared equals four has two answers. x equals two, or x equals minus two. Miss one, and you lose a whole point.
 
-00:02:19.880 --> 00:02:28.903
-Here is the curve with both points. The top is at two, a quarter. The bottom is at minus two, minus a quarter. This matches the working.
+00:01:48.012 --> 00:01:56.709
+Trap two. For y, never use d y by d x, because that just gives zero again. Use the curve.
 
-00:02:29.480 --> 00:02:40.775
-The exam answer: the stationary points are two, a quarter and minus two, minus a quarter. This explanation is by olevels dot com, not an official mark scheme.
+00:01:59.459 --> 00:02:15.423
+A real exam question, June twenty twenty-one, Paper one. The curve C is y equals x over x squared plus four. Using calculus, find the coordinates of the stationary points on C. Five marks.
 
-00:02:41.880 --> 00:02:52.459
-Common mistake. A common mistake is putting the x values into d y by d x to find y. That just gives nought. The y value comes from the curve.
+00:02:16.373 --> 00:02:27.529
+A fraction, so use the quotient rule. The bottom times one, minus x times two x, all over the bottom squared. This earns the M mark.
 
-00:02:53.560 --> 00:03:10.977
-Your turn. Now you try, from November twenty twenty. The curve is y equals x cubed minus three x squared minus twenty four x plus six. Use calculus to find the coordinates of each stationary point. Write your answer, then choose Continue to Answer.
+00:02:28.129 --> 00:02:32.845
+The top tidies to four minus x squared. That is the A mark.
 
-00:03:12.080 --> 00:03:27.330
-Answer. Differentiate: three x squared minus six x minus twenty four. Set it to nought and take out the common factor three: x squared minus two x minus eight. That factorises to x minus four, times x plus two.
+00:02:33.445 --> 00:02:43.941
+Now d y by d x equals zero, so the top is zero. Four minus x squared equals zero. So x equals two, or minus two.
 
-00:03:27.880 --> 00:03:42.187
-Put each x into the curve. At four: sixty four, minus forty eight, minus ninety six, plus six, is minus seventy four. At minus two: minus eight, minus twelve, plus forty eight, plus six, is thirty four.
+00:02:44.891 --> 00:02:55.388
+Put each x into the curve. At two, y is two over eight, which is one quarter. At minus two, y is minus one quarter.
 
-00:03:42.760 --> 00:03:54.811
-The most common wrong answer puts the x values into d y by d x, which gives nought, or stops at the x values. Both lose the y marks. Always write full coordinates.
+00:02:56.338 --> 00:03:03.307
+The mark scheme. Method, accuracy, then method for zero, then one mark for each point.
 
-00:03:55.400 --> 00:04:01.222
-Remember: differentiate, set to zero, solve for every root, then find y from the curve.
+00:03:03.907 --> 00:03:06.691
+Take a moment... and read the mark scheme.
+
+00:03:17.441 --> 00:03:35.400
+Your turn! November twenty twenty, Paper one R. y equals x cubed, minus three x squared, minus twenty-four x, plus six. Use calculus to find the coordinates of each of the stationary points on C. Four marks.
+
+00:03:36.000 --> 00:03:40.247
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:45.997 --> 00:03:54.710
+Answer. Differentiate: three x squared, minus six x, minus twenty-four. Set it equal to zero.
+
+00:03:55.310 --> 00:04:08.043
+Divide by three, then factorise, which means write it as two brackets. x plus two, times x minus four, equals zero. So x is minus two or four.
+
+00:04:08.643 --> 00:04:16.967
+Put them into the curve. At minus two, y is thirty-four. At four, y is minus seventy-four.
+
+00:04:17.917 --> 00:04:26.199
+Remember. Differentiate, set equal to zero, and solve. Then find every y from the curve.

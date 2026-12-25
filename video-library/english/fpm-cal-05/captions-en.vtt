@@ -1,61 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.171
-Idea. A ball hits a flat wall at a right angle. On a curve, the line that touches it at a point is the tangent. The line at ninety degrees to it, through the same point, is the normal.
+00:00:01.200 --> 00:00:09.230
+Drop a ball straight down on the top of a round stone. It bounces straight back up. Which line does it travel along?
 
-00:00:12.760 --> 00:00:24.301
-Perpendicular lines have gradients that multiply to minus one. So the normal gradient is the negative reciprocal of the tangent gradient: flip it and change the sign.
+00:00:10.180 --> 00:00:18.736
+The line that just touches the curve is the tangent. The line at ninety degrees to it, a square corner, is the normal.
 
-00:00:24.880 --> 00:00:38.809
-Then use y minus y one equals m times x minus x one with the normal gradient. Integer form, a x plus b y plus c equals nought, means clear the fractions by multiplying through.
+00:00:19.686 --> 00:00:31.201
+Their gradients are linked. Turn the tangent gradient upside down, and change its sign. In the exam, you write: gradient of normal equals minus one over m.
 
-00:00:39.360 --> 00:00:47.295
-These questions ask for the equation of a normal, often in integer form. It all starts from the curve's gradient at the point.
+00:00:31.801 --> 00:00:40.105
+So a tangent gradient of two gives a normal gradient of minus one half. Gradient means how steep a line is.
 
-00:00:48.400 --> 00:00:59.041
-Method. Step one: find the point on the curve. Step two: differentiate and put in x to get the tangent gradient m. The normal is built from this number.
+00:00:42.855 --> 00:00:48.297
+Copy these. The gradient of normal is minus one over the gradient of the tangent.
 
-00:00:59.600 --> 00:01:06.551
-Step three: take the negative reciprocal. The trap is using m itself, or forgetting the minus sign.
+00:00:48.897 --> 00:00:54.164
+The equation of the normal uses the same straight line formula, with the normal gradient.
 
-00:01:07.120 --> 00:01:18.531
-Step four: write y minus y one equals the normal gradient times x minus x one. Then rearrange to the form asked, clearing fractions for integers.
+00:00:54.764 --> 00:01:00.729
+Integers means whole numbers. If the question asks for integers, clear all the fractions.
 
-00:01:19.640 --> 00:01:35.297
-Worked example. A real question from June twenty twenty one. Find an equation of the normal to the curve y equals x cubed minus two x, all times e to the one minus x, at the point one, minus one. Five marks.
+00:01:03.479 --> 00:01:06.456
+Step one. Find the point on the curve.
 
-00:01:35.880 --> 00:01:45.525
-Step one: check the point. At x equals one, x cubed minus two x is minus one, and e to the nought is one. So y is minus one.
+00:01:07.056 --> 00:01:12.470
+Step two. Differentiate, and put x in. That is m for the tangent.
 
-00:01:46.080 --> 00:01:58.942
-Step two: product rule. u is x cubed minus two x, with derivative three x squared minus two. v is e to the one minus x, with derivative minus e to the one minus x.
+00:01:13.070 --> 00:01:16.230
+Step three. Flip it, and change the sign.
 
-00:01:59.520 --> 00:02:09.684
-Put in x equals one. The first part is one times one. The second part is minus, minus one, times one. So the tangent gradient is two.
+00:01:16.830 --> 00:01:21.160
+Step four. Write the line, then put it in the form asked.
 
-00:02:10.240 --> 00:02:20.970
-Now the normal. Take the negative reciprocal of two, which is minus a half. A tempting wrong route is to use two as it is. That is the tangent, not the normal.
+00:01:23.910 --> 00:01:34.541
+Exam trap! Do not stop at the tangent gradient. If m is two, the normal is not two, and not plus one half.
 
-00:02:21.520 --> 00:02:28.197
-Write the line through one, minus one. y plus one equals minus a half times x minus one.
+00:01:35.141 --> 00:01:41.645
+It is minus one half. Check: two times minus one half is minus one.
 
-00:02:28.760 --> 00:02:41.985
-Multiply by two. Two y plus two equals minus x plus one. So x plus two y plus one equals nought. This explanation is by olevels dot com, not an official mark scheme.
+00:01:44.395 --> 00:02:01.952
+A real exam question, June twenty twenty-one, Paper one. y equals, x cubed minus two x, times e to the one minus x. Find an equation of the normal to the curve at the point one, minus one. Five marks.
 
-00:02:43.120 --> 00:02:53.583
-Common mistake. A common mistake is using the tangent gradient for the normal, or the reciprocal without the minus sign. Neither line is perpendicular.
+00:02:02.902 --> 00:02:12.571
+Two things are multiplied, so use the product rule. Each part takes a turn to be differentiated. Then we add. This earns the first marks.
 
-00:02:54.720 --> 00:03:12.405
-Your turn. Now you try, from June twenty nineteen. f of x is e to the three x times root one plus two x. Part a gives the derivative. In part b, find the normal at x equals nought, in integer form. Write your answer, then choose Continue to Answer.
+00:02:13.171 --> 00:02:22.014
+Put in x equals one. e to the nought is one. We get one plus one, so the gradient of the tangent is two.
 
-00:03:13.520 --> 00:03:25.652
-Answer. At x equals nought, f is e to the nought times root one, which is one. So the point is nought, one. The derivative is two times one times two, over one, which is four.
+00:02:22.614 --> 00:02:27.825
+Flip and change the sign. The gradient of the normal is minus one half.
 
-00:03:26.240 --> 00:03:41.299
-The normal gradient is minus one quarter. The line is y minus one equals minus a quarter times x. Multiply by four: four y minus four equals minus x. So x plus four y minus four equals nought.
+00:02:28.775 --> 00:02:38.419
+Now the line, through one, minus one. y plus one equals minus a half, times x minus one. That earns the last two marks.
 
-00:03:41.880 --> 00:03:50.249
-The most common wrong answer uses the tangent gradient, four, as it is. That is the tangent, so the normal marks are lost.
+00:02:39.369 --> 00:02:46.323
+The mark scheme. Differentiate, put x in, turn the gradient, then write the line.
 
-00:03:50.800 --> 00:03:56.661
-Remember: point, tangent gradient, negative reciprocal, then the line in the form asked.
+00:02:46.923 --> 00:02:49.708
+Take a moment... and read the mark scheme.
+
+00:03:00.458 --> 00:03:17.774
+Your turn! January twenty twenty-two, Paper two R. y equals four root x, and A is nine, twelve. The normal to C at A meets the x-axis at N. Find the coordinates of N. Four marks.
+
+00:03:18.374 --> 00:03:22.621
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:28.371 --> 00:03:35.489
+Answer. d y by d x is two over root x. At nine, that is two thirds.
+
+00:03:36.089 --> 00:03:39.533
+So the gradient of the normal is minus three over two.
+
+00:03:40.133 --> 00:03:45.888
+The line is y minus twelve equals minus three over two, times x minus nine.
+
+00:03:46.488 --> 00:03:53.434
+On the x-axis, y is zero. So x is seventeen, and N is seventeen, zero.
+
+00:03:54.384 --> 00:04:01.996
+Remember. Tangent gradient first. Then flip it, change the sign, and write the line.
