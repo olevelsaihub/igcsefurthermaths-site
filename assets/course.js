@@ -70,7 +70,7 @@ try{
 (() => {
   if (!document.querySelector('script[data-olv-english-videos]')) {
     const script = document.createElement('script');
-    script.src = '/igcsefurthermaths/video-library/student-videos.js?v=20261224f1';
+    script.src = '/igcsefurthermaths/video-library/student-videos.js?v=20261225k1';
     script.dataset.olvEnglishVideos = 'true';
     document.head.append(script);
   }
