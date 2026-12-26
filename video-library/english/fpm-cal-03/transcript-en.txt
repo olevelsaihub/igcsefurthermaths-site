@@ -1,11 +1,27 @@
-Idea. In a car, speed is the rate of change of distance, and acceleration is the rate of change of speed. In maths, differentiating twice gives the second derivative, d two y by d x squared. Some functions link to their own derivatives. Take y equals sine two x. Its derivative is two cosine two x. Differentiate again: minus four sine two x. That is minus four y. In an exam the relation is printed. Show that means every step must be on the page: differentiate twice, substitute, and collect until you reach exactly the printed result.
-
-Method. Step one: find d y by d x with the product rule and take out the common factor. Step two: differentiate again. A tidy first derivative makes the second easier. Step three: substitute into the left side. Step four: collect the sine and cosine coefficients. They must give exactly the printed result. The trap: in the second derivative, differentiate the factor and the bracket, not only the bracket.
-
-Worked example. A real question from January twenty twenty. Given y equals e to the three x times sine two x, show that d two y by d x squared, minus six d y by d x, plus thirteen y, equals nought. Eight marks. First derivative, by the product rule. Three e to the three x sine two x, plus e to the three x times two cosine two x. Take out e to the three x. Differentiate again. Three e to the three x times the bracket, plus e to the three x times the bracket's derivative: six cosine two x minus four sine two x. Collect inside the bracket. Sine terms: nine minus four is five. Cosine terms: six plus six is twelve. Now substitute into the left side. The second derivative, minus six times the first derivative, plus thirteen times y. Collect. Sine: five minus eighteen plus thirteen is nought. Cosine: twelve minus twelve is nought. So the whole expression is nought, as required. A tempting wrong route is to differentiate only the bracket. That misses the first product term, so the sines and cosines would not cancel. So the left side equals nought, as required. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is the sign of the derivative of e to the minus t. It is minus e to the minus t, not plus.
-
-Your turn. Now you try, from November twenty twenty. Given x equals e to the minus t sine two t, show that d two x by d t squared, plus two d x by d t, plus five x, equals nought. Write your answer, then choose Continue to Answer.
-
-Answer. Product rule, then factorise. Differentiate again: minus e to the minus t times the bracket, plus e to the minus t times the bracket's derivative. Substitute. Cosine: minus four plus four is nought. Sine: minus three, minus two, plus five is nought. So the expression is nought, as required. The most common wrong answer uses plus e to the minus t for the derivative. The cosine terms then add to eight, not nought, and the proof fails. Remember: differentiate twice, factorising each time, substitute all three terms, then collect sines and cosines to reach the printed result.
+On a motorbike, the meter shows how fast your distance changes. That is speed. But how fast does the speed itself change?
+In maths, the first change is d y by d x. Change it again, and you get d two y by d x squared. That is the second derivative.
+Some exam equations join three things: y, its first derivative, and its second derivative. Like three friends who must add up to nought.
+Show that means the answer is already printed. You must write every step until you reach it.
+Copy these. The product rule, for two things multiplied.
+For sine two x, the derivative is two cosine two x. For cosine two x, it is minus two sine two x.
+And e to the three x gives back itself, times three.
+Step one. Differentiate once, with the product rule. Then take out the e part.
+Step two. Differentiate again. Collect the sine terms and the cosine terms.
+Step three. Substitute all three into the left side of the equation.
+Step four. Add up the sines, add up the cosines, and write equals nought.
+Exam trap! The second time, a student differentiates only the bracket. But e to the three x is still multiplying it. Use the product rule again.
+And for e to the minus t, the derivative has a minus sign. Lose it, and the proof fails.
+A real exam question, January twenty twenty, Paper two. Given that y equals e to the three x sine two x, show that the equation on the card is true. Eight marks.
+First derivative. Differentiate e to the three x, keep the sine. Then keep e, differentiate the sine. Now take out e to the three x.
+Differentiate again, with the product rule. Three times the whole thing, then the bracket's own derivative.
+Collect. Nine sines take away four sines is five. Six cosines add six cosines is twelve.
+Now substitute into the left side: the second derivative, minus six times the first, plus thirteen y.
+Sines: five, take away eighteen, add thirteen, is nought. Cosines: twelve take away twelve is nought. So the left side equals nought.
+The mark scheme. Marks for both derivatives, then for substituting, simplifying, and a clean ending.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty, Paper two R. x equals e to the minus t, sine two t. Show that the equation on the card is true. Eight marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The first derivative is e to the minus t, times: two cosine two t, minus sine two t.
+Differentiate again with the product rule, and collect. You get e to the minus t, times: minus four cosine, minus three sine.
+Substitute all three. Cosines: minus four, add four, is nought. Sines: minus three, minus two, add five, is nought.
+Remember. Differentiate twice, substitute, collect. And write the printed ending.

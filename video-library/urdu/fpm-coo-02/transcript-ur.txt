@@ -1,11 +1,21 @@
-Idea۔ School trip پر teacher کہتا ہے کہ آپ museum کے راستے کا تین over پانچ حصہ طے کر چکے ہیں۔ جو point line کو fixed ratio میں بانٹے وہ بھی اسی طرح کام کرتا ہے۔ Ratio دو حصوں کا موازنہ ہے۔ Midpoint ایک to ایک کا case ہے۔ اس کے coordinates دونوں x values اور دونوں y values کے averages ہیں۔ Ratio m to n کے لیے، point، A سے B کی طرف m over m plus n کا راستہ ہے۔ Ratio میں A کے ساتھ والا number، A سے parts کی تعداد ہے۔ ان سوالوں میں ratio یا لفظ midpoint دیا ہوتا ہے، اور point کے coordinates پوچھے جاتے ہیں۔ کبھی الٹا چل کر end point نکالنا ہوتا ہے۔
-
-Method۔ Step ایک: ratio کی ترتیب دیکھیں۔ A C to C B برابر تین to دو میں، تین A کے ساتھ ہے۔ Total پانچ parts ہیں۔ Step دو: A سے B تک change in x اور change in y نکالیں۔ Step تین: A میں ہر change کا تین over پانچ حصہ add کریں۔ Step چار: missing end point کے لیے الٹا چلیں۔ Trap یہ ہے کہ ratio الٹی رکھ دی جائے۔
-
-Worked Example۔ جون دو ہزار چوبیس۔ ایک line A، minus دو، دو، اور B، تین، بارہ سے گزرتی ہے۔ Point C، p، q، اس line پر ہے اور A C to C B برابر تین to دو ہے۔ p اور q نکالیں۔ دو marks۔ Step ایک: ratio تین to دو ہے، تو پانچ parts ہیں۔ A C ان میں سے تین ہے۔ تو C، A سے B کی طرف تین over پانچ راستے پر ہے۔ Step دو: A سے B تک change in x، تین minus minus دو، یعنی پانچ ہے۔ Change in y، بارہ minus دو، یعنی دس ہے۔ Step تین: p برابر minus دو، plus پانچ کا تین over پانچ۔ پانچ کا تین over پانچ تین ہے۔ تو p برابر ایک۔ پھر q برابر دو، plus دس کا تین over پانچ۔ دس کا تین over پانچ چھ ہے۔ تو q برابر آٹھ۔ C، point ایک، آٹھ ہے۔ Formula سے check کریں: دو ضرب minus دو، plus تین ضرب تین، over پانچ، ایک ہے۔ دو ضرب دو، plus تین ضرب بارہ، over پانچ، آٹھ ہے۔ غلط راستہ دو over پانچ لیتا ہے، جس سے غلط point صفر، چھ آتا ہے۔ تو p برابر ایک اور q برابر آٹھ۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے: غلط number سے divide کرنا۔ تین to دو سے fraction تین over پانچ بنتا ہے، تین over دو نہیں۔ پانچ، تین plus دو ہے، پوری line۔
-
-Your Turn۔ اب آپ کریں، جون دو ہزار اکیس سے۔ A ہے minus چار، minus دس۔ B ہے تین، گیارہ۔ P، A B پر ہے اور A P to P B برابر تین to چار ہے۔ P نکالیں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ تین plus چار برابر سات parts، تو P تین over سات راستے پر ہے۔ Change in x، تین minus minus چار، یعنی سات ہے۔ Change in y، گیارہ minus minus دس، یعنی اکیس ہے۔ سات کا تین over سات تین ہے، تو x برابر minus چار plus تین، یعنی minus ایک۔ اکیس کا تین over سات نو ہے، تو y برابر minus دس plus نو، یعنی minus ایک۔ P ہے minus ایک، minus ایک۔ سب سے عام غلط جواب چار over سات لیتا ہے، جس سے صفر، دو آتا ہے۔ A P تین والا حصہ ہے، جو A کے ساتھ ہے، تو fraction تین over سات ہے۔ یاد رکھیں: total parts، changes نکالیں، اور پہلے point میں صحیح fraction add کریں۔
+Home سے school تک کی road سوچیں۔ بالکل halfway پر ایک shop ہے۔ وہ halfway جگہ midpoint ہے۔ Exam میں آپ write کریں: midpoint of A B.
+اسے find کرنے کے لیے دونوں x numbers لیں، add کریں، اور halve کریں۔ پھر same کام دونوں y numbers کے ساتھ کریں۔ بس یہ بیچ کا point ہے۔
+لیکن shop ضروری نہیں کہ halfway ہو۔ Ratio دو parts کو compare کرتا ہے۔ Three to two یعنی three برابر steps، اور پھر two اور۔ So point three fifths راستے پر ہے، three halves نہیں۔
+یہ لکھ لیں۔ For A P to P B equals m to n، آپ n کو A کے number سے multiply کریں، اور m کو B کے number سے۔ دونوں add کریں، پھر m plus n سے divide کریں۔
+اور circle کا ایک fact۔ اگر circle کے اندر angle ninety degrees ہو، تو سامنے والی side diameter ہے، so centre اس side کا midpoint ہے۔
+Step one۔ Ratio کا order check کریں۔ پہلا number پہلے letter کے ساتھ والے part کا ہوتا ہے۔
+Step two۔ دونوں numbers add کریں، تاکہ total parts ملیں۔
+Step three۔ x اور y میں change نکالیں، اور ہر change کا صحیح fraction پہلے point میں add کریں۔
+Step four۔ End point ڈھونڈنا ہے؟ یہی formula letters کے ساتھ لکھیں، اور solve کریں۔
+Exam trap! Three to two میں two سے dividing غلط ہے۔ Divide کریں five سے، یعنی پوری line سے۔
+Second trap۔ جو line right angles پر crosses کرتی ہے، وہ perpendicular bisector تب ہی ہے جب midpoint سے بھی گزرے۔ اگر midpoint الگ ہو، تو write کریں: so not perpendicular bisector of A B.
+ایک real exam question، June twenty twenty-four، Paper one۔ Line گزرتی ہے A سے، minus two, two، اور B سے، three, twelve۔ Point C, p, q اس line پر ہے، اور A C to C B equals three to two۔ Find the value of p and the value of q. Two marks.
+Five parts ہیں، اور A C ان میں سے three ہے۔ So A سے three fifths راستہ چلیں۔ x میں change، five ہے۔ Minus two plus three fifths of five، تو p equals one۔
+اب y۔ یہاں change، twelve minus two، یعنی ten ہے۔ Two plus three fifths of ten، تو q equals eight۔
+یہ رہی mark scheme۔ p کا ایک B mark، اور q کا ایک B mark۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-one، Paper two۔ A ہے minus four, minus ten۔ B ہے three, eleven۔ P اس line پر ہے، اور A P to P B equals three to four۔ Find the coordinates of P. Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Seven parts ہیں۔ For x، four times minus four، plus three times three، سب over seven۔ That is minus one.
+For y، four times minus ten، plus three times eleven، over seven۔ Minus one دوبارہ۔ So P is minus one, minus one.
+یاد رکھیں۔ پہلے Total parts، پھر پہلے point سے صحیح fraction۔ اور midpoint تو بس one to one ہے۔

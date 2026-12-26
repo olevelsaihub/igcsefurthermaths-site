@@ -1,11 +1,25 @@
-Idea۔ ایک balloon میں ہوا بھریں۔ اندر کی ہوا، یعنی volume، بڑھتی ہے۔ اس کی skin، یعنی surface area، بھی بڑھتی ہے۔ دونوں ایک ہی چیز پر منحصر ہیں: balloon کا size۔ یہ shared size ایک bridge ہے۔ ایک rate سے ہم معلوم کرتے ہیں کہ size کتنی تیزی سے بڑھتا ہے، پھر اس سے دوسری rate نکالتے ہیں۔ ایک cube لیں جس کا edge x ہے۔ اس کے چھ square faces ہیں، اس لیے surface area A، چھ x squared ہے۔ Volume V، x cubed ہے۔ دو links ہیں۔ دی گئی rate سے d x by d t ملتا ہے۔ پھر d V by d t برابر d V by d x ضرب d x by d t۔ ان سوالوں میں ایک quantity کی rate دی ہوتی ہے، اور اسی object کی کسی دوسری quantity کی rate ایک instant پر پوچھی جاتی ہے۔
-
-Method۔ Step ایک: دونوں quantities کو ایک ہی letter میں لکھیں۔ Step دو: ہر ایک کو اسی letter کے respect میں differentiate کریں۔ ہر derivative ایک link ہے۔ Step تین: دی گئی rate سے letter کی rate نکالیں۔ Step چار: مطلوبہ quantity کی derivative سے multiply کریں، اس instant پر۔ Trap یہ ہے کہ given rate اور wanted rate آپس میں مل جائیں۔ شروع کرنے سے پہلے انہیں label کریں۔
-
-Worked Example۔ جنوری دو ہزار تیئیس۔ ایک cube کا edge x ہے۔ اس کا surface area، صفر اعشاریہ چار پانچ square centimetres per second سے بڑھ رہا ہے۔ جب surface area تین سو چوراسی ہو، تو volume کے بڑھنے کی rate نکالیں۔ سات marks۔ Step ایک: دونوں formulas اور دونوں derivatives۔ A برابر چھ x squared، تو d A by d x برابر بارہ x۔ V برابر x cubed، تو d V by d x برابر تین x squared۔ Step دو: x نکالیں۔ تین سو چوراسی کو x نہ لیں، کیونکہ وہ area ہے۔ چھ x squared برابر تین سو چوراسی، تو x برابر آٹھ۔ Step تین: پہلا link۔ d x by d t برابر صفر اعشاریہ چار پانچ over بارہ ضرب آٹھ، یعنی صفر اعشاریہ صفر صفر چار چھ آٹھ سات پانچ۔ Step چار: دوسرا link۔ تین x squared برابر ایک سو بانوے۔ اسے صفر اعشاریہ صفر صفر چار چھ آٹھ سات پانچ سے multiply کریں تو صفر اعشاریہ نو ملتا ہے۔ تو volume، صفر اعشاریہ نو cubic centimetres per second سے بڑھ رہا ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے: پہلا link الٹا کر دیا جائے۔ x کی rate، given rate تقسیم d A by d x ہے۔ الٹا divide کریں تو بہت بڑا غلط number آتا ہے۔
-
-Your Turn۔ اب آپ کریں، جنوری دو ہزار بیس سے۔ ایک sphere کا volume، چالیس cubic centimetres per second سے بڑھ رہا ہے۔ جب radius چار centimetres ہو، تو surface area کے بڑھنے کی rate نکالیں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ V برابر چار over تین pi r cubed، تو d V by d r برابر چار pi r squared۔ S برابر چار pi r squared، تو d S by d r برابر آٹھ pi r۔ r برابر چار پر یہ چونسٹھ pi اور بتیس pi ہیں۔ پہلا link: چالیس برابر چونسٹھ pi ضرب d r by d t، تو d r by d t برابر پانچ over آٹھ pi۔ دوسرا link: بتیس pi ضرب پانچ over آٹھ pi۔ pi cancel ہو جاتا ہے، اور بیس بچتا ہے۔ عام غلط جواب میں درمیان کا link چھوڑ کر چالیس کو d S by d r سے multiply کر دیتے ہیں۔ rates مل جاتی ہیں، اس لیے marks ضائع ہوتے ہیں۔ یاد رکھیں: same letter، دونوں کو differentiate کریں، letter کی rate نکالیں، پھر wanted derivative سے multiply کریں۔
+ایک balloon پھلائیں۔ اندر کی ہوا، یعنی volume، بڑھتی ہے۔ Rubber کی skin، یعنی surface area، بھی بڑھتا ہے۔
+دونوں ایک چیز پر depend کرتے ہیں: balloon کتنا بڑا ہے۔ وہ size دونوں کے بیچ bridge ہے۔
+تو آپ two steps میں چلتے ہیں۔ First، دی ہوئی rate سے نکالیں کہ size کتنی تیزی سے بڑھتا ہے۔ Then اسے use کر کے other rate نکالیں۔
+Exam میں آپ write کریں: d V by d t equals d V by d x, times d x by d A, times d A by d t.
+یہ لکھ لیں۔ Edge x والے cube کے six square faces ہیں۔ تو surface area six x squared ہے، اور volume x cubed۔
+اب sphere۔ اس کا volume، four thirds pi r cubed ہے۔ اس کا surface area، four pi r squared ہے۔
+Step one۔ دونوں quantities ایک ہی letter میں لکھیں۔
+Step two۔ ہر ایک کو اسی letter کے حساب سے differentiate کریں۔
+Step three۔ دی ہوئی rate سے نکالیں کہ وہ letter کتنی تیزی سے بدلتا ہے۔
+Step four۔ جو quantity چاہیے، اس کے derivative سے multiply کریں، اُسی لمحے پر۔
+Exam trap! Surface area three hundred and eighty four ہے۔ Student puts کرتا ہے x equals یہی number۔ وہ area ہے، edge not۔
+اور پہلی link کو upside down نہ کریں۔ x کی rate، دی ہوئی rate divided by d A by d x ہے۔
+ایک real exam question، January twenty twenty-three، Paper two۔ ایک cube کے edges x ہیں۔ Its surface area is increasing at nought point four five. Find the rate of increase of the volume, when the surface area is three hundred and eighty four. Seven marks.
+دی ہوئی rate لکھیں۔ پھر both derivatives: volume کے لیے three x squared، اور area کے لیے twelve x۔
+اب اُس لمحے کا edge۔ Six x squared equals three hundred and eighty four، تو x is eight۔
+اب chain جوڑیں۔ d V by d t، three x squared، times one over twelve x، times nought point four five ہے۔
+eight ڈالیں۔ Volume، nought point nine cubic centimetres per second سے بڑھ رہا ہے۔
+یہ رہی mark scheme۔ Rate اور derivatives کے three marks، x کا one، chain کے two، اور answer کا one۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty، Paper two۔ ایک sphere کا volume forty cubic centimetres per second سے بڑھ رہا ہے۔ Find the rate of increase of the surface area when the radius is four. Nine marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ volume کو differentiate کریں: four pi r squared۔ area کو differentiate کریں: eight pi r۔
+اب chain بنائیں۔ Area کی rate، eight pi r، times one over four pi r squared، times forty ہے۔
+اب r equals four put کریں۔ Eighty divided by four، twenty ہے۔
+یاد رکھیں۔ Same letter، دونوں کو differentiate کریں، پھر chain۔ Number سب سے آخر میں ڈالیں۔

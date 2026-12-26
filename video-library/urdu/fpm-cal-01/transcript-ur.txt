@@ -1,11 +1,25 @@
-Idea۔ bicycle پر pedal، gear کو گھماتا ہے اور gear، wheel کو۔ ہر pedal turn پر gear کے دو turns، ہر gear turn پر wheel کے تین turns، یعنی ہر pedal turn پر wheel کے چھ turns۔ Rates multiply ہوتی ہیں۔ Derivative، یعنی d y by d x، وہ rate ہے جس سے x بدلنے پر y بدلتا ہے۔ function of a function میں ایک function دوسرے کے اندر ہوتا ہے، جیسے e to the power دو x۔ Chain rule: outside کو differentiate کریں، پھر inside کی derivative سے multiply کریں۔ Product وہ ہے جس میں دو functions multiply ہوں۔ ایک rectangle سوچیں جس کے sides u اور v ہیں۔ اس کا area u ضرب v ہے۔ دونوں sides بدل سکتے ہیں، اس لیے دونوں area بدلتے ہیں۔ Product rule یہ ہے: پہلا function ضرب دوسرے کی derivative، plus دوسرا function ضرب پہلے کی derivative۔ دونوں terms ضرور لکھیں۔ سوال میں differentiate، find d y by d x، یا show that آتا ہے۔ rule پہچانیں، استعمال کریں، پھر common factor باہر نکالیں۔
-
-Method۔ Step ایک: دیکھیں کہ product ہے، function of a function ہے، یا دونوں۔ غلط rule سے ہر mark ضائع ہوتا ہے۔ Step دو: u، v اور دونوں derivatives لکھیں۔ اس سے inside factor چھوٹنے کی classic غلطی سے بچتے ہیں۔ Step تین: ان pieces کو product rule میں رکھیں، اور دونوں terms لکھیں۔ Step چار: common factor باہر نکالیں۔ accuracy mark اسی simplified form کا ہے۔
-
-Worked Example۔ ایک real question، جون دو ہزار انیس۔ y برابر، چار x minus تین، times e to the power دو x، تو d y by d x نکالیں۔ تین marks۔ bracket ضرب e to the power دو x، product ہے، اور exponential کے اندر inside ہے، اس لیے chain rule بھی چاہیے۔ u کو چار x minus تین، اور v کو e to the power دو x لیں۔ ہر ایک کو الگ differentiate کریں۔ u کی derivative چار ہے۔ v کے لیے chain rule سے دو e to the power دو x ملتا ہے۔ اضافی دو، inside سے آیا ہے۔ Product rule۔ u ضرب d v by d x، یعنی چار x minus تین، ضرب دو e to the power دو x۔ Plus v ضرب d u by d x، یعنی چار e to the power دو x۔ e to the power دو x باہر نکالیں۔ bracket میں: دو ضرب چار x minus تین، plus چار۔ یہ آٹھ x minus دو ہے۔ ایک tempting غلط طریقہ: ہر factor کو differentiate کر کے multiply کرنا، جس سے آٹھ e to the power دو x ملتا ہے۔ یہ product rule کو نظرانداز کرتا ہے۔ x برابر صفر پر صحیح value minus دو ہے۔ Exam answer یہ ہے: d y by d x برابر، آٹھ x minus دو، ضرب e to the power دو x۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ inside کا factor چھوڑ دیا جائے۔ e to the power تین x squared میں inside کی derivative چھ x ہے، اس لیے چھ x سے multiply کرنا ضروری ہے۔
-
-Your Turn۔ اب آپ کریں، نومبر دو ہزار بیس سے۔ چھ e to the power تین x squared، times cosine دو x کو differentiate کریں۔ دونوں factors میں chain rule چاہیے۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ u کو چھ e to the power تین x squared لیں۔ اس کی derivative چھتیس x e to the power تین x squared ہے، کیونکہ inside سے چھ x آتا ہے۔ v کو cosine دو x لیں، اس کی derivative minus دو sine دو x ہے۔ Product rule، پھر بارہ e to the power تین x squared باہر نکالیں۔ جواب ہے: بارہ e to the power تین x squared، times، تین x cosine دو x minus sine دو x۔ ایک عام غلط جواب میں تین e to the power تین x squared آتا ہے، جس میں چھ x ضائع ہو گیا۔ یہ inside کو تین x سمجھتا ہے، اس لیے accuracy marks جاتے ہیں۔ یاد رکھیں: rule پہچانیں، pieces لکھیں، u ضرب d v by d x plus v ضرب d u by d x استعمال کریں، پھر common factor باہر نکالیں۔
+ایک bicycle سوچیں۔ Pedal، gear کو گھماتا ہے، اور gear، wheel کو۔ ہر pedal turn پر two gear turns، ہر gear turn پر three wheel turns۔ تو six wheel turns۔ Rates multiply ہوتے ہیں۔
+Differentiate یعنی: x بدلے تو y کتنا تیز بدلتا ہے۔ اسے d y by d x کہتے ہیں۔ Exam میں آپ write کریں: d y by d x.
+کبھی ایک چیز twoسری کے inside ہوتی ہے، جیسے e to the two x۔ Two x inside ہے۔ اس کے لیے chain rule: outside کو differentiate کریں، پھر inside کے derivative سے multiply کریں۔
+Product یعنی two چیزیں multiply۔ ایک rectangle سوچیں، sides u اور v۔ دونوں sides grow کر سکتی ہیں، تو دونوں area بدلتی ہیں۔
+یہی product rule ہے۔ u times the derivative of v, plus v times the derivative of u۔
+یہ لکھ لیں۔ The product rule میں two terms ہونے چاہییں، added۔
+e to the k x کا derivative، k times e to the k x۔ Sine k x دیتا ہے k cosine k x۔ Cosine k x دیتا ہے minus k sine k x۔
+Step one۔ پہچانیں: product، یا کچھ inside، یا دونوں۔
+Step two۔ u اور v لکھیں، اور دونوں کو differentiate کریں۔ Inside ہو تو chain rule۔
+Step three۔ Product rule میں ڈالیں، دونوں terms کے ساتھ۔
+Step four۔ Tidy کریں۔ Form given ہو، تو common factor باہر نکالیں۔
+Exam trap! صرف ہر part differentiate کر کے multiply نہ کریں۔ two terms چاہییں، added۔
+Second trap۔ inside بھولنا۔ e to the two x gives two e to the two x، صرف e to the two x نہیں۔
+ایک real exam question، June twenty nineteen، Paper two۔ Given that y equals, bracket, four x minus three, times e to the two x, find d y by d x. Three marks.
+یہ product ہے۔ u ہے four x minus three۔ Derivative، four۔ v ہے e to the two x۔ Chain rule دیتا ہے two e to the two x۔
+Put کریں۔ v times four, plus u times two e to the two x۔ یہ M mark ہے، اور ہر correct term ایک A mark۔
+چاہیں تو tidy کریں۔ e to the two x باہر نکالیں۔ Eight x minus two بچتا ہے۔
+یہ رہی mark scheme۔ Two terms added، اور simplify کرنا ضروری نہیں۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty، Paper one۔ Differentiate, with respect to x, six e to the three x squared, times cosine two x. Three marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ u ہے six e to the three x squared۔ Inside، three x squared، six x دیتا ہے۔ تو derivative، thirty-six x e to the three x squared۔
+v ہے cosine two x۔ Derivative، minus two sine two x۔
+Put کریں دونوں terms ساتھ۔ Thirty-six x e to the three x squared, cosine two x, minus twelve e to the three x squared, sine two x۔
+یاد رکھیں۔ Two terms، added۔ اور inside کبھی نہ بھولیں۔

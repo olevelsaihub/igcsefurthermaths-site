@@ -1,61 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.049
-Take sixty. If you know five is a factor, divide to get twelve. Then twelve is three times four. So sixty is five times three times four.
+00:00:01.200 --> 00:00:12.481
+A box of toys is packed inside a bigger box. To see every toy, you open one box, then the next. Can we unpack an expression too?
 
-00:00:13.600 --> 00:00:25.813
-Algebra works the same way. A cubic is an expression with x cubed as its highest power. If x minus a is a factor, then the cubic equals x minus a, times a quadratic.
+00:00:13.431 --> 00:00:23.801
+A cubic is an expression whose biggest power is x cubed. Factorise means write it as brackets multiplied together.
 
-00:00:26.400 --> 00:00:38.292
-To find the quadratic, compare coefficients. Write it with unknowns, such as six x squared plus b x plus c. Expand, and match the terms with the cubic.
+00:00:24.401 --> 00:00:33.042
+If you know one bracket, divide it out. What is left is a quadratic, with x squared as its biggest power.
 
-00:00:38.880 --> 00:00:55.476
-These questions say: hence factorise completely, or solve. Hence means use the result you have just found. A linear factor is a bracket with x to the power one. Solving means each factor set to zero.
+00:00:33.642 --> 00:00:38.911
+Then unpack the quadratic into two more brackets. Three brackets for a cubic.
 
-00:00:56.600 --> 00:01:08.087
-Step one: write the known factor. Step two: find the quadratic by comparing coefficients or dividing. Check it by expanding.
+00:00:41.661 --> 00:00:49.607
+Copy these. Divide by the known factor to get a three term quadratic. Quotient means the answer of a division.
 
-00:01:08.640 --> 00:01:21.237
-Step three: factorise the quadratic. Use the formula if it will not factorise. Step four: write f of x as a product of all the factors, or set each factor to zero.
+00:00:50.207 --> 00:00:56.878
+Then factorise it. Examiners shorten three term quadratic to three T Q.
 
-00:01:21.800 --> 00:01:32.285
-Step five: list every root, including the known one. The trap is signs. The bracket three x plus one gives x equals minus a third.
+00:00:57.478 --> 00:01:01.933
+The last mark needs all three linear factors, written together in one line.
 
-00:01:33.400 --> 00:01:51.196
-January twenty twenty. Solve six x cubed, minus thirty one x squared, plus twenty five x, plus twelve, equals zero. From part a, x minus four is a factor. Show clear algebraic working. Four marks.
+00:01:04.683 --> 00:01:11.006
+Step one. Write the known bracket times x squared, plus b x, plus c.
 
-00:01:51.760 --> 00:02:01.968
-Write the cubic as x minus four, times six x squared plus b x plus c. Compare the constants: minus four c equals twelve, so c is minus three.
+00:01:11.606 --> 00:01:17.184
+Step two. Match the numbers on both sides to find b and c.
 
-00:02:02.520 --> 00:02:14.682
-Compare the x squared terms: b minus twenty four equals minus thirty one, so b is minus seven. Check the x terms: minus three plus twenty eight is twenty five. Correct.
+00:01:17.784 --> 00:01:21.020
+Step three. Factorise the quadratic.
 
-00:02:15.240 --> 00:02:23.837
-Step three: factorise the quadratic. Six x squared minus seven x minus three is three x plus one, times two x minus three.
+00:01:21.620 --> 00:01:26.398
+Step four. If it says solve, make each bracket zero.
 
-00:02:24.400 --> 00:02:32.486
-Step four: set each factor to zero. x is four, x is minus one third, and x is three over two.
+00:01:29.148 --> 00:01:39.561
+Exam trap! Factorise and solve are different. Factorise ends with brackets. Solve ends with values of x.
 
-00:02:33.040 --> 00:02:44.838
-A tempting wrong route is x equals one third from three x plus one. Test it: f of one third is a hundred and fifty four over nine, not zero. The root is minus one third.
+00:01:40.161 --> 00:01:48.157
+And watch the signs. The bracket x plus two gives x equals minus two, not plus two.
 
-00:02:45.400 --> 00:02:52.813
-So x is four, minus one third, or three over two. This explanation is by olevels dot com, not an official mark scheme.
+00:01:50.907 --> 00:02:16.742
+A real exam question, January twenty twenty-three, Paper one. f of x equals x cubed plus p x squared plus q x plus six. x minus one is a factor. Part a gives p equals minus two and q equals minus five. Hence solve f of x equals zero. Three marks.
 
-00:02:53.920 --> 00:03:05.178
-A common mistake is to leave out the known root. After finding minus one third and three over two, the root four from the factor x minus four must be listed too.
+00:02:17.692 --> 00:02:30.713
+Take out x minus one. The constant gives c equals minus six. The x squared terms give b minus one equals minus two, so b is minus one.
 
-00:03:06.280 --> 00:03:25.361
-Now you try, from November twenty twenty four. Four x minus one is a factor of f of x. Find the exact roots. Exact means keep square roots, with no rounded decimals. Write your answer, then choose Continue to Answer.
+00:02:31.313 --> 00:02:38.410
+So the quadratic is x squared minus x minus six. That is the first method mark.
 
-00:03:26.480 --> 00:03:46.063
-Write f of x as four x minus one, times sixteen x squared plus b x plus c. The constant: minus c equals three, so c is minus three. The x squared terms: four b minus sixteen equals minus sixty four, so b is minus twelve. Check: the x terms cancel.
+00:02:39.360 --> 00:02:47.350
+Two numbers that multiply to minus six and add to minus one are two and minus three.
 
-00:03:46.640 --> 00:04:04.484
-This quadratic does not factorise, so use the formula. The discriminant is one hundred and forty four plus one hundred and ninety two, which is three hundred and thirty six, or sixteen times twenty one. So x is three plus or minus root twenty one, over eight. The other root, from four x minus one, is one quarter.
+00:02:47.950 --> 00:02:53.365
+Make each bracket zero. x is one, minus two, or three.
 
-00:04:05.040 --> 00:04:16.475
-The common wrong answer gives rounded decimals, such as nought point nine four eight. They are not exact, so the final mark is lost. Leaving out one quarter loses a mark too.
+00:02:54.315 --> 00:02:59.709
+The mark scheme. The quadratic, the three brackets, then the three values.
 
-00:04:17.040 --> 00:04:21.350
-Remember: known factor, find the quadratic, factorise it, write every factor.
+00:03:00.309 --> 00:03:04.182
+Take a moment... and read the mark scheme.
+
+00:03:14.932 --> 00:03:32.498
+Your turn! November twenty twenty, Paper two R. f of x equals x cubed minus seven x minus six, and f of three is zero. Express f of x as a product of linear factors. Three marks.
+
+00:03:33.098 --> 00:03:38.147
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:43.897 --> 00:03:49.408
+Answer. f of three is zero, so x minus three is a factor.
+
+00:03:50.008 --> 00:03:58.344
+Divide it out. The constant and the x squared terms give x squared plus three x plus two.
+
+00:03:58.944 --> 00:04:05.791
+Factorise again. x plus two, and x plus one. Write all three brackets in one line.
+
+00:04:06.391 --> 00:04:15.483
+Remember. Known factor, find the quadratic, factorise, and solve only if asked.

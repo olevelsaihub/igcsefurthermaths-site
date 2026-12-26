@@ -1,11 +1,25 @@
-Idea. Think of a spill on the floor. It spreads in a circle that grows every second. A rate of change says how fast something grows in one second. Here the area and the radius both grow. We write a rate with a small d. D A by d t means how fast the area changes as time goes by. D A by d r means how fast the area changes as the radius changes. Rates link like gears. The chain rule says d A by d t equals d A by d r, times d r by d t. We also need a formula joining the two quantities. For a circle, the area A is pi r squared. These questions give one rate and ask for another at an instant, which means one exact moment.
-
-Method. Step one: write a formula using one letter, like A equals pi r squared. Step two: differentiate it with respect to that letter. Step three: write the chain rule, and rearrange it for the rate you want. Step four: find the size at the instant, then substitute it. The trap is putting numbers in too early. A plain number has no rate of change, so the working collapses. Formula first, numbers last.
-
-Worked example. June twenty nineteen. Oil leaks and forms a circular pool. Its area is increasing at eight square centimetres per second. Find the rate the radius is increasing when the area is fifty square centimetres, to three significant figures. Six marks. Step one: the formula and its derivative. The area is pi r squared, so d A by d r is two pi r. Step two: the chain rule. Eight equals two pi r times d r by d t. Step three: find r. Do not use fifty as the radius, because fifty is the area. Solve pi r squared equals fifty. Step four: substitute r. Eight over two pi times three point nine nine gives nought point three one nine. So the radius is increasing at nought point three one nine centimetres per second. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to multiply when you should divide. To get d r by d t, divide d A by d t by d A by d r.
-
-Your turn. Now you try, from November twenty twenty three. Oil pours in at twelve cubic centimetres per second, and V is three h cubed. Find the exact rate the height is increasing when V is fifteen hundred and thirty six. Write your answer, then choose Continue to Answer.
-
-Answer. Differentiate: d V by d h is nine h squared. Three h cubed is fifteen thirty six, so h cubed is five twelve and h is eight. Chain rule: twelve equals nine times sixty four, times d h by d t. So d h by d t is twelve over five seventy six, which is one forty eighth. The common wrong answer multiplies: twelve times five seventy six is six thousand nine hundred and twelve. Far too big, so it loses the mark. Remember: formula, differentiate, chain rule, then substitute at the instant.
+Tip some cooking oil on the kitchen floor. It spreads into a circle. Every second the circle gets bigger.
+A rate means how much something changes each second. d A by d t is how fast the area grows. d r by d t is how fast the radius grows.
+Two rates are joined like links in a bicycle chain. That link is the chain rule. In the exam, you write: d A by d t equals d A by d r, times d r by d t.
+For a circle, the area is pi r squared. So d A by d r is two pi r.
+Copy the chain rule. You can turn it round to find the rate you want.
+Copy the shapes too. A sphere, and a cone.
+Step one. Write a formula for the thing that changes, using one letter.
+Step two. Differentiate it with respect to that letter.
+Step three. Write the chain rule, with the rate they gave you.
+Step four. Find the size at that exact moment, put it in, and solve.
+Exam trap! The area is fifty. A student puts r equals fifty. Fifty is the area, not the radius. Solve for r first.
+And to find d r by d t, you divide by d A by d r. Do not multiply.
+A real exam question, June twenty nineteen, Paper two. Oil leaks and makes a circular pool. Its area increases at eight square centimetres per second. Find the rate at which the radius is increasing when the area is fifty. Six marks.
+Write the given rate: d A by d t equals eight. The area is pi r squared, so d A by d r is two pi r.
+Now the radius at that moment. Pi r squared equals fifty, so r is three point nine eight nine.
+Chain rule. d r by d t equals d r by d A, times eight. That means eight divided by two pi r.
+The answer is nought point three one nine centimetres per second.
+The mark scheme. The given rate, the derivative, the radius, the chain rule, then accuracy.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-three, Paper two. Oil pours in at twelve cubic centimetres per second, and V equals three h cubed. Find the exact rate the height is increasing, when V is fifteen hundred and thirty six. Seven marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The given rate is twelve. Differentiate three h cubed, and you get nine h squared.
+Three h cubed is fifteen thirty six, so h cubed is five hundred and twelve, and h is eight.
+The chain rule. Twelve divided by nine times sixty four. That is one over forty eight.
+Remember. Formula, differentiate, chain rule. Then put in the size at that moment.

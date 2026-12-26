@@ -1,61 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.521
-Idea. A sketch is a quick freehand drawing, like a rough map that shows where the roads cross the main streets. It shows the shape of the curve and labels the key points. It need not be to scale.
+00:00:01.200 --> 00:00:10.125
+A friend asks the way to your house. You draw a quick map with the main road and the turnings. A sketch of a curve is that kind of quick map.
 
-00:00:13.080 --> 00:00:21.569
-A curve crosses the y axis where x is nought. It crosses the x axis where y is nought. Write each crossing as coordinates.
+00:00:11.075 --> 00:00:22.263
+A sketch shows the shape and the key points. It need not be to scale. The key points are where the curve crosses the two axes, the flat and upright number lines.
 
-00:00:22.120 --> 00:00:38.279
-Log and exponential curves have an asymptote. That is a line the curve gets closer and closer to, but never touches. The curve y equals L N x, the natural log of x, passes through one, nought, with the asymptote x equals nought.
+00:00:23.213 --> 00:00:36.359
+On the y axis, x is nought. On the x axis, y is nought. In the exam, you write: intersection with x axis, and intersection with y axis.
 
-00:00:38.840 --> 00:00:45.077
-This question says: sketch the curve and label the key points. Do the algebra first, then draw.
+00:00:39.109 --> 00:00:46.371
+Copy these. The first mark is for shape and position. Position means where the curve sits on the axes.
 
-00:00:46.200 --> 00:00:58.057
-Method. Step one: put x equals nought for the y intercept. Step two: put y equals nought for the x intercepts. If a log equals nought, its bracket equals one.
+00:00:46.971 --> 00:00:56.256
+A log curve also has an asymptote, a line it gets close to but never touches. The scheme wants the asymptotic nature of the curve shown.
 
-00:00:58.640 --> 00:01:15.716
-Step three: find the asymptote or turning point. A log of x plus k has the asymptote x equals minus k. An exponential, a to the x plus k, has the asymptote y equals k. A parabola's turning point comes from completing the square.
+00:00:59.006 --> 00:01:04.167
+Step one. Put x equals nought, to get the crossing on the y axis.
 
-00:01:16.280 --> 00:01:24.983
-Step four: draw the shape and label it. The trap is a curve that touches its asymptote. It must get close, but stay on its own side.
+00:01:04.767 --> 00:01:14.974
+Step two. Put y equals nought, to get the crossing on the x axis. If a log equals nought, what is inside it equals one.
 
-00:01:26.120 --> 00:01:38.739
-Worked example. June twenty twenty four. C is y equals minus log base four of, x plus four. Sketch C. Label where it meets the axes, and any asymptote. Four marks.
+00:01:15.574 --> 00:01:21.406
+Step three. Find the asymptote. What is inside a log must be more than nought.
 
-00:01:39.320 --> 00:01:51.315
-Step one: the asymptote. A log needs a positive bracket, so x plus four is more than nought. The curve stays right of x equals minus four. That line is the asymptote.
+00:01:22.006 --> 00:01:26.837
+Step four. Draw the shape through your points, and label them with coordinates.
 
-00:01:51.880 --> 00:01:57.699
-Step two: put x equals nought. Log base four of four is one, so y is minus one.
+00:01:29.587 --> 00:01:40.297
+Exam trap! For the x axis, do not set x plus four equal to nought. That gives the asymptote. Set it equal to one.
 
-00:01:58.280 --> 00:02:04.065
-Step three: put y equals nought. Then x plus four is one, so x is minus three.
+00:01:40.897 --> 00:01:48.236
+Second trap. A crossing is a point, so write it as coordinates, not as one lonely number.
 
-00:02:04.640 --> 00:02:13.215
-A tempting wrong route is to set x plus four equal to nought for the x intercept. That gives minus four, which is the asymptote.
+00:01:50.986 --> 00:02:09.902
+A real exam question, June twenty twenty-four, Paper one R. C is y equals minus log base four of, x plus four. Sketch the graph. Label where it meets the axes, and the equation of any asymptote. Four marks.
 
-00:02:13.800 --> 00:02:25.245
-Step four: the shape. A plain log curve rises. The minus sign flips it, so it falls. It comes down beside the asymptote, through both points, and keeps falling slowly.
+00:02:10.852 --> 00:02:24.785
+Asymptote first. x plus four must be more than nought, so the line is x equals minus four. Put x equals nought. Log base four of four is one, so y is minus one.
 
-00:02:25.800 --> 00:02:37.160
-So the sketch shows a falling curve through both points, with the asymptote x equals minus four. This explanation is by olevels dot com, not an official mark scheme.
+00:02:25.385 --> 00:02:31.133
+Now y equals nought. x plus four is one, so x is minus three.
 
-00:02:38.280 --> 00:02:50.694
-Common mistake. A common mistake is labelling a crossing with one number, like minus three. The question asks for coordinates. Write the asymptote as an equation, not a bare number.
+00:02:32.083 --> 00:02:40.491
+Draw it. A plain log curve rises, and the minus sign flips it, so this one falls, hugging the dashed line.
 
-00:02:51.800 --> 00:03:05.366
-Your turn. Now you try, from June twenty twenty two. C is y equals log base ten of, x plus two. Sketch C and label where it meets the axes. Write your answer, then choose Continue to Answer.
+00:02:41.441 --> 00:02:45.601
+The mark scheme. Four B marks, one for each thing.
 
-00:03:06.480 --> 00:03:18.125
-Answer. Put x equals nought: y is log base ten of two, which is nought point three zero one. Put y equals nought: x plus two is one, so x is minus one.
+00:02:46.201 --> 00:02:48.986
+Take a moment... and read the mark scheme.
 
-00:03:18.680 --> 00:03:27.287
-Draw it. The asymptote is x equals minus two. The curve rises slowly from far down beside that line, through both points.
+00:02:59.736 --> 00:03:13.688
+Your turn! June twenty twenty-two, Paper one R. y equals log base ten of, x plus two. Sketch it, and label where it meets the axes. Two marks.
 
-00:03:27.840 --> 00:03:36.073
-The most common wrong answer sets x plus two equal to nought, and gives minus two. That is the asymptote, not an intercept.
+00:03:14.288 --> 00:03:18.535
+Say your answer. When you are ready, choose Continue to Answer.
 
-00:03:36.640 --> 00:03:43.685
-Remember: x equals nought for y, y equals nought for x, find the asymptote, then draw and label.
+00:03:24.285 --> 00:03:35.985
+Answer. x equals nought gives log two, about nought point three nought one. y equals nought means x plus two is one, so x is minus one.
+
+00:03:36.935 --> 00:03:44.294
+Draw it. The curve rises slowly from beside the line x equals minus two, through both points.
+
+00:03:44.894 --> 00:03:54.212
+One mark for the shape, one mark for both points. Here the asymptote is not required to be seen, but drawing it keeps your shape right.
+
+00:03:55.162 --> 00:04:04.314
+Remember. x equals nought for y, y equals nought for x. Find the asymptote, then draw and label.

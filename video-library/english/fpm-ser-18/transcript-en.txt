@@ -1,11 +1,21 @@
-Idea. Multiply out one plus x, cubed, and it stops. But the square root of one plus x never stops. A binomial expansion rewrites a bracket to a power as a sum of powers of x. Ascending means smallest power first. Here is the formula. One plus X, to the n, is one, plus n X, plus n times n minus one over two factorial, times X squared, and so on. Three factorial is three times two times one, which is six. Rewrite roots and fractions as powers. The root of one minus four x is one minus four x, to the power a half. One over one plus three x, squared, is one plus three x, to the minus two. X is the whole second term, with its sign and number. For one minus four x, X is minus four x. So X squared is sixteen x squared. So you get a root, fraction or negative power, and expand up to a stated power of x, term by term.
-
-Method. Step one: write one plus something, to a power. Step two: find n and X. The formula only works when the bracket starts with one. Step three: write each term with X in brackets. Step four: simplify each coefficient, watching the signs. The trap is squaring only the x. Minus four x, squared, is sixteen x squared.
-
-Worked example. January twenty twenty. Expand the square root of one minus four x in ascending powers of x, up to and including the x cubed term. Each coefficient is an integer. Three marks. Step one: rewrite as a power. The root is one minus four x, to the power one half. So n is a half, and X is minus four x. Step two: write the terms with brackets. The coefficients use a half, minus a half, and minus three halves. The last is divided by six. Step three: simplify. A half times minus four x is minus two x. Minus one eighth times sixteen is minus two. One sixteenth times minus sixty four is minus four. A tempting wrong route squares only the x. That gives plus a half x squared, which is wrong. The correct term is minus two x squared. So the expansion is one, minus two x, minus two x squared, minus four x cubed. A quick check: x equal to nought point nought one gives about nought point nine eight, the same as the root of nought point nine six. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is a sign slip. Do not guess the pattern. Work each sign out term by term, from n minus one, n minus two, and from X.
-
-Your turn. Now you try, from November twenty twenty. Expand one plus p x, to the power minus five, in ascending powers of x, up to the term in x to the fourth. Simplest form. Three marks. Write your answer, then choose Continue to Answer.
-
-Answer. Here n is minus five, and X is p x. The coefficients are one, minus five, fifteen, minus thirty five, and seventy. Now raise p x to each power. The terms are one, minus five p x, plus fifteen p squared x squared, minus thirty five p cubed x cubed, plus seventy p to the fourth x to the fourth. The common wrong answer squares only the x, giving fifteen p x squared. The p needs the same power. Remember: write a power, find n and X, use the formula with brackets, then simplify every term.
+Think of a packed school bag. You take things out one by one. A bracket with a power can be unpacked too, into a list of terms. In the exam, this is called an expansion.
+The terms go in ascending powers of x. Ascending means going up: first a number, then x, then x squared, then x cubed.
+Here is the pattern. One plus X, to the power n, equals one, plus n X, plus n times n minus one over two factorial, times X squared. Two factorial means two times one.
+The next term has n, n minus one, n minus two, over three factorial, times X cubed. Three factorial is six.
+Copy these from the mark scheme. The expansion must start with one. The powers of x must be correct.
+And the bottom numbers must be seen: two factorial and three factorial. Writing two and six is also accepted.
+Step one. Write any root as a power. A square root is the power one half.
+Step two. Find n, and find X. X is everything after the one, with its sign. Here it is minus four x.
+Step three. Put X inside brackets in every term. Step four. Simplify each term, and watch the signs.
+Exam trap! Do not square only the x. The minus four is squared too. Minus four x, all squared, is plus sixteen x squared.
+And the formula only works when the bracket starts with one. If it does not, take that number out first.
+A real exam question, January twenty twenty, Paper one. Expand the square root of one minus four x, in ascending powers of x, up to the term in x cubed, giving each coefficient as an integer. Three marks. Integer means a whole number.
+It is the power one half, with X equal to minus four x. Write every term with the brackets. This structure earns the M mark.
+Now tidy each term. A half of minus four x is minus two x. Then minus two x squared. Then minus four x cubed.
+The mark scheme. One method mark, then two accuracy marks.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty, Paper two. Expand one plus p x, to the power minus five, up to the term in x to the fourth. Give each term in its simplest form. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. n is minus five and X is p x. The numbers in front are one, minus five, fifteen, minus thirty five, and seventy.
+The p takes the same power as the x. So the expansion is one, minus five p x, plus fifteen p squared x squared, minus thirty five p cubed x cubed, plus seventy p to the fourth x to the fourth.
+Remember. Find n and X, keep X in brackets. Then simplify every term.

@@ -1,58 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.499
-Twelve divided by four leaves remainder nought. So four is a factor of twelve. Twelve divided by five leaves remainder two, so five is not. A factor divides exactly, with nothing left over.
+00:00:01.200 --> 00:00:14.076
+Twelve sweets, shared among four children. Each gets three, and nothing is left. So four is a factor of twelve. A factor divides with nothing left over.
 
-00:00:17.080 --> 00:00:29.163
-It works the same for an algebra expression called a polynomial, such as f of x. The factor theorem says: x minus a is a factor of f of x exactly when f of a equals zero.
+00:00:15.026 --> 00:00:24.304
+Algebra has factors too. x minus two is a factor of x squared minus five x plus six, if it divides with nothing left.
 
-00:00:29.720 --> 00:00:41.802
-Which number do you put in? The one that makes the factor zero. For x plus two, put x equals minus two. For four x minus three, put x equals three quarters.
+00:00:24.904 --> 00:00:34.156
+Here is the clever shortcut. No dividing! Find the x that makes the bracket zero. For x minus two, that is two.
 
-00:00:42.360 --> 00:00:59.223
-Questions say: given that this is a factor, show that the constant equals a number. Show that means the answer is printed, and your working must lead to it. Substitute, then reach the printed result. Then write a conclusion.
+00:00:34.756 --> 00:00:45.887
+Put two into the expression. Four, take away ten, add six, is zero. Zero means it is a factor. This is the factor theorem.
 
-00:01:00.360 --> 00:01:11.642
-Step one: set the factor equal to zero and solve for x. Step two: substitute that value into f of x. Show every term.
+00:00:48.637 --> 00:00:57.835
+Copy these. f of x just means an expression with x in it. If x minus a is a factor, then f of a equals zero.
 
-00:01:12.200 --> 00:01:26.327
-Step three: set the result equal to zero. Step four: simplify and solve. The trap is a wrong sign for x. For x minus four, use plus four, not minus four.
+00:00:58.435 --> 00:01:05.254
+For a bracket like four x minus one, make it zero first. x is one quarter.
 
-00:01:26.880 --> 00:01:32.744
-Step five: write a conclusion. A show that answer is not complete without one.
+00:01:05.854 --> 00:01:10.852
+After showing zero, write the ending: so it is a factor.
 
-00:01:33.880 --> 00:01:49.276
-January twenty twenty. Given that x minus four is a factor of p x cubed, minus thirty one x squared, plus twenty five x, plus twelve, where p is a constant, show that p is six. Two marks.
+00:01:13.602 --> 00:01:17.507
+Step one. Make the bracket zero and find x.
 
-00:01:49.840 --> 00:01:53.367
-Step one: x minus four is a factor, so f of four is zero.
+00:01:18.107 --> 00:01:24.793
+Step two. Substitute that x into every term. Substitute means put it in.
 
-00:01:53.920 --> 00:02:04.483
-Step two: substitute four, showing every term. p times four cubed, minus thirty one times four squared, plus twenty five times four, plus twelve, equals zero.
+00:01:25.393 --> 00:01:29.673
+Step three. Write equals zero, and simplify.
 
-00:02:05.040 --> 00:02:19.211
-Step three: simplify. Sixty four p, minus four hundred and ninety six, plus a hundred, plus twelve. That is sixty four p minus three hundred and eighty four, equals zero. So sixty four p is three hundred and eighty four, and p is six.
+00:01:30.273 --> 00:01:36.257
+Step four. Find the letter, or reach the printed result, and write the ending.
 
-00:02:19.800 --> 00:02:32.116
-A tempting wrong route is to use x equals minus four. Then the working gives minus sixty four p minus five hundred and eighty four. Solving gives p equals minus seventy three over eight, not six.
+00:01:39.007 --> 00:01:52.140
+Exam trap! The sign. For x minus four, a student puts in minus four. Wrong. x minus four is zero when x is plus four.
 
-00:02:32.680 --> 00:02:39.330
-So p equals six, as required. This explanation is by olevels dot com, not an official mark scheme.
+00:01:52.740 --> 00:02:03.584
+Second trap. Leaving out equals zero. The scheme says you must see it used before the final answer, or you lose marks.
 
-00:02:40.440 --> 00:02:55.876
-A common mistake is to substitute the printed answer. Sixty four times six minus three hundred and eighty four equals zero only checks the answer. The question says show that, so solve for p from sixty four p minus three hundred and eighty four.
+00:02:06.334 --> 00:02:27.614
+A real exam question, January twenty twenty, Paper one. x minus four is a factor of p x cubed, minus thirty-one x squared, plus twenty-five x, plus twelve. Show that p equals six. Two marks.
 
-00:02:57.000 --> 00:03:08.744
-Now you try, from June twenty twenty one. Show that nine p plus q plus six equals zero. Write your answer, then choose Continue to Answer.
+00:02:28.564 --> 00:02:38.270
+The bracket is zero when x is four. Put four in everywhere, and set it equal to zero. This earns the method mark.
 
-00:03:09.880 --> 00:03:26.297
-Set x minus three to zero, so x is three. Then f of three is zero. Substitute three, showing every term: three cubed, plus p plus one times three squared, minus ten times three, plus q, equals zero.
+00:02:38.870 --> 00:02:45.795
+Four cubed is sixty-four. Thirty-one times sixteen is four hundred and ninety-six.
 
-00:03:26.880 --> 00:03:38.717
-Simplify. Twenty seven, plus nine p plus nine, minus thirty, plus q, equals zero. Collect: nine p, plus q, plus six, equals zero. As required.
+00:02:46.395 --> 00:02:53.413
+So sixty-four p equals three hundred and eighty-four, and p equals six, as required.
 
-00:03:39.280 --> 00:03:50.834
-The most common wrong answer substitutes x equals minus three. That gives nine p plus q plus twelve, so the printed result is never reached. Make the factor zero.
+00:02:54.363 --> 00:03:03.003
+The mark scheme. Method, x equals four and the equation. Accuracy, reaching p equals six.
 
-00:03:51.400 --> 00:03:59.710
-Remember: set the factor to zero, substitute with every term, simplify to the printed result, and write the conclusion.
+00:03:03.603 --> 00:03:07.476
+Take a moment... and read the mark scheme.
+
+00:03:18.226 --> 00:03:39.843
+Your turn! June twenty twenty-one, Paper two. f of x equals x cubed, plus p plus one times x squared, minus ten x, plus q. x minus three is a factor. Show that nine p plus q plus six equals zero. Three marks.
+
+00:03:40.443 --> 00:03:45.492
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:51.242 --> 00:03:58.178
+Answer. x is three, so put three into every term, and write equals zero.
+
+00:03:58.778 --> 00:04:06.283
+Twenty-seven, plus nine p, plus nine, minus thirty, plus q, equals zero.
+
+00:04:06.883 --> 00:04:14.472
+Collect the numbers. Nine p plus q plus six equals zero, exactly as printed.
+
+00:04:15.072 --> 00:04:22.743
+Remember. Make the bracket zero, substitute everything, and write equals zero.

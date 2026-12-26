@@ -1,58 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.631
-On a school trip, the teacher says you are three fifths of the way to the museum. A point that splits a line in a fixed ratio works the same way. A ratio compares two parts.
+00:00:01.200 --> 00:00:14.192
+Think of the road from your home to your school. Halfway along there is a shop. That halfway spot is the midpoint. In the exam, you write: midpoint of A B.
 
-00:00:15.200 --> 00:00:22.306
-The midpoint is the case of one to one. Its coordinates are the averages of the two x values and the two y values.
+00:00:15.142 --> 00:00:26.620
+To find it, take the two x numbers, add them, and halve. Then do the same with the two y numbers. It is just the middle.
 
-00:00:22.880 --> 00:00:31.724
-For a ratio m to n, the point is m over m plus n of the way from A to B. The number next to A in the ratio is the number of parts from A.
+00:00:27.570 --> 00:00:44.097
+But the shop may not be halfway. A ratio compares two parts. Three to two means three equal steps, and then two more. So the point is three fifths of the way, not three halves.
 
-00:00:32.280 --> 00:00:40.979
-These questions give a ratio or the word midpoint, and ask for the coordinates of a point. Sometimes you work backwards to find an end point.
+00:00:46.847 --> 00:01:00.754
+Copy this. For A P to P B equals m to n, multiply n by A's number, and m by B's number. Add them, then divide by m plus n.
 
-00:00:42.080 --> 00:00:56.775
-Step one: find the order of the ratio. In A C to C B equals three to two, three is next to A. The total is five parts. Step two: find the change in x and in y from A to B.
+00:01:01.354 --> 00:01:12.890
+And one circle fact. If an angle in the circle is ninety degrees, the side facing it is a diameter, so the centre is that side's midpoint.
 
-00:00:57.360 --> 00:01:08.172
-Step three: add three fifths of each change to A. Step four: for a missing end point, work backwards. The trap is putting the ratio the wrong way round.
+00:01:15.640 --> 00:01:23.260
+Step one. Check the order of the ratio. The first number belongs to the part next to the first letter.
 
-00:01:09.280 --> 00:01:26.000
-June twenty twenty four. A line passes through A, minus two, two, and B, three, twelve. The point C, p, q, lies on the line with A C to C B equal to three to two. Find p and q. Two marks.
+00:01:23.860 --> 00:01:29.305
+Step two. Add the two numbers to get the total parts.
 
-00:01:26.560 --> 00:01:36.001
-Step one: the ratio is three to two, so there are five parts. A C is three of them. So C is three fifths of the way from A to B.
+00:01:29.905 --> 00:01:37.554
+Step three. Find the change in x and in y, and add the right fraction of each change to the first point.
 
-00:01:36.560 --> 00:01:44.486
-Step two: the change in x from A to B is three minus minus two, which is five. The change in y is twelve minus two, which is ten.
+00:01:38.154 --> 00:01:44.957
+Step four. Looking for an end point instead? Write the same formula with letters, and solve.
 
-00:01:45.040 --> 00:01:53.866
-Step three: p is minus two, plus three fifths of five. Three fifths of five is three. So p is one.
+00:01:47.707 --> 00:01:56.377
+Exam trap! For three to two, dividing by two is wrong. Divide by five, the whole line.
 
-00:01:54.440 --> 00:02:04.386
-Then q is two, plus three fifths of ten. Three fifths of ten is six. So q is eight. C is the point one, eight.
+00:01:56.977 --> 00:02:14.121
+Second trap. A line that crosses at right angles is a perpendicular bisector only if it also goes through the midpoint. If the midpoint is different, you write: so not perpendicular bisector of A B.
 
-00:02:04.960 --> 00:02:18.839
-Check with the formula: two times minus two, plus three times three, over five, is one. Two times two, plus three times twelve, over five, is eight. A wrong route uses two fifths, which gives the wrong point, zero, six.
+00:02:16.871 --> 00:02:43.481
+A real exam question, June twenty twenty-four, Paper one. The line passes through A, minus two, two, and B, three, twelve. The point C, p, q, lies on it, with A C to C B equal to three to two. Find the value of p and the value of q. Two marks.
 
-00:02:19.400 --> 00:02:26.013
-So p equals one and q equals eight. This explanation is by olevels dot com, not an official mark scheme.
+00:02:44.431 --> 00:02:58.988
+Five parts, and A C is three of them. So go three fifths of the way from A. The change in x is five. Minus two plus three fifths of five gives p equals one.
 
-00:02:27.120 --> 00:02:39.652
-A common mistake is to divide by the wrong number. Three to two gives the fraction three over five, not three over two. The five is three plus two, the whole line.
+00:02:59.938 --> 00:03:10.233
+Now y. The change is twelve take away two, which is ten. Two plus three fifths of ten gives q equals eight.
 
-00:02:40.760 --> 00:02:59.378
-Now you try, from June twenty twenty one. A is minus four, minus ten. B is three, eleven. P lies on A B with A P to P B equal to three to four. Find P. Write your answer, then choose Continue to Answer.
+00:03:11.183 --> 00:03:16.690
+Here is the mark scheme. One B mark for p, and one B mark for q.
 
-00:03:00.480 --> 00:03:14.151
-Three plus four is seven parts, so P is three sevenths of the way. The change in x is three minus minus four, which is seven. The change in y is eleven minus minus ten, which is twenty one.
+00:03:17.290 --> 00:03:21.163
+Take a moment... and read the mark scheme.
 
-00:03:14.720 --> 00:03:28.602
-Three sevenths of seven is three, so x is minus four plus three, which is minus one. Three sevenths of twenty one is nine, so y is minus ten plus nine, which is minus one. P is minus one, minus one.
+00:03:31.913 --> 00:03:50.992
+Your turn! June twenty twenty-one, Paper two. A is minus four, minus ten. B is three, eleven. P lies on the line, with A P to P B equal to three to four. Find the coordinates of P. Two marks.
 
-00:03:29.160 --> 00:03:38.634
-The most common wrong answer uses four sevenths, which gives zero, two. A P is the three part, next to A, so the fraction is three sevenths.
+00:03:51.592 --> 00:03:56.640
+Say your answer. When you are ready, choose Continue to Answer.
 
-00:03:39.200 --> 00:03:44.372
-Remember: find the total parts, the changes, and add the right fraction to the first point.
+00:04:02.390 --> 00:04:14.176
+Answer. Seven parts. For x, four times minus four, plus three times three, all over seven. That is minus one.
+
+00:04:14.776 --> 00:04:26.826
+For y, four times minus ten, plus three times eleven, over seven. Minus one again. So P is minus one, minus one.
+
+00:04:27.426 --> 00:04:36.302
+Remember. Total parts first, then the right fraction from the first point. And a midpoint is simply one to one.

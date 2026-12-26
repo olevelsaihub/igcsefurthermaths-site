@@ -1,58 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.609
-Idea. How many times do you double two to reach sixteen? Two, four, eight, sixteen. That is four doublings. The logarithm of sixteen to base two is four. A logarithm is the power you raise the base to.
+00:00:01.200 --> 00:00:12.792
+Fold a paper in half, again and again. The layers go two, four, eight, sixteen. How many folds give sixteen layers? Four folds.
 
-00:00:15.160 --> 00:00:27.004
-In general, log to base a of b equals c means a to the power c equals b. The base is a. The number is b. The log value is c. Both lines say the same thing.
+00:00:13.392 --> 00:00:23.763
+A logarithm, or log, answers that exact question. It is the power you need. The log of sixteen, to base two, is four.
 
-00:00:27.560 --> 00:00:41.745
-Some values to know. A log of the base itself is one. A log of one is zero. Logs can be negative or fractions. Log base two of one eighth is minus three. Log base nine of three is a half.
+00:00:24.713 --> 00:00:33.335
+The small bottom number is the base. The base is the number you keep multiplying. A power like this is also called an index.
 
-00:00:42.320 --> 00:00:51.621
-The question may say write down the value, or find the base, or express a letter in terms of another. Each time, turn the log into index form.
+00:00:33.935 --> 00:00:43.203
+So log form and index form say the same thing. Log to base a of b equals c, means a to the power c equals b.
 
-00:00:52.760 --> 00:01:04.840
-Method. Step one: write the log in index form. Base to the power of the log value equals the number. Step two: for a log value, ask what power of the base gives the number.
+00:00:44.153 --> 00:00:55.480
+Try it with three. Three times three is nine. So the log of nine, to base three, is two. You are just counting how many times the base is multiplied.
 
-00:01:05.400 --> 00:01:15.490
-Step three: if the base or number is unknown, solve the power equation using a root or power. Step four: check the base is positive and not one.
+00:00:58.230 --> 00:01:11.536
+Copy these. Log to base three of nine is two, because three squared is nine. The question may say, write down the value. Then you just write two.
 
-00:01:16.040 --> 00:01:23.654
-The trap is swapping base and number. Log base two of eight is three. It means two cubed is eight, not three squared.
+00:01:12.136 --> 00:01:19.755
+A log of the base itself is one. A log of one is zero, because anything to the power zero is one.
 
-00:01:24.760 --> 00:01:33.408
-Worked example. June twenty twenty four. Find the value of a such that log to base a of eight equals three quarters. Two marks.
+00:01:20.355 --> 00:01:24.043
+And the base must be positive, and not equal to one.
 
-00:01:33.960 --> 00:01:39.926
-Step one: write it in index form. The base a, to the power three quarters, equals eight.
+00:01:26.793 --> 00:01:34.206
+Step one. Change the log into index form. Base, to the power of the answer, equals the number.
 
-00:01:40.480 --> 00:01:49.309
-Step two: undo the power. Raise both sides to the power four thirds, the flip of three quarters. a equals eight to the power four thirds.
+00:01:34.806 --> 00:01:37.247
+Step two. Work out the power.
 
-00:01:49.880 --> 00:01:56.732
-Step three: evaluate. The cube root of eight is two. Two to the power four is sixteen. So a is sixteen.
+00:01:37.847 --> 00:01:40.834
+Step three. Solve for the missing letter.
 
-00:01:57.320 --> 00:02:05.074
-Check. Sixteen to the power one quarter is two. Two cubed is eight. So log to base sixteen of eight is three quarters.
+00:01:41.434 --> 00:01:50.023
+Step four. Check the number inside the log is positive. A log of zero, or of a minus number, does not exist.
 
-00:02:05.640 --> 00:02:17.563
-A tempting wrong route is to raise eight to the power three quarters. That gives about four point seven six. Check it: that base does not give a log of three quarters. Use four thirds.
+00:01:52.773 --> 00:02:04.241
+Exam trap! Do not swap the base and the number. Log to base two of eight is three. It means two cubed is eight, not three squared.
 
-00:02:18.120 --> 00:02:24.381
-So a is sixteen. This explanation is by olevels dot com, not an official mark scheme.
+00:02:04.841 --> 00:02:13.600
+Second trap. A log is not a division. Log to base two of sixteen is not sixteen divided by two.
 
-00:02:25.520 --> 00:02:39.685
-Common mistake. A common mistake is to treat a log as a division. Some students write sixteen divided by two, which is eight. But log base two of sixteen is four, because two to the power four is sixteen.
+00:02:14.200 --> 00:02:23.382
+Third trap. When a squared equals nine, and a is a base, keep only plus three. A base is never negative.
 
-00:02:40.800 --> 00:02:53.165
-Your turn. Now you try, from June twenty twenty five. Solve log to base four of, six y minus five, equals three. Two marks. Write your answer, then choose Continue to Answer.
+00:02:26.132 --> 00:02:39.092
+A real exam question, June twenty twenty-five, Paper one. Solve the equation: log to base four of, six y minus five, equals three. Two marks.
 
-00:02:54.280 --> 00:03:10.606
-Answer. Write it in index form. The base is four and the log value is three, so four cubed equals six y minus five. Four cubed is sixty four. So six y is sixty nine, and y is sixty nine over six, which is twenty three over two.
+00:02:39.692 --> 00:02:49.697
+The base is four, and the answer is three. So four cubed equals six y minus five. This line earns the method mark.
 
-00:03:11.160 --> 00:03:28.491
-Check: six times twenty three over two is sixty nine. Minus five is sixty four, which is four cubed. The common wrong answer swaps base and log value. Three to the power four is eighty one, giving y equals forty three over three. That loses the marks.
+00:02:50.297 --> 00:02:57.404
+Add five: six y is sixty-nine. Divide by six: y is twenty-three over two.
 
-00:03:29.080 --> 00:03:35.179
-Remember: write the log in index form. Base to the power of the log value equals the number.
+00:02:58.354 --> 00:03:04.717
+The mark scheme. O, e, means or equivalent, so eleven point five is fine too.
+
+00:03:05.317 --> 00:03:08.102
+Take a moment... and read the mark scheme.
+
+00:03:18.852 --> 00:03:30.266
+Your turn! June twenty twenty-one, Paper one. Log to base p of x equals three. Express x in terms of p. One mark.
+
+00:03:30.866 --> 00:03:35.113
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:40.863 --> 00:03:48.123
+Answer. The base is p, and the answer of the log is three. So x equals p cubed.
+
+00:03:48.723 --> 00:03:50.641
+Leave no log in your answer.
+
+00:03:51.241 --> 00:03:59.968
+Remember. Log form and index form say the same thing. Base, to the power of the answer, equals the number.

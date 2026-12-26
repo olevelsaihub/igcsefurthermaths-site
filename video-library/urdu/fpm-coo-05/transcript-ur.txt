@@ -1,11 +1,25 @@
-Idea۔ Railway tracks کبھی نہیں ملتے کیونکہ ان کی steepness ایک جیسی ہے۔ برابر gradient والی lines parallel ہوتی ہیں۔ دروازہ اپنے frame سے right angle پر ملتا ہے۔ Right angle والی lines perpendicular ہوتی ہیں۔ Perpendicular lines کے لیے gradient کو الٹا کریں اور sign بدل دیں۔ یہ negative reciprocal ہے۔ دو سے minus ایک over دو بنتا ہے۔ انہیں multiply کریں تو minus ایک ملتا ہے۔ Gradients دو points سے آتے ہیں، change in y over change in x، یا equation کو y برابر m x plus c کی شکل میں rearrange کر کے۔ ان سوالوں میں show کرنا ہوتا ہے کہ دو lines perpendicular یا parallel ہیں، یا ایسا unknown نکالنا ہوتا ہے کہ وہ ہوں۔ Unknown کے لیے condition کو equation کی شکل میں لکھیں۔
-
-Method۔ Step ایک: ہر gradient نکالیں۔ Step دو: proof کے لیے، parallel ہو تو انہیں compare کریں، perpendicular ہو تو multiply کریں۔ Unknown کے لیے condition کو equation لکھ کر solve کریں۔ Step تین: کوئی بھی unknown solve کریں۔ Step چار: جو root کسی condition کو توڑے اسے reject کریں، اور conclusion لکھیں۔ Trap sign ہے: دو کا perpendicular minus ایک over دو ہے، ایک over دو نہیں۔
-
-Worked Example۔ نومبر دو ہزار بیس۔ P ہے چار، سات۔ Q ہے تین، صفر۔ R ہے دس، ایک۔ S ہے گیارہ، آٹھ۔ Calculation سے show کریں کہ lines P R اور Q S perpendicular ہیں۔ تین marks۔ Step ایک: P R کا gradient۔ y سات سے ایک تک جاتا ہے، change minus چھ۔ x چار سے دس تک جاتا ہے، change چھ۔ تو gradient برابر minus چھ over چھ، یعنی minus ایک۔ Step دو: Q S کا gradient۔ y صفر سے آٹھ تک جاتا ہے، change آٹھ۔ x تین سے گیارہ تک جاتا ہے، change آٹھ۔ تو gradient برابر آٹھ over آٹھ، یعنی ایک۔ Step تین: gradients multiply کریں۔ Minus ایک ضرب ایک برابر minus ایک۔ یہ perpendicular lines کا test ہے۔ Step چار: conclusion۔ چونکہ gradients کا product minus ایک ہے، P R اور Q S perpendicular ہیں۔ اس جملے کے بغیر آخری mark جاتا ہے۔ ایک tempting غلط راستہ یہ کہنا ہے کہ gradients size میں برابر ہیں، تو lines parallel ہیں۔ یہ tests کو ملا دیتا ہے۔ Parallel کے لیے gradients برابر چاہییں۔ Perpendicular کے لیے product minus ایک چاہیے۔ تو lines P R اور Q S perpendicular ہیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے: Sign کی غلطی۔ دو کے gradient کا perpendicular ایک over دو نہیں ہے۔ وہ minus ایک over دو ہے۔ تب product minus ایک ہوتا ہے۔
-
-Your Turn۔ اب آپ کریں، نومبر دو ہزار اکیس سے۔ A ہے minus تین، minus پانچ۔ B ہے سات، پانچ۔ C ہے p، ایک، جہاں p negative ہے۔ A C اور B C perpendicular ہیں۔ Prove کریں کہ p برابر minus پانچ ہے۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ A C کا gradient ہے چھ over p plus تین۔ B C کا gradient ہے minus چار over p minus سات۔ انہیں multiply کریں اور product کو minus ایک کے برابر رکھیں۔ تو brackets کا product چوبیس ہے۔ Expand کر کے tidy کریں: p squared، minus چار p، minus پینتالیس، برابر صفر۔ Factorise کریں: p minus نو، ضرب، p plus پانچ۔ تو p برابر نو یا minus پانچ۔ سوال کہتا ہے p negative ہے، تو نو reject کریں۔ سب سے عام غلط جواب دونوں roots رکھتا ہے، اور آخری mark کھو دیتا ہے۔ یاد رکھیں: gradients، test، solve، جو root کوئی condition توڑے اسے reject کریں، اور conclude کریں۔
+Railway track سوچیں۔ دونوں rails ساتھ ساتھ چلتی ہیں، کبھی نہیں ملتیں۔ ان کا steepness same ہے۔ Maths میں یہ parallel lines ہیں۔ Exam میں آپ write کریں: parallel.
+تو parallel lines کے gradients equal ہوتے ہیں۔ Gradient یعنی ہر step across پر کتنا up۔
+اب اپنی book کا corner دیکھیں۔ two edges ایک perfect square corner پر ملتی ہیں۔ ایسی lines perpendicular ہیں۔ Exam میں آپ write کریں: perpendicular.
+For these lines، دونوں gradients کو multiply کریں، تو ہمیشہ minus one آتا ہے۔
+تو ایک gradient two ہو، تو twoسرا minus one half ہے۔ Flip کریں، پھر sign change کریں۔
+یہ لکھ لیں۔ Parallel یعنی gradients equal۔
+Perpendicular یعنی gradients کا product minus one۔ Product یعنی multiply کا answer۔
+Step one۔ ہر gradient نکالیں: change in y over change in x۔
+Step two۔ Parallel show کرنا ہو تو compare کریں۔ Perpendicular ہو تو multiply کریں۔
+Step three۔ کوئی letter find کرنا ہو، تو rule کی equation بنا کر solve کریں۔
+Step four۔ آخر میں sentence لکھیں کہ آپ نے کیا show کیا۔
+Exam trap! Two کا perpendicular one half not ہے۔ Sign بھی change کریں۔
+Second trap۔ Show question میں صرف numbers کافی نہیں۔ آخر میں words Write کریں۔ So the lines are perpendicular.
+ایک real exam question، November twenty twenty، Paper one۔ P ہے four, seven۔ Q ہے three, zero۔ R ہے ten, one۔ S ہے eleven, eight۔ Show, by calculation, that the lines P R and Q S are perpendicular. Three marks.
+First P R۔ Y جاتا ہے seven سے one۔ X جاتا ہے four سے ten۔ تو gradient minus six over six، یعنی minus one۔ یہ M mark ہے۔
+Then Q S۔ Y جاتا ہے zero سے eight۔ X جاتا ہے three سے eleven۔ Eight over eight، one۔
+اب multiply کریں۔ Minus one times one، minus one۔ تو lines perpendicular ہیں۔ یہ sentence A mark دیتا ہے۔
+یہ رہی mark scheme۔ دونوں gradients، پھر product اور conclusion۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty-two، Paper two R۔ A ہے minus seven, minus one۔ B ہے three, four۔ C ہے minus three, seven۔ D ہے three, p۔ C D is perpendicular to A B. Find the value of p. Three marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ A B کا gradient five over ten، یعنی one half۔ تو C D کا gradient minus two ہونا چاہیے۔
+C D کا gradient ہے p minus seven, over six۔ اسے minus two کے equal رکھیں۔ تو p minus seven equals minus twelve۔
+تو p equals minus five۔
+یاد رکھیں۔ Parallel، gradients equal۔ Perpendicular، product minus one۔

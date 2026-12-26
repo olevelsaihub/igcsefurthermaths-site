@@ -1,11 +1,25 @@
-Idea. At a theme park you must be taller than one metre, and shorter than two metres. Only people who pass every rule ride. On a graph, an inequality is a rule about x and y. The region is every point that passes all the rules. One inequality splits the grid in two. Its line is the boundary. Points on one side make the inequality true. Points on the other side make it false. To find the true side, use a test point. Pick a point that is not on the line, such as the origin. Put it in the inequality. If it is true, shade the side with that point. The question says: show, by shading, the region R. You shade the one region where every inequality is true, and write R in it.
-
-Method. Step one: take each inequality in turn and pick a test point not on its line. The origin is best. Step two: say whether the test point is true, and mark the wanted side. Step three: find the part of the grid on the wanted side of every line. It is usually a triangle. Step four: shade it and label it R. The trap is testing a point on the line. It always fits a less than or equal sign, so it tells you nothing.
-
-Worked example. June twenty twenty three, part b. Shade the region R defined by these three inequalities. The lines are drawn already, from part a. One mark. Test the origin in each. Nought is less than or equal to five: true. Nought is greater than or equal to minus eight: true. Nought is less than or equal to thirty: true. So R is on the origin side. On the grid, the origin is below line one, above line two, and below line three. R is the region on that side of all three. The lines cross at three corners: minus four, minus three; five over thirteen, seventy five over thirteen; and one hundred and sixty over seventeen, six over seventeen. You do not need them to shade. A tempting wrong route is shading below all three lines. But the origin is above line two, and the test said true. So the origin must be inside R. So shade the triangle and write R in it. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to test a point on the line. Try nought, five. Five is less than or equal to five, which is true on both sides, so it proves nothing.
-
-Your turn. Now you try, from January twenty twenty. Part a drew five x plus two y equals ten, and y equals x. Shade and label the region R for these four inequalities. Write your answer, then choose Continue to Answer.
-
-Answer. First draw the missing lines, y equals minus two and x equals one. The origin lies on y equals x, so test the point two, nought for that line. Nought is less than or equal to two: true. For the other three, the origin gives true, true, and false for x greater than or equal to one. So R is below y equals x, below the line five x plus two y equals ten, above y equals minus two, and to the right of x equals one. It has four sides. Shade it and write R inside it. The common wrong answer tests the origin in y less than or equal to x. The origin lies on that line, so the test proves nothing, and the region is often shaded above the line. Forgetting to write R also loses a mark. Remember: test a point off the line for each inequality, find the overlap, shade it and label R.
+Your school picks a cricket team. You must be older than ten, and younger than fifteen. Who gets in? Only players who pass every rule.
+An inequality is a rule that uses less than or more than. On a graph, one line cuts the grid into two sides. On one side the rule is true.
+Which side? Test one point. The easiest is the origin, where x and y are both zero.
+Put zero and zero into the rule. If it is true, that side is the one you want. The part that passes every rule is called the region R.
+Copy these. The mark is for the correct region shaded, in or out. In or out means shade R itself, or shade what you do not want.
+Less than or equal to, and more than or equal to, include the line itself.
+Read the question. If it tells you to shade a certain way, do that, and write R in your region.
+Step one. Pick a test point that is not on the line.
+Step two. Put it in. True means keep that side. False means keep the other side.
+Step three. Do this for every inequality.
+Step four. Find the area that passes them all, shade it, and label it R.
+Exam trap! Testing a point that sits on the line. The point zero, five is on y equals two x plus five. Five equals five, so it tells you nothing about the sides.
+Use a point off the line, like zero, zero.
+And less than does not always mean below. Check four y is more than or equal to x minus eight with the test point.
+A real exam question, June twenty twenty-three, Paper two. Show, by shading, the region R. y is at most two x plus five. Four y is at least x minus eight. Five y plus three x is at most thirty. One mark.
+The three lines come from part a. Test the origin. Zero is at most five, true. Zero is at least minus eight, true. Zero is at most thirty, true.
+So the origin is inside R. R is the triangle around it, between all three lines. Shade it, and write R.
+The mark scheme. One mark, for the correct region.
+Take a moment... and read the mark scheme.
+Your turn! January twenty twenty, Paper one. Shade the region where y is at most x, five x plus two y is at most ten, y is at least minus two, and x is at least one. Label it R. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First draw the two missing lines, y equals minus two, and x equals one. That is the first mark.
+The origin is on y equals x, so test two, zero for that line. Zero is at most two, true, so keep below it.
+So R is below both slanting lines, above y equals minus two, and right of x equals one. It has four sides. Shade it.
+Remember. Test a point off each line. Shade the part that passes them all, and label it R.

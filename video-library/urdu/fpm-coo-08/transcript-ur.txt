@@ -1,11 +1,26 @@
-Idea۔ نقشہ کہتا ہے کہ خزانہ درخت سے دس قدم دور ہے، سیدھے راستے پر۔ ایسی دو جگہیں ہیں، درخت کے ہر طرف ایک۔ ایک line پر کسی دیے گئے point سے fixed distance والا point بھی اسی طرح کام کرتا ہے۔ Distance، distance formula سے آتا ہے، جس میں squares ہوتے ہیں۔ تو دی گئی length کو square کریں۔ چھ root پانچ squared برابر چھتیس ضرب پانچ، یعنی ایک سو اسی۔ Line ایک coordinate کو دوسرے کی مدد سے دیتی ہے، تو equation میں ایک unknown رہتا ہے۔ یہ quadratic ہے، اس لیے دو points دیتی ہے۔ Sign کی کوئی condition صرف ایک چن سکتی ہے۔ ان سوالوں میں ایک unknown point، وہ line جس پر وہ ہے، اور ایک length دی ہوتی ہے۔ Coordinates پوچھے جاتے ہیں، اکثر دونوں pairs۔
-
-Method۔ Step ایک: line یا gradient سے ایک coordinate کو دوسرے کی مدد سے لکھیں۔ Step دو: اگر length نہ دی ہو تو پہلے اسے نکالیں۔ Step تین: distance formula استعمال کریں، اسے length squared کے برابر رکھیں، اور solve کریں۔ Step چار: دونوں points نکالیں، پھر sign کی کوئی condition استعمال کریں۔ Traps یہ ہیں: length کو square نہ کرنا، اور غلط line استعمال کرنا۔
-
-Worked Example۔ جنوری دو ہزار بیس۔ Line l ایک ہے y plus دو x minus چار برابر صفر، جو P، a، چھ سے گزرتی ہے۔ Line l دو، P سے گزرتی ہے اور l ایک کے perpendicular ہے۔ R، e، f، l دو پر ہے اور P R برابر چھ root پانچ ہے۔ دونوں possible pairs نکالیں۔ آٹھ marks۔ Part a سے P ہے minus ایک، چھ۔ Line l ایک کا gradient minus دو ہے، تو l دو کا gradient ایک over دو ہے۔ P سے گزرتے ہوئے f برابر e plus تیرہ over دو۔ Step دو: P R squared ایک سو اسی ہے۔ Change in x، e plus ایک ہے۔ Change in y، e plus ایک over دو ہے۔ تو e plus ایک squared، plus اس کا ایک over چار، برابر ایک سو اسی۔ Step تین: پانچ over چار times، e plus ایک squared، برابر ایک سو اسی ہے۔ تو e plus ایک squared برابر ایک سو چوالیس، اور e plus ایک برابر بارہ یا minus بارہ۔ تو e برابر گیارہ یا minus تیرہ۔ Step چار: f نکالیں۔ جب e گیارہ ہو، f بارہ ہے۔ جب e minus تیرہ ہو، f صفر ہے۔ ایک tempting غلط راستہ l ایک استعمال کرنا ہے، کیونکہ اس کی equation printed ہے۔ مگر R، l دو پر ہے، جو perpendicular line ہے۔ تو pairs ہیں گیارہ، بارہ، اور minus تیرہ، صفر۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے: surd کو صحیح square نہ کرنا۔ چھ root پانچ squared تیس نہیں ہے۔ یہ چھتیس ضرب پانچ ہے، یعنی ایک سو اسی۔
-
-Your Turn۔ اب آپ کریں، جون دو ہزار انیس سے۔ A ہے minus ایک، تین۔ B ہے پانچ، چھ۔ P ہے تین، پانچ۔ C ہے m، n، جہاں m positive ہے، اور C P، A B کے perpendicular ہے۔ A، P اور C سے گزرتے circle کا radius پانچ ہے۔ m اور n نکالیں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ A B کا gradient ایک over دو ہے، تو C P کا gradient minus دو ہے، P سے گزرتے ہوئے۔ اس سے n برابر minus دو m plus گیارہ۔ P پر angle نوے degrees ہے، تو A C diameter ہے۔ Radius پانچ ہے، تو A C دس ہے۔ A C squared ایک سو ہے، تو m plus ایک squared، plus n minus تین squared، برابر ایک سو۔ اس سے m minus سات، ضرب، m plus ایک، برابر صفر ملتا ہے۔ m positive ہے، تو m سات ہے، اور n minus تین۔ سب سے عام غلط جواب پانچ کو A C کا distance لے لیتا ہے۔ مگر پانچ radius ہے، تو A C دس ہے۔ یاد رکھیں: line استعمال کریں، length کو square کریں، solve کریں، دونوں points نکالیں، اور sign کی condition استعمال کریں۔
+Friend کہتا ہے: اس straight road پر کھڑے ہو، shop سے exactly ten steps twoر۔ آپ کہاں کھڑے ہوں گے؟ Left جائیں، یا right۔ two جگہیں ہیں۔
+Maths میں road ایک line ہے، اور shop ایک known point۔ Steps ہیں distance۔ Exam میں آپ write کریں: distance.
+Distance، Pythagoras سے آتا ہے۔ Change in x کا square، change in y کا square، اور add۔ یہ distance squared ہے۔
+اور squaring سے two answers آتے ہیں۔ Three squared nine ہے۔ Minus three squared بھی nine ہے۔
+یہ لکھ لیں۔ Distance squared equals change in x squared, plus change in y squared۔
+Root والی length کو square کرنا ہو تو دونوں parts square کریں۔ Six root five squared، thirty-six times five، یعنی one hundred and eighty۔
+Line second equation دیتی ہے۔ تو دونوں کو ساتھ solve کریں۔ یہ simultaneous equations ہیں۔
+Step one۔ Line سے ایک letter کو twoسرے سے لکھیں۔
+Step two۔ Distance equation لکھیں، length کو squared کر کے۔
+Step three۔ Line کو اس میں put کر کے quadratic solve کریں۔ Quadratic میں squared letter ہوتا ہے۔
+Step four۔ دونوں points نکالیں۔ Question sign بتائے، تو صرف وہی رکھیں۔
+Exam trap! Forgetting، یعنی length کو square کرنا بھولنا۔ یا root والا part غلط square کرنا۔
+Second trap۔ Condition پڑھیں۔ اگر e less than zero ہو، تو صرف negative one بچتا ہے۔
+ایک real exam question، January twenty twenty، Paper one R۔ L one ہے y plus two x minus four equals zero۔ L two، P سے گزرتی ہے اور اس کے perpendicular ہے۔ R ہے e, f، L two پر، اور P R ہے six root five۔ Find the two possible pairs of values of e and f. Eight marks.
+First P۔ y ہے six، تو a ہے minus one۔ L one کا gradient minus two۔ So L two کا gradient one half۔ یہ two B marks ہیں۔
+تو L two پر، f minus six equals half of e plus one۔ distance equation: one hundred and eighty equals e plus one squared, plus f minus six squared۔
+Put کریں ایک کو twoسرے میں۔ Five quarters of e plus one squared، one hundred and eighty۔ So e plus one squared is one hundred and forty-four۔
+تو e plus one، plus or minus twelve۔ e eleven اور f twelve، یا e minus thirteen اور f zero۔
+یہ رہی mark scheme۔ Eight marks۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-four، Paper one R۔ C ہے four, seven، earlier part سے۔ D ہے p, q، p less than zero، اور C سے k کے perpendicular line پر۔ C D ہے eight root five۔ Find the coordinates of D. Six marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ k کا gradient one half ہے، تو l کا gradient minus two۔ اس سے q equals fifteen minus two p۔
+Eight root five squared، three hundred and twenty ہے۔ تو four minus p squared, plus two p minus eight squared, اس کے equal۔
+اس سے five lots of p minus four squared بنتا ہے۔ تو p minus four squared sixty-four۔ p، minus four یا twelve۔ p negative ہے، تو D ہے minus four, twenty-three۔
+یاد رکھیں۔ Line، length squared، solve۔ پھر وہ point رکھیں جو fit ہو۔

@@ -1,11 +1,25 @@
-Idea. As r changes, the metal in the can changes. Too thin and tall, it is big. Too wide and flat, it is big again. In between is a lowest point, where the gradient is zero. To differentiate one hundred and eighty pi over r, first rewrite it as one hundred and eighty pi times r to the minus one. The derivative of r to the minus one is minus r to the minus two. Justify means give the evidence. A zero gradient is not enough. The second derivative must be positive for a minimum, or negative for a maximum, and you must say so. So these questions give a formula in one letter. Find the value that makes it a maximum or minimum, justify it, and sometimes find the optimum value.
-
-Method. Step one: rewrite with negative powers and differentiate. Step two: set it to zero and solve. Keep only sensible answers: a length is not negative. Step three: find the second derivative, put in the value, and state its sign. The trap is no justification: saying minimum alone loses marks. Step four: for the optimum value, put the unrounded r into the original formula. Rounding early can change the answer.
-
-Worked example. January twenty twenty two. The cylinder's surface area is two pi r squared, plus one hundred and eighty pi over r. Given that r can vary, find r for which S is a minimum, and justify it. Five marks. Step one: differentiate. The derivative is four pi r, minus one hundred and eighty pi r to the minus two. A tempting wrong route is to differentiate one hundred and eighty pi over r as one hundred and eighty pi. That ignores the r. The correct derivative is minus one hundred and eighty pi over r squared. Step two: set to zero. Four pi r equals one hundred and eighty pi over r squared. Multiply by r squared, divide by four pi: r cubed is forty five. The cube root is three point five five six nine, which is three point five six to three significant figures. Keep the full value. Justify. The second derivative is four pi, plus three hundred and sixty pi over r cubed. With r cubed forty five, that is twelve pi. Positive, so a minimum. Exam answer: r is three point five six, and the second derivative twelve pi is positive, so S is a minimum. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is rounding r early. Using three point five six in later working can change the third significant figure. Keep the full value.
-
-Your turn. Now you try, from June twenty twenty five. V is pi r times three hundred and fifty minus r squared. Given that r can vary, find r for which V is a maximum, and justify. Write your answer, then choose Continue to Answer.
-
-Answer. Expand: V is three hundred and fifty pi r, minus pi r cubed. The derivative is three hundred and fifty pi, minus three pi r squared. Set to zero: r squared is three hundred and fifty over three. So r is ten point eight. The second derivative is minus six pi r, about minus two hundred and four. Negative, so V is a maximum. The most common wrong answer states maximum with no second derivative. A bare statement loses the justification mark. Remember: differentiate, set to zero, solve, then the second derivative with its sign, and keep r unrounded.
+Think of a tin can of cooking oil. A tall thin can uses a lot of metal. A wide flat can also uses a lot. Which shape uses the least?
+Draw how much metal you need. The graph goes down, then up. At the bottom it is flat for a moment.
+Flat means the steepness is zero. In the exam, you write: d S by d r equals nought.
+A flat spot can be the bottom of a cup, or the top of a cap. So you must justify, which means give proof. The second derivative tells you.
+Copy these. At a maximum or minimum, the first derivative is nought.
+A positive second derivative means a minimum. A negative one means a maximum.
+Step one. Differentiate. A letter on the bottom becomes a negative power first.
+Step two. Put the derivative equal to nought, and solve. A length cannot be negative.
+Step three. Differentiate again, put your value in, and say if it is positive or negative.
+Step four. If they ask for the biggest or smallest value, put your number back into the first formula.
+Exam trap! A student writes: r is three point five six, so it is a minimum. There is no proof. Show the second derivative and its sign.
+And never round early. Keep the full value of r in your calculator until the last line.
+A real exam question, January twenty twenty-two, Paper one. A solid cylinder has surface area S. Given that r can vary, use calculus to find r for which S is a minimum, and justify it. Five marks.
+Write one hundred and eighty pi over r as a negative power. Differentiate, and you get four pi r, take away one hundred and eighty pi over r squared.
+Set it to nought. Multiply by r squared, divide by four pi: r cubed is forty five. So r is three point five six.
+Now justify. Differentiate again. With r cubed equal to forty five, it is twelve pi, about thirty seven point seven. Positive.
+So S is a minimum.
+The mark scheme. Differentiate, solve, the value, the second derivative, then the conclusion.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper two. V is pi r, times, three hundred and fifty minus r squared. Find r for which V is a maximum, and justify it. Five marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Multiply out first. Then differentiate: three hundred and fifty pi, minus three pi r squared.
+So r squared is three hundred and fifty over three, and r is ten point eight.
+The second derivative is minus six pi r. That is negative, so V is a maximum.
+Remember. Differentiate, put it equal to nought, solve. Then justify with the second derivative.

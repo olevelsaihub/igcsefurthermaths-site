@@ -1,61 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.313
-Idea. Think of a spill on the floor. It spreads in a circle that grows every second. A rate of change says how fast something grows in one second. Here the area and the radius both grow.
+00:00:01.200 --> 00:00:08.026
+Tip some cooking oil on the kitchen floor. It spreads into a circle. Every second the circle gets bigger.
 
-00:00:12.880 --> 00:00:25.412
-We write a rate with a small d. D A by d t means how fast the area changes as time goes by. D A by d r means how fast the area changes as the radius changes.
+00:00:08.626 --> 00:00:20.897
+A rate means how much something changes each second. d A by d t is how fast the area grows. d r by d t is how fast the radius grows.
 
-00:00:26.000 --> 00:00:33.775
-Rates link like gears. The chain rule says d A by d t equals d A by d r, times d r by d t.
+00:00:21.847 --> 00:00:35.374
+Two rates are joined like links in a bicycle chain. That link is the chain rule. In the exam, you write: d A by d t equals d A by d r, times d r by d t.
 
-00:00:34.360 --> 00:00:40.687
-We also need a formula joining the two quantities. For a circle, the area A is pi r squared.
+00:00:35.974 --> 00:00:42.860
+For a circle, the area is pi r squared. So d A by d r is two pi r.
 
-00:00:41.240 --> 00:00:47.147
-These questions give one rate and ask for another at an instant, which means one exact moment.
+00:00:45.610 --> 00:00:49.568
+Copy the chain rule. You can turn it round to find the rate you want.
 
-00:00:48.280 --> 00:00:57.719
-Method. Step one: write a formula using one letter, like A equals pi r squared. Step two: differentiate it with respect to that letter.
+00:00:50.168 --> 00:00:53.782
+Copy the shapes too. A sphere, and a cone.
 
-00:00:58.280 --> 00:01:06.651
-Step three: write the chain rule, and rearrange it for the rate you want. Step four: find the size at the instant, then substitute it.
+00:00:56.532 --> 00:01:01.264
+Step one. Write a formula for the thing that changes, using one letter.
 
-00:01:07.240 --> 00:01:16.356
-The trap is putting numbers in too early. A plain number has no rate of change, so the working collapses. Formula first, numbers last.
+00:01:01.864 --> 00:01:05.713
+Step two. Differentiate it with respect to that letter.
 
-00:01:17.480 --> 00:01:35.462
-Worked example. June twenty nineteen. Oil leaks and forms a circular pool. Its area is increasing at eight square centimetres per second. Find the rate the radius is increasing when the area is fifty square centimetres, to three significant figures. Six marks.
+00:01:06.313 --> 00:01:10.727
+Step three. Write the chain rule, with the rate they gave you.
 
-00:01:36.040 --> 00:01:43.345
-Step one: the formula and its derivative. The area is pi r squared, so d A by d r is two pi r.
+00:01:11.327 --> 00:01:16.615
+Step four. Find the size at that exact moment, put it in, and solve.
 
-00:01:43.920 --> 00:01:49.295
-Step two: the chain rule. Eight equals two pi r times d r by d t.
+00:01:19.365 --> 00:01:30.304
+Exam trap! The area is fifty. A student puts r equals fifty. Fifty is the area, not the radius. Solve for r first.
 
-00:01:49.880 --> 00:01:58.359
-Step three: find r. Do not use fifty as the radius, because fifty is the area. Solve pi r squared equals fifty.
+00:01:30.904 --> 00:01:38.040
+And to find d r by d t, you divide by d A by d r. Do not multiply.
 
-00:01:58.920 --> 00:02:06.087
-Step four: substitute r. Eight over two pi times three point nine nine gives nought point three one nine.
+00:01:40.790 --> 00:01:58.952
+A real exam question, June twenty nineteen, Paper two. Oil leaks and makes a circular pool. Its area increases at eight square centimetres per second. Find the rate at which the radius is increasing when the area is fifty. Six marks.
 
-00:02:06.640 --> 00:02:17.030
-So the radius is increasing at nought point three one nine centimetres per second. This explanation is by olevels dot com, not an official mark scheme.
+00:01:59.902 --> 00:02:10.004
+Write the given rate: d A by d t equals eight. The area is pi r squared, so d A by d r is two pi r.
 
-00:02:18.160 --> 00:02:28.601
-Common mistake. A common mistake is to multiply when you should divide. To get d r by d t, divide d A by d t by d A by d r.
+00:02:10.604 --> 00:02:17.984
+Now the radius at that moment. Pi r squared equals fifty, so r is three point nine eight nine.
 
-00:02:29.720 --> 00:02:48.204
-Your turn. Now you try, from November twenty twenty three. Oil pours in at twelve cubic centimetres per second, and V is three h cubed. Find the exact rate the height is increasing when V is fifteen hundred and thirty six. Write your answer, then choose Continue to Answer.
+00:02:18.934 --> 00:02:27.923
+Chain rule. d r by d t equals d r by d A, times eight. That means eight divided by two pi r.
 
-00:02:49.320 --> 00:02:59.904
-Answer. Differentiate: d V by d h is nine h squared. Three h cubed is fifteen thirty six, so h cubed is five twelve and h is eight.
+00:02:28.523 --> 00:02:33.225
+The answer is nought point three one nine centimetres per second.
 
-00:03:00.480 --> 00:03:11.861
-Chain rule: twelve equals nine times sixty four, times d h by d t. So d h by d t is twelve over five seventy six, which is one forty eighth.
+00:02:34.175 --> 00:02:40.500
+The mark scheme. The given rate, the derivative, the radius, the chain rule, then accuracy.
 
-00:03:12.440 --> 00:03:22.059
-The common wrong answer multiplies: twelve times five seventy six is six thousand nine hundred and twelve. Far too big, so it loses the mark.
+00:02:41.100 --> 00:02:43.884
+Take a moment... and read the mark scheme.
 
-00:03:22.640 --> 00:03:27.754
-Remember: formula, differentiate, chain rule, then substitute at the instant.
+00:02:54.634 --> 00:03:12.800
+Your turn! November twenty twenty-three, Paper two. Oil pours in at twelve cubic centimetres per second, and V equals three h cubed. Find the exact rate the height is increasing, when V is fifteen hundred and thirty six. Seven marks.
+
+00:03:13.400 --> 00:03:17.647
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:23.397 --> 00:03:31.389
+Answer. The given rate is twelve. Differentiate three h cubed, and you get nine h squared.
+
+00:03:31.989 --> 00:03:39.253
+Three h cubed is fifteen thirty six, so h cubed is five hundred and twelve, and h is eight.
+
+00:03:39.853 --> 00:03:46.707
+The chain rule. Twelve divided by nine times sixty four. That is one over forty eight.
+
+00:03:47.307 --> 00:03:54.915
+Remember. Formula, differentiate, chain rule. Then put in the size at that moment.

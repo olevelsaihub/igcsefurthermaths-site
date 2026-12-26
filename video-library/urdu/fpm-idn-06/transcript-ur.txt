@@ -1,11 +1,25 @@
-Idea۔ Theme park میں آپ کا قد ایک metre سے زیادہ اور دو metres سے کم ہونا چاہیے۔ صرف وہ لوگ سواری کرتے ہیں جو ہر rule پاس کریں۔ Graph پر inequality، x اور y کے بارے میں ایک rule ہے۔ Region وہ تمام points ہیں جو سب rules پاس کریں۔ ایک inequality grid کو دو حصوں میں بانٹتی ہے۔ اس کی line boundary ہے۔ ایک طرف کے points inequality کو true بناتے ہیں۔ دوسری طرف کے false۔ True side معلوم کرنے کے لیے test point استعمال کریں۔ ایسا point چنیں جو line پر نہ ہو، جیسے origin۔ اسے inequality میں رکھیں۔ اگر true ہو تو وہی side shade کریں جس میں وہ point ہے۔ سوال کہتا ہے: show, by shading, the region R۔ آپ وہ ایک region shade کرتے ہیں جہاں ہر inequality true ہو، اور اس میں R لکھتے ہیں۔
-
-Method۔ پہلا step: ہر inequality کے لیے باری باری ایسا test point چنیں جو اس کی line پر نہ ہو۔ Origin سب سے بہتر ہے۔ دوسرا step: بتائیں کہ test point true ہے یا نہیں، اور مطلوبہ side mark کریں۔ تیسرا step: grid کا وہ حصہ تلاش کریں جو ہر line کی مطلوبہ side پر ہو۔ یہ عموماً triangle ہوتا ہے۔ چوتھا step: اسے shade کریں اور R label کریں۔ Trap line پر موجود point کو test کرنا ہے۔ وہ less than or equal sign کے ساتھ ہمیشہ فٹ ہوتا ہے، اس لیے کچھ نہیں بتاتا۔
-
-Worked Example۔ جون دو ہزار تئیس، part b۔ Shade the region R defined by these three inequalities۔ Lines part a سے پہلے ہی draw ہیں۔ ایک mark۔ ہر ایک میں origin test کریں۔ صفر less than or equal to پانچ: true۔ صفر greater than or equal to منفی آٹھ: true۔ صفر less than or equal to تیس: true۔ تو R origin کی طرف ہے۔ Grid پر origin پہلی line کے نیچے، دوسری line کے اوپر، اور تیسری line کے نیچے ہے۔ R تینوں lines کی اسی طرف کا region ہے۔ Lines تین corners پر ملتی ہیں: منفی چار، منفی تین؛ پانچ over تیرہ، پچھتر over تیرہ؛ اور ایک سو ساٹھ over سترہ، چھ over سترہ۔ Shade کرنے کے لیے ان کی ضرورت نہیں۔ غلط راستہ تینوں lines کے نیچے shade کرنا ہے۔ مگر origin دوسری line کے اوپر ہے، اور test نے true کہا۔ تو origin R کے اندر ہونا چاہیے۔ تو triangle shade کریں اور اس میں R لکھیں۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی line پر موجود point test کرنا ہے۔ صفر، پانچ آزمائیں۔ پانچ less than or equal to پانچ، true ہے، دونوں طرف، تو یہ کچھ ثابت نہیں کرتا۔
-
-Your Turn۔ اب آپ کوشش کریں، جنوری دو ہزار بیس سے۔ Part a نے پانچ x plus دو y equals دس، اور y equals x draw کیں۔ Shade and label the region R for these four inequalities۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ پہلے missing lines draw کریں، y equals منفی دو اور x equals ایک۔ Origin، y equals x پر ہے، تو اس line کے لیے point دو، صفر test کریں۔ صفر less than or equal to دو: true۔ باقی تین کے لیے origin سے true، true، اور x greater than or equal to ایک کے لیے false آتا ہے۔ تو R، y equals x کے نیچے، line پانچ x plus دو y equals دس کے نیچے، y equals منفی دو کے اوپر، اور x equals ایک کے دائیں طرف ہے۔ اس کی چار sides ہیں۔ اسے shade کریں اور اس کے اندر R لکھیں۔ عام غلط جواب origin کو y less than or equal to x میں test کرتا ہے۔ Origin اسی line پر ہے، تو test کچھ ثابت نہیں کرتا، اور region اکثر line کے اوپر shade ہو جاتا ہے۔ R لکھنا بھولنے سے بھی mark جاتا ہے۔ یاد رکھیں: ہر inequality کے لیے line سے ہٹ کر point test کریں، overlap تلاش کریں، اسے shade کریں اور R label کریں۔
+آپ کا school cricket team چنتا ہے۔ عمر ten سے زیادہ، اور fifteen سے کم ہو۔ کون آئے گا؟ صرف وہ جو every rule pass کرے۔
+Inequality وہ rule ہے جس میں less than یا more than ہو۔ Graph پر ایک line grid کو دو sides میں کاٹتی ہے۔ ایک side پر rule true ہوتا ہے۔
+کون سی side؟ ایک point test کریں۔ سب سے آسان origin ہے، جہاں x اور y دونوں zero ہیں۔
+Rule میں zero اور zero ڈالیں۔ True ہو تو وہی side چاہیے۔ جو حصہ every rule pass کرے وہ region R ہے۔
+یہ لکھ لیں۔ Mark ملتا ہے correct region shaded پر، in or out۔ مطلب R کو shade کریں، یا جو نہیں چاہیے اسے۔
+Less than or equal to, اور more than or equal to, line کو بھی include کرتے ہیں۔
+Question پڑھیں۔ جیسا shade کرنے کو کہے ویسا کریں، اور اپنے region میں R write کریں۔
+Step one۔ ایک test point لیں جو line پر نہ ہو۔
+Step two۔ اسے ڈالیں۔ True ہو تو وہ side رکھیں۔ False ہو تو دوسری side۔
+Step three۔ ہر inequality کے لیے یہی کریں۔
+Step four۔ وہ area ڈھونڈیں جو سب pass کرے، shade کریں، اور R label کریں۔
+Exam trap! Line پر بیٹھا point test کرنا۔ Point zero, five ہے y equals two x plus five پر۔ Five equals five, تو sides کا nothing پتا چلتا ہے۔
+Line سے off point لیں، جیسے zero, zero۔
+اور less than کا مطلب ہمیشہ نیچے نہیں۔ Test point سے check کریں: four y is more than or equal to x minus eight.
+ایک real exam question، June twenty twenty-three، Paper two۔ Show, by shading, the region R. y is at most two x plus five. Four y is at least x minus eight. Five y plus three x is at most thirty. One mark.
+تینوں lines part a سے آتی ہیں۔ Origin test کریں۔ Zero at most five, true۔ Zero at least minus eight, true۔ Zero at most thirty, true۔
+تو origin, R کے اندر ہے۔ R اس کے گرد triangle ہے، تینوں lines کے بیچ۔ Shade کریں، اور R write کریں۔
+یہ رہی mark scheme۔ ایک mark، correct region کا۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty، Paper one۔ Shade کریں وہ region جہاں y is at most x, five x plus two y is at most ten, y is at least minus two, اور x is at least one. Label it R. Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ پہلے دو missing lines draw کریں، y equals minus two, اور x equals one۔ یہ پہلا mark ہے۔
+Origin تو y equals x پر ہے، تو اس line کے لیے two, zero test کریں۔ Zero at most two, true, تو اس کے نیچے رکھیں۔
+تو R دونوں ترچھی lines سے below, y equals minus two سے اوپر، اور x equals one کے right پر ہے۔ چار sides ہیں۔ Shade کریں۔
+یاد رکھیں۔ ہر line سے ہٹ کر point test کریں۔ جو حصہ سب pass کرے اسے Shade کریں، اور R label کریں۔

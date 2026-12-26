@@ -1,64 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.951
-Idea. You are making a poster with a ribbon border. The distance all the way round the edge is the perimeter. The space inside is the area.
+00:00:01.200 --> 00:00:10.608
+You are making a poster, with a ribbon all round the edge. The ribbon goes round the outside. That distance is called the perimeter.
 
-00:00:09.520 --> 00:00:18.138
-A limit is written as an inequality: a sign that compares two values. Less than thirty for the ribbon. Greater than eight for the paper.
+00:00:11.208 --> 00:00:17.759
+The space inside is the area. For a rectangle, the area is the length times the width.
 
-00:00:18.720 --> 00:00:25.973
-A length can never be zero or negative. So the width is greater than zero. This removes some answers later.
+00:00:18.709 --> 00:00:31.061
+Now someone says: you have only a little ribbon, but the paper must be big. That is a limit. A limit is written as an inequality, less than or greater than.
 
-00:00:26.560 --> 00:00:34.720
-The question gives a shape and limits. It asks for the set of possible values, as a number less than w, less than another number.
+00:00:31.661 --> 00:00:40.450
+And a side can never be zero or negative. You cannot cut a minus three centimetre ribbon. So the width is greater than zero.
 
-00:00:35.840 --> 00:00:44.811
-Method. Step one: write each side using the letter, then the perimeter and area. Step two: solve the perimeter limit like an equation.
+00:00:43.200 --> 00:00:54.447
+Copy these. Do not use less than or equal to, when the question says less than. And write your answer in the form: a, less than w, less than b.
 
-00:00:45.400 --> 00:00:58.219
-Step three: the area limit has a squared term. Compare with zero, factorise, and sketch the U shaped graph. Greater than zero means outside the crossings. Less than zero means between them.
+00:00:55.047 --> 00:01:01.556
+The letters c v mean critical values. These are the points where the two sides are equal.
 
-00:00:58.800 --> 00:01:07.445
-Step four: reject any negative length. Step five: keep the overlap, where every limit is true. The trap is forgetting step four.
+00:01:04.306 --> 00:01:10.379
+Step one. Write the sides using the letter, then write the perimeter and the area.
 
-00:01:08.560 --> 00:01:26.585
-Worked example. November twenty twenty four. Rectangle R is two centimetres longer than it is wide. Its area is greater than eight and its perimeter is less than thirty. Find the possible values of w. Rational means can be written as a fraction. Six marks.
+00:01:10.979 --> 00:01:14.747
+Step two. Solve the perimeter limit like an equation.
 
-00:01:27.160 --> 00:01:31.265
-The width is w. The length is two more, so w plus two.
+00:01:15.347 --> 00:01:22.130
+Step three. For the area, make one side zero, factorise, and find the critical values.
 
-00:01:31.840 --> 00:01:42.050
-Perimeter: two times, w plus w plus two, is less than thirty. That is four w plus four. So w is less than thirteen over two.
+00:01:22.730 --> 00:01:28.309
+Step four. Keep only what is true for both, with no negative lengths.
 
-00:01:42.600 --> 00:01:56.795
-Area: w times, w plus two, is greater than eight. Subtract eight: w squared plus two w minus eight, greater than zero. Factorise: w plus four, times w minus two.
+00:01:31.059 --> 00:01:40.108
+Exam trap! The perimeter goes all the way round: two lengths and two widths. Adding one of each is wrong.
 
-00:01:57.360 --> 00:02:04.744
-Sketch it. It crosses at minus four and two. Greater than zero means above the axis, which is outside the crossings.
+00:01:40.708 --> 00:01:47.843
+Second trap. Greater than zero means outside the two critical values, not between them.
 
-00:02:05.320 --> 00:02:15.899
-A width cannot be negative, so reject w less than minus four. That leaves w greater than two. Now overlap with w less than thirteen over two.
+00:01:48.443 --> 00:01:53.926
+Third trap. The scheme says: both values of x must be positive.
 
-00:02:16.480 --> 00:02:25.684
-A tempting wrong route is the inside region. Test w equals one. The area is three, not greater than eight. So outside is right.
+00:01:56.676 --> 00:02:15.685
+A real exam question, November twenty twenty-four, Paper two. Rectangle R is two centimetres longer than it is wide. Its area is greater than eight, and its perimeter is less than thirty. Find the set of possible values of w. Six marks.
 
-00:02:26.240 --> 00:02:44.771
-So w is greater than two and less than thirteen over two. Check with w equals three. The area is three times five, which is fifteen, more than eight. The perimeter is sixteen, less than thirty. This explanation is by olevels dot com, not an official mark scheme.
+00:02:16.635 --> 00:02:27.979
+The width is w, so the length is w plus two. The perimeter is four w plus four, less than thirty. So w is less than thirteen over two.
 
-00:02:45.880 --> 00:02:56.717
-Common mistake. A common mistake is to add only one length and one width. That gives w less than fourteen. The perimeter is two times, length plus width.
+00:02:28.579 --> 00:02:39.496
+The area is w times w plus two, greater than eight. Take eight across. Factorise: w minus two, times w plus four.
 
-00:02:57.840 --> 00:03:07.075
-Your turn. Now you try, from June twenty twenty five. Find the possible values of x. Write your answer, then choose Continue to Answer.
+00:02:40.096 --> 00:02:51.536
+The critical value is w equals two, because a width cannot be minus four. Above zero is outside, so w is greater than two. Join both.
 
-00:03:08.200 --> 00:03:14.738
+00:02:52.486 --> 00:02:56.048
+The mark scheme. Each step here has its own mark.
+
+00:02:56.648 --> 00:02:59.432
+Take a moment... and read the mark scheme.
+
+00:03:10.182 --> 00:03:28.377
+Your turn! June twenty twenty-five, Paper one R. A rectangle has width x, and length two x plus three. The perimeter is greater than ten, and the area is less than thirty-five. Find x. Seven marks.
+
+00:03:28.977 --> 00:03:33.224
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:38.974 --> 00:03:46.643
 Answer. The perimeter is six x plus six, greater than ten. So x is greater than two thirds.
 
-00:03:15.320 --> 00:03:28.620
-The area gives two x squared plus three x minus thirty five, less than zero. That is two x minus seven, times x plus five. Less than zero means between: minus five and seven over two.
+00:03:47.243 --> 00:04:00.083
+The area is two x squared plus three x, less than thirty-five. Factorise: two x minus seven, times x plus five. Less than zero means between.
 
-00:03:29.200 --> 00:03:37.828
-Overlap: two thirds less than x, less than seven over two. The common wrong answer, from minus five, ignores the perimeter limit.
+00:04:00.683 --> 00:04:05.873
+Now keep where both are true. x is between two thirds and seven over two.
 
-00:03:38.400 --> 00:03:42.972
-Remember: solve each limit, reject negative lengths, keep the overlap.
+00:04:06.473 --> 00:04:12.366
+Remember. Solve each limit, drop negative lengths, and keep the overlap.

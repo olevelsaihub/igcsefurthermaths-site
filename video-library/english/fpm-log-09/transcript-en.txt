@@ -1,11 +1,23 @@
-Idea. Money in a bank can double every year. After x years you have two to the power x. When the unknown is in the power, it is an exponential equation. The special number e is about two point seven one eight. L N is the natural log key, the log to base e. L N of e to the k is just k. It undoes the power. To solve e to the two x equals four, take L N of both sides. Two x equals L N four, so x is L N two. An equation can hide a quadratic. E to the four x is e to the two x, squared. Let u be e to the two x. An exponential is always positive, so u is never zero or negative. In the exam you may meet two curves and an exact answer. Exact means an answer with L N in it, not a decimal.
-
-Method. Step one: for two curves, set the equations equal, and multiply to clear any negative power. Step two: let u be the exponential, and solve the quadratic. Step three: reject any u that is zero or negative. Step four: take L N and simplify. The trap: L N of five plus four is not L N five plus L N four.
-
-Worked example. November twenty twenty. Curve one is y equals five e to the minus two x plus four. Curve two is y equals e to the two x. They meet at A. Find the exact coordinates of A. Four marks. Step one: at A the y values are equal. Set the equations equal. Step two: multiply every term by e to the two x. This gives five, plus four e to the two x, equals e to the four x. Step three: let u be e to the two x. Then u squared minus four u minus five equals zero. This factorises as u minus five, times u plus one. Step four: u is five or minus one. But e to a power is always positive, so reject minus one. Then two x is L N five, so x is a half L N five. Step five: y is e to the two x, which is five. So A is a half L N five, five. This explanation is by olevels dot com, not an official mark scheme. A tempting wrong route is taking L N of both sides straight away. L N of a sum cannot be split. Clear the negative power first.
-
-Common mistake. A common mistake is keeping u equals minus one. You cannot take the log of a negative number. Reject it.
-
-Your turn. Now you try, from June twenty twenty two. Two curves meet at the origin O and at a point A. Show the hidden quadratic, then show that x at A is a third of L N nine. Here is Figure two: curve C and curve D, crossing at O and at A. Write your answer, then choose Continue to Answer.
-
-Answer. Part one. At A the y values are equal. Multiply every term by e to the three x, then collect the terms on one side. Part two. Let u be e to the three x. Then u is one or nine. u equals one gives x equals nought, which is the origin. So at A, e to the three x is nine, and x is a third of L N nine. The most common wrong answer forgets to multiply the one and the nine by e to the three x. Then the printed quadratic never appears. Remember: match bases or take L N, clear negative powers, let u, reject u not above zero.
+Think of a message in your class. One child tells two friends. Each friend tells two more. After how many turns do eight children hear it?
+We write it as two to the power x equals eight. The unknown x is up in the power. This is an exponential equation. Eight is two cubed, so x is three.
+But what if the bases do not match? Then we use a log. A log asks: what power? The natural log, L N, undoes the number e. E is a special number, about two point seven.
+Sometimes there is a hidden quadratic. E to the four x is e to the two x, squared. A quadratic is an equation with a squared term.
+Copy these. L N of e to the k equals k. And e to any power is always bigger than zero.
+So if you get e to the two x equals a minus number, you write: not possible.
+Step one. For two curves, set the y values equal. Multiply to clear any minus power.
+Step two. Look for a hidden quadratic, and solve it.
+Step three. An exponential can never be zero or minus, so throw those away.
+Step four. Take L N, and keep the answer exact. Exact means leave the L N in.
+Exam trap! Never take L N of each part of a sum. L N of nine is not L N five plus L N four.
+And e to the four x is not two lots of e to the two x. It is the two x one, multiplied by itself.
+A real exam question, November twenty twenty, Paper two. Curve one is y equals five e to the minus two x, plus four. Curve two is y equals e to the two x. They cross at A. Find the exact coordinates of A. Four marks.
+At A, the two y values are equal. Now multiply every term by e to the two x. Then move everything to one side.
+This factorises. So e to the two x is five, or minus one. Minus one is not possible.
+Take L N. Two x equals L N five, so x is a half L N five. Then y is five.
+Here is the mark scheme. Two method marks, then an accuracy mark for x, and one for the point.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-two, Paper two R. Two curves meet at O and at A. Show the quadratic in e to the three x. Hence, show that x at A is one third L N nine. Five marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Set the two curves equal. Then multiply every term by e to the three x. Collect on one side, and you reach the printed quadratic.
+Factorise. E to the three x is one, or nine. One gives the origin. So at A it is nine, and x is one third L N nine.
+Remember. Set equal, clear minus powers, solve the quadratic. Reject zero or minus, then take L N.

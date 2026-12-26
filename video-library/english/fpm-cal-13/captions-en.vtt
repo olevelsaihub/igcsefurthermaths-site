@@ -1,55 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.051
-Idea. Zoom in far enough on a smooth curve and it looks like its tangent. Gradient is rise over run, so the rise is about the gradient times the run. A small change in y is about d y by d x times the small change in x.
+00:00:01.200 --> 00:00:09.155
+Picture a hill road that bends. Look at one tiny bit of it under your shoe. It looks almost straight, like a ramp.
 
-00:00:16.640 --> 00:00:35.178
-The rule: delta y, a small change in y, is about d y by d x times delta x, a small change in x. For y equals x squared at x equals two, d y by d x is four. A step of nought point nought one in x gives about nought point nought four in y.
+00:00:09.755 --> 00:00:18.887
+The steepness of that little ramp is d y by d x. So a small step across, times the steepness, gives the small step up.
 
-00:00:35.760 --> 00:00:47.599
-Percentage change is the change divided by the original, times one hundred. If x goes up by three per cent, the small change in x is nought point nought three x, not three.
+00:00:19.837 --> 00:00:34.159
+The little letter delta means a small change in. So delta x is a small change in x. In the exam, you write: delta y is about d y by d x times delta x.
 
-00:00:48.160 --> 00:00:59.604
-So these questions ask you to estimate a change or a percentage change. Differentiate, write the small change in x, use the rule, and divide by y for a percentage.
+00:00:34.759 --> 00:00:48.569
+Your pocket money goes up by three per cent. Is that three rupees? No. It is three out of every hundred of what you had. So a three per cent rise in x is nought point nought three x.
 
-00:01:00.720 --> 00:01:11.523
-Method. Step one: differentiate with respect to the variable that changes. Step two: write the small change in x as a percentage of x, not the bare number.
+00:00:51.319 --> 00:00:55.435
+Copy these two lines. First, the small change rule.
 
-00:01:12.080 --> 00:01:25.215
-Step three: delta y is d y by d x times delta x. Step four: for a percentage, divide by y and multiply by one hundred. The trap is forgetting to divide by y.
+00:00:56.035 --> 00:01:03.066
+Second, the percentage change. Divide the small change by the original, then times one hundred.
 
-00:01:26.320 --> 00:01:43.705
-Worked example. November twenty twenty one. y equals x times e to the minus two x. The value of x increases by three per cent. Estimate the percentage change in y, in terms of x, in the form a times b minus c x. Six marks.
+00:01:05.816 --> 00:01:11.638
+Step one. Differentiate. Differentiate means find the steepness rule.
 
-00:01:44.280 --> 00:01:57.181
-Step one: differentiate the product. The derivative is e to the minus two x, plus x times minus two e to the minus two x. Take out e to the minus two x: one minus two x.
+00:01:12.238 --> 00:01:18.814
+Step two. Write the small change in x as a part of x, never as the bare number.
 
-00:01:57.760 --> 00:02:08.349
-Step two: a three per cent increase means delta x is nought point nought three x. A tempting wrong route is to use three. That is three units, not three per cent.
+00:01:19.414 --> 00:01:23.960
+Step three. Multiply the steepness by the small change in x.
 
-00:02:08.920 --> 00:02:16.470
-Step three: delta y is e to the minus two x, times one minus two x, times nought point nought three x.
+00:01:24.560 --> 00:01:30.914
+Step four. If the question asks for a percentage, divide by y and times one hundred.
 
-00:02:17.040 --> 00:02:25.412
-Step four: divide delta y by y, and multiply by one hundred. The x and the e to the minus two x both cancel.
+00:01:33.664 --> 00:01:44.357
+Exam trap! A three per cent rise, and a student writes delta x equals three. That is three whole units, not three per cent.
 
-00:02:26.000 --> 00:02:41.055
-Nought point nought three times one hundred is three. The estimate is three times one minus two x, per cent. So a is three, b is one, c is two. This explanation is by olevels dot com, not an official mark scheme.
+00:01:44.957 --> 00:01:53.845
+The second trap. You find delta y and stop. That is only an amount. A percentage needs you to divide by y.
 
-00:02:42.160 --> 00:02:51.085
-Common mistake. A common mistake is forgetting to divide by y. Then you have the small change in y, not the percentage change.
+00:01:56.595 --> 00:02:14.452
+A real exam question, November twenty twenty-one, Paper two. y equals x times e to the minus two x. x increases by three per cent. Use calculus to find an estimate for the percentage change in y. Six marks.
 
-00:02:52.200 --> 00:03:08.912
-Your turn. Now you try, from June twenty nineteen. A circle has radius three r and area A. Given that r increases by nought point nought five per cent, estimate the percentage increase in A. Write your answer, then choose Continue to Answer.
+00:02:15.402 --> 00:02:29.299
+Step one. y is two things multiplied, x and e to the minus two x. So use the product rule. Take out e to the minus two x, and one minus two x is left.
 
-00:03:10.040 --> 00:03:23.258
-Answer. The area is pi times three r, squared, which is nine pi r squared. Differentiate: eighteen pi r. The small change in r is nought point zero zero zero five r.
+00:02:29.899 --> 00:02:38.676
+Step two. A three per cent rise means delta x is nought point nought three x. Step three. Multiply.
 
-00:03:23.840 --> 00:03:38.783
-Delta A is eighteen pi r times nought point zero zero zero five r, which is nought point zero zero nine pi r squared. Divide by nine pi r squared, times one hundred: nought point one per cent.
+00:02:39.626 --> 00:02:49.109
+Step four. Divide delta y by y, then times one hundred. The x and the e to the minus two x cancel, top and bottom.
 
-00:03:39.360 --> 00:03:49.171
-The most common wrong answer uses nought point nought five r for delta r. That gives ten per cent. The percentage must be divided by one hundred.
+00:02:49.709 --> 00:02:57.715
+Nought point nought three times one hundred is three. So the change is three, times one minus two x, per cent.
 
-00:03:49.760 --> 00:04:00.116
-Remember: differentiate, write delta x as a fraction of x, use delta y equals d y by d x times delta x, then divide by y.
+00:02:58.665 --> 00:03:05.131
+The mark scheme. Three marks for the derivative, two method marks, and the last accuracy mark.
+
+00:03:05.731 --> 00:03:08.516
+Take a moment... and read the mark scheme.
+
+00:03:19.266 --> 00:03:36.227
+Your turn! June twenty nineteen, Paper one R. A circle has radius three r, and area A. r increases by nought point nought five per cent. Estimate the percentage increase in A. Five marks.
+
+00:03:36.827 --> 00:03:41.074
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:46.824 --> 00:03:57.821
+Answer. The radius is three r, so square all of it. The area is nine pi r squared. Differentiate, and you get eighteen pi r.
+
+00:03:58.421 --> 00:04:10.174
+Nought point nought five per cent means delta r is nought point zero zero zero five r. Then delta A is about d A by d r times delta r.
+
+00:04:10.774 --> 00:04:16.508
+Divide by the area, times one hundred. The estimate is nought point one per cent.
+
+00:04:17.108 --> 00:04:26.209
+Remember. Differentiate, write the small change, multiply. For a percentage, divide by the original.

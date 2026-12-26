@@ -1,11 +1,26 @@
-Idea۔ speed، distance تقسیم time ہے۔ دونوں بدلیں تو speed دونوں کی وجہ سے بدلتی ہے۔ maths میں fraction بھی ایسا ہی ہے۔ اوپر والے حصے کو u اور نیچے والے کو v کہیں، دونوں میں x ہو سکتا ہے۔ Quotient یعنی fraction۔ Quotient rule یہ ہے: bottom ضرب top کی derivative، minus top ضرب bottom کی derivative، اور سب کو bottom squared پر لکھیں۔ square کبھی negative نہیں ہوتا۔ اس لیے constant over square کا sign، constant والا ہی ہوتا ہے۔ اسی سے ہم دکھاتے ہیں کہ gradient ہمیشہ positive ہے یا ہمیشہ negative۔ ان سوالوں میں fraction کو differentiate کرنا ہوتا ہے، کسی point پر gradient نکالنا ہوتا ہے، یا دکھانا ہوتا ہے کہ gradient ہمیشہ positive یا negative ہے۔ سب میں quotient rule لگتا ہے۔
-
-Method۔ Step ایک: top کو u اور bottom کو v کہیں، اور دونوں derivatives لکھیں۔ Step دو: formula لکھیں، bottom پہلے۔ structure صحیح ہو تو method mark ملتا ہے۔ Step تین: top کو احتیاط سے expand کریں، لیکن bottom کو squared ہی رہنے دیں۔ Step چار: gradient کے لیے x کی value ڈالیں، یا بتائیں کہ constant over square کا ایک ہی sign کیوں ہے۔ جال minus sign ہے۔ پورے دوسرے term کو subtract کرنا ہے، اس لیے bracket کو احتیاط سے multiply out کریں۔
-
-Worked Example۔ ایک real question، جون دو ہزار پچیس۔ ایک curve کی equation ہے y برابر، سات minus x، over دو x plus تین۔ یہ point A، ایک over دو، تیرہ over آٹھ سے گزرتی ہے۔ Show کریں کہ A پر gradient، minus سترہ over سولہ ہے۔ تین marks۔ یہ fraction ہے جس کے bottom میں x ہے، اس لیے quotient rule لگائیں۔ top u ہے، سات minus x، derivative minus ایک۔ bottom v ہے، دو x plus تین، derivative دو۔ ڈالیں: bottom ضرب top کی derivative، minus top ضرب bottom کی derivative، over bottom squared۔ top کو expand کریں۔ Minus دو x minus تین، minus چودہ، plus دو x۔ x والے terms cancel ہو جاتے ہیں اور minus سترہ بچتا ہے۔ ایک tempting غلط طریقہ: top کی order الٹ دینا۔ اس سے plus سترہ آتا ہے، sign غلط ہے، اور gradient positive آ جاتا۔ graph دکھاتا ہے کہ A پر curve نیچے جا رہی ہے، اس لیے gradient negative ہی ہونا چاہیے۔ اب x برابر ایک over دو ڈالیں۔ دو x plus تین، ایک plus تین، یعنی چار ہے۔ چار squared سولہ ہے۔ تو gradient، minus سترہ over سولہ ہے، جیسا مطلوب تھا۔ یہ exam-ready answer ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے کہ top الٹی order میں لکھ دیا جائے، یا bottom کو square کرنا بھول جائیں۔ دونوں سے method mark جاتا ہے۔
-
-Your Turn۔ اب آپ کوشش کریں۔ x cubed over cosine تین x کو differentiate کریں۔ یہ جنوری دو ہزار بائیس سے ہے، تین marks۔ u اور v کا نام لیں، quotient rule لگائیں، پھر top کو tidy کریں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ u کو x cubed لیں، derivative تین x squared۔ v کو cosine تین x لیں، derivative minus تین sine تین x۔ minus sign اہم ہے۔ bottom ضرب top کی derivative، minus top ضرب bottom کی derivative، over bottom squared۔ دو minus مل کر plus بن جاتے ہیں۔ تین x squared باہر نکالیں۔ سب سے عام غلط جواب میں bottom کی derivative کے لیے plus تین sine تین x لیا جاتا ہے۔ اس سے top کا plus، minus بن جاتا ہے، اور accuracy marks ضائع ہوتے ہیں۔ یاد رکھیں: u اور v کا نام لیں، لکھیں bottom ضرب d u، minus top ضرب d v، over bottom squared، پھر صرف top کو expand کریں۔
+کچھ friends samosas کی ایک plate share کرتے ہیں۔ ہر share ہے samosas divided by friends۔ اگر دونوں numbers بدلیں، تو share کتنی تیزی سے بدلے گا؟
+جس fraction میں top اور bottom دونوں پر x ہو، اسے quotient کہتے ہیں۔ Top کو u اور bottom کو v کہتے ہیں۔ Exam میں آپ write کریں: y equals u over v.
+Derivative یعنی کوئی چیز کتنی تیزی سے بدلتی ہے۔ Quotient کے لیے: v times derivative of u, minus u times derivative of v, all over v squared.
+یہ لکھ لیں۔ Scheme میں method mark ہے: attempt at the quotient rule.
+Numerator، یعنی top، must be the difference of two terms. Difference یعنی ایک میں سے دوسرا minus کرنا۔
+Denominator یعنی bottom۔ Square کبھی negative نہیں ہوتا، تو ہم say کرتے ہیں: denominator always positive.
+تو اگر top ایک negative number ہو، تو پورا gradient negative ہے۔ Gradient یعنی curve کتنی steep ہے۔
+Step one۔ u اور v کو name کریں، اور دونوں derivatives نکالیں۔
+Step two۔ چاروں کو rule میں ڈالیں، v پہلے۔
+Step three۔ Top کو expand اور collect کریں۔ Bottom کو squared ہی رہنے دیں۔
+Step four۔ x کی value ڈالیں، یا لکھیں کہ sign کبھی کیوں نہیں بدلتا۔
+Exam trap! Top پر order بہت matter کرتا ہے۔ u پہلے لکھنا wrong ہے، کیونکہ ہر sign الٹ جاتا ہے۔ Start v سے کریں۔
+اور minus کرتے وقت bracket رکھیں۔ Minus, bracket seven minus x, times two, ہوتا ہے minus fourteen plus two x.
+ایک real exam question، June twenty twenty-five، Paper two۔ y equals seven minus x, over two x plus three۔ A ہے point one half, thirteen eighths۔ Show that the gradient of C at A is minus seventeen sixteenths. Three marks.
+Top u ہے seven minus x، تو اس کا derivative minus one۔ Bottom v ہے two x plus three، تو اس کا derivative two۔
+اب rule میں Put کریں۔ v times minus one, minus u times two, over v squared. اس line پر M mark ملتا ہے۔
+Top کو Expand کریں: minus two x, minus three, minus fourteen, plus two x۔ x والے terms cancel، leaving minus seventeen.
+اب x equals one half ڈالیں۔ Two x plus three ہے four، اور four squared sixteen۔ تو gradient ہے minus seventeen sixteenths, as required.
+یہ رہی mark scheme۔ Rule کا method mark، پھر substitution، پھر printed answer۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty-two، Paper two R۔ Differentiate with respect to x: x cubed over cos three x۔ Differentiate یعنی derivative نکالیں۔ Three marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ u ہے x cubed، تو اس کا derivative three x squared۔ v ہے cos three x، تو اس کا derivative minus three sine three x۔
+اب rule: v times du, minus u times dv, over cos squared three x.
+دو minus signs مل کر plus بنتے ہیں، تو top کے آخر میں ہے plus three x cubed sine three x.
+یاد رکھیں۔ v first، پھر take away، پھر v squared سے divide۔ اور cos کا differentiate minus sine ہوتا ہے۔

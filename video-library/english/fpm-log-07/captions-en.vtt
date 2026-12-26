@@ -1,58 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.609
-Idea. Think of a game where you ask: what power of two gives eight? The answer is three. We write that as log, base two, of eight, equals three. A logarithm is the power. The base is the number being raised.
+00:00:01.200 --> 00:00:08.929
+Think of a game on a mobile phone. Your points double each level. Start with one. How many doubles to reach eight?
 
-00:00:14.160 --> 00:00:27.898
-Adding logs with the same base means multiplying what is inside. Log two of four is two, and log two of eight is three. Add them: five. That is log two of thirty two. This is the product law.
+00:00:09.529 --> 00:00:22.154
+Three doubles. A log asks exactly this: what power? So log, base two, of eight, is three. The base is the number we keep multiplying.
 
-00:00:28.480 --> 00:00:39.765
-Subtracting logs means dividing inside. A number in front moves up as a power: two log three is log of three squared. These are the quotient law and the power law.
+00:00:23.104 --> 00:00:29.616
+Now logs have their own rules. Adding two logs with the same base means multiplying what is inside.
 
-00:00:40.320 --> 00:00:52.522
-Once there is one log on each side, remove them. If log a of P equals log a of Q, then P equals Q. If log a of P equals a number c, then P is a to the power c.
+00:00:30.216 --> 00:00:35.859
+Taking away means dividing inside. And a number in front can jump up as a power.
 
-00:00:53.080 --> 00:01:01.249
-So in these questions, you are given an equation with logs. You combine them into one log, remove it, and solve what is left.
+00:00:38.609 --> 00:00:45.605
+Copy these. When there is one log on each side, with the same base, the insides are equal.
 
-00:01:02.360 --> 00:01:17.438
-Method. Step one: make sure every log has the same base. If not, change the base. Step two: move numbers in front inside as powers, and write plain numbers as logs. Step three: use the laws to make one log.
+00:00:46.205 --> 00:00:51.046
+And if one log equals a number, the inside equals the base to that number.
 
-00:01:18.000 --> 00:01:30.297
-Step four: remove the log. Step five: solve, then check that no log has zero or a negative inside. The trap: log of x plus three is not log x plus log three.
+00:00:53.796 --> 00:00:57.392
+Step one. Make every log have the same base.
 
-00:01:31.400 --> 00:01:43.363
-Worked example. June twenty twenty one. n satisfies log a of n equals log a of three, plus log a of two n minus one. Find the value of n. Three marks.
+00:00:57.992 --> 00:01:02.619
+Step two. Use the rules to make one log on each side.
 
-00:01:43.920 --> 00:01:53.583
-Step one: the base is already the same, so combine the right side. Adding logs means multiplying inside. Three times two n minus one.
+00:01:03.219 --> 00:01:07.130
+Step three. Remove the log, and solve what is left.
 
-00:01:54.160 --> 00:02:04.125
-Step two: one log each side, so remove the logs. n equals three times two n minus one. Expand: n equals six n minus three.
+00:01:07.730 --> 00:01:18.509
+Step four. Check your answer. You can only take the log of a number bigger than zero. A minus number has no log, so that answer must be thrown away.
 
-00:02:04.680 --> 00:02:17.829
-A tempting wrong route adds the insides: n equals three plus two n minus one. That gives n equals minus two. But then log of n is log of a negative number. It does not exist.
+00:01:21.259 --> 00:01:31.875
+Exam trap! Adding logs does not mean adding the insides. Log three plus log x is log of three times x.
 
-00:02:18.400 --> 00:02:24.575
-Step three: solve. Take n from both sides: three equals five n. So n is three fifths.
+00:01:32.475 --> 00:01:37.618
+And a number in front of a log must go up as a power first, before you add.
 
-00:02:25.160 --> 00:02:40.366
-Step four: check. n is positive, and two n minus one is one fifth, also positive. Both logs exist, so n equals three fifths. This explanation is by olevels dot com, not an official mark scheme.
+00:01:40.368 --> 00:01:57.338
+A real exam question, June twenty twenty-one, Paper one. n satisfies this: log a of n equals log a of three, plus log a of two n minus one. Find the value of n. Three marks.
 
-00:02:41.480 --> 00:02:55.645
-Common mistake. A common mistake is to split a sum inside a log. Log base two of four plus four is log two of eight, which is three. But log two of four plus log two of four is four. They are not equal.
+00:01:58.288 --> 00:02:07.640
+The base is already the same. So combine the right side. Adding logs means multiplying inside. This earns the first M mark.
 
-00:02:56.760 --> 00:03:07.233
-Your turn. Now you try, from June twenty twenty two. Solve this equation. The unknown is the base a. Write your answer, then choose Continue to Answer.
+00:02:08.240 --> 00:02:16.051
+Now one log on each side. Remove the logs. n equals three, times two n minus one.
 
-00:03:08.360 --> 00:03:17.027
-Answer. Inside the bracket, add logs: four times sixteen is sixty four. So two times log a of sixty four equals one.
+00:02:16.651 --> 00:02:30.222
+Open the bracket: n equals six n minus three. So five n is three, and n is three fifths. It is bigger than a half, so two n minus one stays positive.
 
-00:03:17.600 --> 00:03:33.033
-The two in front moves inside as a power. Sixty four squared is four thousand and ninety six. So log a of four thousand and ninety six equals one. Remove the log: a to the power one equals four thousand and ninety six.
+00:02:31.172 --> 00:02:35.997
+Here is the mark scheme. Two method marks, and one accuracy mark.
 
-00:03:33.600 --> 00:03:42.773
-The most common wrong answer is a equals sixty four. The two in front was forgotten. Then two times log of sixty four is two, not one.
+00:02:36.597 --> 00:02:39.382
+Take a moment... and read the mark scheme.
 
-00:03:43.360 --> 00:03:47.981
-Remember: same base, powers inside, one log, remove it, then check.
+00:02:50.132 --> 00:03:03.476
+Your turn! June twenty twenty-two, Paper one R. Two, times the bracket, log a of four plus log a of sixteen, equals one. Solve it for a. Three marks.
+
+00:03:04.076 --> 00:03:08.323
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:14.073 --> 00:03:25.196
+Answer. Inside the bracket, four times sixteen is sixty four. So two log a sixty four is one, and log a sixty four is a half.
+
+00:03:25.796 --> 00:03:37.692
+Remove the log. a to the power a half is sixty four. That means the square root of a is sixty four. Square it: a is four thousand and ninety six.
+
+00:03:38.642 --> 00:03:46.863
+Remember. Same base, one log, remove it, solve. Then check the inside of every log.

@@ -1,61 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.425
-Whirl a ball on a string, then let go. It flies off in a straight line that touches the circle at one point. In maths, that line is called a tangent.
+00:00:01.200 --> 00:00:13.523
+Spin a ball on a string, then let go. It flies off in a straight line. That line just touches the circle at one point. What do we call it?
 
-00:00:12.000 --> 00:00:24.536
-Gradient means steepness: how much y rises per step along x. A curve has a different gradient at each point: it is d y by d x at that x. The tangent has that same gradient.
+00:00:14.473 --> 00:00:25.457
+A tangent is a straight line that touches a curve at one point. It has the same steepness as the curve there. Steepness is called the gradient.
 
-00:00:25.120 --> 00:00:31.465
-With the gradient m and the point, write the straight line: y minus y one equals m times x minus x one.
+00:00:26.057 --> 00:00:37.154
+Differentiate the curve, then put x in. In the exam, you write: d y by d x. That number is m, the gradient.
 
-00:00:32.040 --> 00:00:41.618
-These questions ask for the equation of a tangent, or where it meets an axis. On the x-axis, y is zero. On the y-axis, x is zero.
+00:00:38.104 --> 00:00:50.899
+Then use the straight line formula. y minus y one equals m times, x minus x one. Here x one and y one are the point where it touches.
 
-00:00:42.720 --> 00:00:57.159
-Step one: find the point. If only x is given, put it into the curve for y. Step two: differentiate, then put x into d y by d x. That is the gradient.
+00:00:53.649 --> 00:01:00.267
+Copy these. First, the gradient of the tangent is d y by d x at that point.
 
-00:00:57.720 --> 00:01:09.599
-Step three: write y minus y one equals m times x minus x one. Step four: rearrange as asked, or put y or x equal to zero for an axis.
+00:01:00.867 --> 00:01:05.640
+Second, the equation of the tangent, with your point inside it.
 
-00:01:10.160 --> 00:01:18.345
-The trap: using the height as the gradient. The curve gives the height. Only d y by d x gives the gradient.
+00:01:06.240 --> 00:01:13.481
+Meeting the x-axis means y equals zero. The axis is the flat line along the bottom.
 
-00:01:19.480 --> 00:01:44.812
-November twenty twenty. Curve C one is y equals five e to the minus two x, plus four. Curve C two is y equals e to the two x. They meet at A. The tangent at A to C one meets the x-axis at B. Show that the x coordinate of B is a half of five plus ln five. Five marks.
+00:01:16.231 --> 00:01:22.058
+Step one. Find the point. Put x into the curve if you need y.
 
-00:01:45.400 --> 00:01:59.281
-Step one: the point. Part a finds A. Set the curves equal, let u be e to the two x, and solve: u is five. So x is a half ln five, and y is five.
+00:01:22.658 --> 00:01:27.667
+Step two. Differentiate, and put x in to get m.
 
-00:01:59.840 --> 00:02:12.623
-Step two: the gradient. Differentiate C one: minus ten e to the minus two x. At A, e to the minus two x is one fifth, so the gradient is minus two.
+00:01:28.267 --> 00:01:32.058
+Step three. Put m and the point into the line.
 
-00:02:13.200 --> 00:02:20.524
-Step three: the tangent. y minus five equals minus two times x minus a half ln five.
+00:01:32.658 --> 00:01:38.283
+Step four. If it asks where the line meets an axis, put zero in.
 
-00:02:21.080 --> 00:02:28.968
-Step four: B is on the x-axis, so y is zero. Minus five equals minus two times the bracket, so the bracket is five over two.
+00:01:41.033 --> 00:01:51.440
+Exam trap! The y value of the point is its height. It is not the gradient. The gradient comes from d y by d x.
 
-00:02:29.520 --> 00:02:40.684
-Add a half ln five. x is five over two plus a half ln five, which is a half of five plus ln five. That is the printed result.
+00:01:52.040 --> 00:02:01.316
+And keep your minus signs. Minus five equals minus two times a bracket. The bracket is plus five over two.
 
-00:02:41.240 --> 00:02:53.716
-A tempting wrong route is to use five, the height at A, as the gradient. The gradient must be d y by d x, which is minus two. This explanation is by olevels dot com, not an official mark scheme.
+00:02:04.066 --> 00:02:31.121
+A real exam question, November twenty twenty, Paper two. The curve is y equals five e to the minus two x, plus four. The point A on it has y equals five. The tangent at A meets the x-axis at B. Show that the x coordinate of B is a half of, five plus ln five. Five marks.
 
-00:02:54.840 --> 00:03:03.340
-A common mistake is a sign slip when finding the intercept. Minus five divided by minus two is positive.
+00:02:32.071 --> 00:02:43.898
+Part a gives the point A. Its x is a half ln five, and its y is five. Ln is a button on your calculator, the natural log.
 
-00:03:04.440 --> 00:03:21.508
-Now you try, from January twenty twenty two. The curve is y equals four root x, and A is nine, twelve. The tangent at A meets the x-axis at T. Find T. Write your answer, then choose Continue to Answer.
+00:02:44.498 --> 00:02:52.097
+Differentiate. We get minus ten e to the minus two x. That is the first M mark.
 
-00:03:22.640 --> 00:03:35.519
-Write y as four x to the one half. The derivative is two x to the minus one half, which is two over root x. At x equals nine, that is two thirds.
+00:02:52.697 --> 00:02:58.581
+At A, e to the minus two x is one fifth. So the gradient is minus two.
 
-00:03:36.080 --> 00:03:50.208
-Tangent: y minus twelve equals two thirds times x minus nine. Put y equals zero. Then x minus nine is minus eighteen, so x is minus nine. T is minus nine, nought.
+00:02:59.181 --> 00:03:06.734
+Now the tangent. y minus five equals minus two, times x minus a half ln five.
 
-00:03:50.760 --> 00:03:59.193
-The most common wrong answer loses the minus sign and gets twenty seven. But the gradient is positive, so T must be to the left of A.
+00:03:07.684 --> 00:03:21.819
+On the x-axis, y is zero. So minus five equals minus two times the bracket. The bracket is five over two. Add a half ln five, and we are there.
 
-00:03:59.760 --> 00:04:06.623
-Remember: point, gradient from d y by d x, line through the point, then set y or x to zero for an axis.
+00:03:22.769 --> 00:03:28.760
+The mark scheme. Differentiate, find the gradient, write the line, then reach the printed answer.
+
+00:03:29.360 --> 00:03:33.233
+Take a moment... and read the mark scheme.
+
+00:03:43.983 --> 00:04:03.331
+Your turn! January twenty twenty-two, Paper two R. y equals four root x. A is the point nine, twelve. The tangent to C at A meets the x-axis at T. Find the coordinates of T. Five marks.
+
+00:04:03.931 --> 00:04:08.980
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:04:14.730 --> 00:04:25.569
+Answer. d y by d x is two over root x. At x equals nine, root nine is three, so the gradient is two thirds.
+
+00:04:26.169 --> 00:04:32.480
+The tangent is y minus twelve equals two thirds, times x minus nine.
+
+00:04:33.080 --> 00:04:42.860
+Put y equals zero. x minus nine is minus eighteen. So x is minus nine, and T is minus nine, zero.
+
+00:04:43.810 --> 00:04:51.541
+Remember. Point, gradient, line. And on the x-axis, y is always zero.

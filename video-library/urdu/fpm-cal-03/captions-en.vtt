@@ -1,61 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.513
-In a car, speed is the rate of change of distance, and acceleration is the rate of change of speed. In maths, differentiating twice gives the second derivative, d two y by d x squared.
+00:00:01.200 --> 00:00:11.815
+On a motorbike, the meter shows how fast your distance changes. That is speed. But how fast does the speed itself change?
 
-00:00:13.080 --> 00:00:28.331
-Some functions link to their own derivatives. Take y equals sine two x. Its derivative is two cosine two x. Differentiate again: minus four sine two x. That is minus four y.
+00:00:12.415 --> 00:00:23.762
+In maths, the first change is d y by d x. Change it again, and you get d two y by d x squared. That is the second derivative.
 
-00:00:28.920 --> 00:00:40.666
-In an exam the relation is printed. Show that means every step must be on the page: differentiate twice, substitute, and collect until you reach exactly the printed result.
+00:00:24.712 --> 00:00:36.894
+Some exam equations join three things: y, its first derivative, and its second derivative. Like three friends who must add up to nought.
 
-00:00:41.800 --> 00:00:55.496
-Step one: find d y by d x with the product rule and take out the common factor. Step two: differentiate again. A tidy first derivative makes the second easier.
+00:00:37.494 --> 00:00:44.362
+Show that means the answer is already printed. You must write every step until you reach it.
 
-00:00:56.080 --> 00:01:06.693
-Step three: substitute into the left side. Step four: collect the sine and cosine coefficients. They must give exactly the printed result.
+00:00:47.112 --> 00:00:51.720
+Copy these. The product rule, for two things multiplied.
 
-00:01:07.280 --> 00:01:12.793
-The trap: in the second derivative, differentiate the factor and the bracket, not only the bracket.
+00:00:52.320 --> 00:01:00.770
+For sine two x, the derivative is two cosine two x. For cosine two x, it is minus two sine two x.
 
-00:01:13.920 --> 00:01:30.592
-A real question from January twenty twenty. Given y equals e to the three x times sine two x, show that d two y by d x squared, minus six d y by d x, plus thirteen y, equals nought. Eight marks.
+00:01:01.370 --> 00:01:05.764
+And e to the three x gives back itself, times three.
 
-00:01:31.160 --> 00:01:42.834
-First derivative, by the product rule. Three e to the three x sine two x, plus e to the three x times two cosine two x. Take out e to the three x.
+00:01:08.514 --> 00:01:15.187
+Step one. Differentiate once, with the product rule. Then take out the e part.
 
-00:01:43.400 --> 00:01:54.587
-Differentiate again. Three e to the three x times the bracket, plus e to the three x times the bracket's derivative: six cosine two x minus four sine two x.
+00:01:15.787 --> 00:01:22.515
+Step two. Differentiate again. Collect the sine terms and the cosine terms.
 
-00:01:55.160 --> 00:02:03.734
-Collect inside the bracket. Sine terms: nine minus four is five. Cosine terms: six plus six is twelve.
+00:01:23.115 --> 00:01:27.749
+Step three. Substitute all three into the left side of the equation.
 
-00:02:04.320 --> 00:02:11.611
-Now substitute into the left side. The second derivative, minus six times the first derivative, plus thirteen times y.
+00:01:28.349 --> 00:01:35.594
+Step four. Add up the sines, add up the cosines, and write equals nought.
 
-00:02:12.200 --> 00:02:23.851
-Collect. Sine: five minus eighteen plus thirteen is nought. Cosine: twelve minus twelve is nought. So the whole expression is nought, as required.
+00:01:38.344 --> 00:01:51.272
+Exam trap! The second time, a student differentiates only the bracket. But e to the three x is still multiplying it. Use the product rule again.
 
-00:02:24.440 --> 00:02:34.264
-A tempting wrong route is to differentiate only the bracket. That misses the first product term, so the sines and cosines would not cancel.
+00:01:51.872 --> 00:01:58.829
+And for e to the minus t, the derivative has a minus sign. Lose it, and the proof fails.
 
-00:02:34.840 --> 00:02:41.941
-So the left side equals nought, as required. This explanation is by olevels dot com, not an official mark scheme.
+00:02:01.579 --> 00:02:15.991
+A real exam question, January twenty twenty, Paper two. Given that y equals e to the three x sine two x, show that the equation on the card is true. Eight marks.
 
-00:02:43.080 --> 00:02:52.225
-A common mistake is the sign of the derivative of e to the minus t. It is minus e to the minus t, not plus.
+00:02:16.941 --> 00:02:29.505
+First derivative. Differentiate e to the three x, keep the sine. Then keep e, differentiate the sine. Now take out e to the three x.
 
-00:02:53.360 --> 00:03:11.466
-Now you try, from November twenty twenty. Given x equals e to the minus t sine two t, show that d two x by d t squared, plus two d x by d t, plus five x, equals nought. Write your answer, then choose Continue to Answer.
+00:02:30.105 --> 00:02:37.466
+Differentiate again, with the product rule. Three times the whole thing, then the bracket's own derivative.
 
-00:03:12.600 --> 00:03:24.029
-Product rule, then factorise. Differentiate again: minus e to the minus t times the bracket, plus e to the minus t times the bracket's derivative.
+00:02:38.416 --> 00:02:46.934
+Collect. Nine sines take away four sines is five. Six cosines add six cosines is twelve.
 
-00:03:24.600 --> 00:03:36.542
-Substitute. Cosine: minus four plus four is nought. Sine: minus three, minus two, plus five is nought. So the expression is nought, as required.
+00:02:47.534 --> 00:02:55.291
+Now substitute into the left side: the second derivative, minus six times the first, plus thirteen y.
 
-00:03:37.120 --> 00:03:47.640
-The most common wrong answer uses plus e to the minus t for the derivative. The cosine terms then add to eight, not nought, and the proof fails.
+00:02:55.891 --> 00:03:07.798
+Sines: five, take away eighteen, add thirteen, is nought. Cosines: twelve take away twelve is nought. So the left side equals nought.
 
-00:03:48.200 --> 00:03:56.747
-Remember: differentiate twice, factorising each time, substitute all three terms, then collect sines and cosines to reach the printed result.
+00:03:08.748 --> 00:03:15.825
+The mark scheme. Marks for both derivatives, then for substituting, simplifying, and a clean ending.
+
+00:03:16.425 --> 00:03:20.298
+Take a moment... and read the mark scheme.
+
+00:03:31.048 --> 00:03:45.709
+Your turn! November twenty twenty, Paper two R. x equals e to the minus t, sine two t. Show that the equation on the card is true. Eight marks.
+
+00:03:46.309 --> 00:03:51.358
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:57.108 --> 00:04:06.486
+Answer. The first derivative is e to the minus t, times: two cosine two t, minus sine two t.
+
+00:04:07.086 --> 00:04:17.183
+Differentiate again with the product rule, and collect. You get e to the minus t, times: minus four cosine, minus three sine.
+
+00:04:17.783 --> 00:04:28.377
+Substitute all three. Cosines: minus four, add four, is nought. Sines: minus three, minus two, add five, is nought.
+
+00:04:28.977 --> 00:04:38.047
+Remember. Differentiate twice, substitute, collect. And write the printed ending.

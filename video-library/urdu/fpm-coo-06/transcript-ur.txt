@@ -1,11 +1,24 @@
-Idea۔ ایک سڑک railway کو right angles پر cross کرتی ہے۔ سڑک railway کے perpendicular ہے۔ Perpendicular gradient، negative reciprocal ہے: اسے الٹا کریں اور sign بدل دیں۔ Perpendicular bisector، line segment کو بیچ سے right angle پر کاٹتا ہے۔ تو وہ midpoint سے گزرتا ہے، اور اس کا gradient، segment کے gradient کا negative reciprocal ہے۔ کسی بھی line کے لیے gradient اور ایک point چاہیے۔ Perpendicular line کا gradient perpendicular rule سے آتا ہے۔ Point یا دیا ہوتا ہے، یا midpoint ہوتا ہے، یا ratio سے آتا ہے۔ ان سوالوں میں کہا جاتا ہے کہ ایک line کسی دوسری کے perpendicular ہے اور ایک point سے گزرتی ہے۔ اکثر equation printed ہوتی ہے، تو آپ کو اسی تک exactly پہنچنا ہوتا ہے۔
-
-Method۔ Step ایک: دی گئی line یا segment کا gradient نکالیں۔ Step دو: negative reciprocal لیں۔ Step تین: وہ point نکالیں جس سے نئی line گزرتی ہے۔ Step چار: gradient اور point کو y minus y ایک برابر m، x minus x ایک میں رکھیں۔ Fractions ختم کریں اور مانگی گئی form میں rearrange کریں۔ Trap یہ ہے کہ غلط point یا غلط gradient استعمال ہو جائے۔
-
-Worked Example۔ جنوری دو ہزار بائیس۔ L ایک ہے y minus دو x minus چھ برابر صفر۔ Point P، دو، a، L ایک پر ہے۔ L دو، L ایک کے perpendicular ہے اور P سے گزرتی ہے۔ Show کریں کہ L دو کی ایک equation ہے x plus دو y minus بائیس برابر صفر۔ چار marks۔ پہلے point P۔ L ایک میں x برابر دو رکھیں: a minus چار minus چھ برابر صفر۔ تو a دس ہے، اور P ہے دو، دس۔ اب gradient۔ L ایک کو y برابر دو x plus چھ کی شکل میں rearrange کریں۔ اس کا gradient دو ہے۔ Perpendicular gradient minus ایک over دو ہے۔ اب equation۔ y minus دس برابر minus ایک over دو، ضرب، x minus دو۔ یہ line P سے صحیح gradient کے ساتھ گزرتی ہے۔ Fraction ختم کرنے کے لیے دو سے multiply کریں: دو y minus بیس برابر minus x plus دو۔ سب کچھ ایک طرف لے جائیں: x plus دو y minus بائیس برابر صفر۔ یہی printed equation ہے۔ ایک tempting غلط راستہ صرف reciprocal، یعنی ایک over دو، استعمال کرنا ہے۔ تب line ہے x minus دو y plus اٹھارہ برابر صفر، جو printed equation نہیں ہے۔ تو L دو کی ایک equation ہے x plus دو y minus بائیس برابر صفر، جیسا چاہیے تھا۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے: آدھا rule کرنا۔ کچھ students صرف sign بدلتے ہیں، یا صرف الٹا کرتے ہیں۔ دو کا perpendicular gradient minus ایک over دو ہے۔ دونوں steps چاہییں۔
-
-Your Turn۔ اب آپ کریں، جنوری دو ہزار تیئیس سے۔ Line l کا gradient minus ایک over بارہ ہے اور وہ A، تین، دس سے گزرتی ہے۔ Line k، l کے perpendicular ہے اور A سے گزرتی ہے۔ k کی equation، y برابر m x plus c کی form میں نکالیں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ l کا gradient minus ایک over بارہ ہے۔ اسے الٹا کریں تو minus بارہ، پھر sign بدلیں تو plus بارہ۔ تو k کا gradient بارہ ہے۔ Point A ہے تین، دس۔ y minus دس برابر بارہ، ضرب، x minus تین استعمال کریں۔ Multiply out کریں: y minus دس برابر بارہ x minus چھتیس۔ تو y برابر بارہ x minus چھبیس۔ A check کریں: بارہ ضرب تین، minus چھبیس، دس ہے۔ سب سے عام غلط جواب صرف sign بدلتا ہے اور ایک over بارہ لیتا ہے۔ وہ line perpendicular نہیں ہے۔ الٹا کریں اور sign بدلیں۔ یاد رکھیں: gradient، negative reciprocal، ایک point، پھر مانگی گئی form میں equation۔
+ایک چھوٹی street سوچیں جو main road سے perfect square corner پر نکلتی ہے۔ Street road کے perpendicular ہے۔ Exam میں آپ write کریں: perpendicular.
+کسی line کی rule لکھنے کو two چیزیں چاہییں۔ Steepness، یعنی gradient، اور one point جس سے line گزرے۔
+Perpendicular line کے لیے old gradient لیں، flip کریں، اور sign change کریں۔
+ایک اور word۔ Bisector کسی چیز کے two equal حصے کرتا ہے، جیسے roti کو middle سے کاٹنا۔ Perpendicular bisector، line کو half کرتا ہے، square corner پر۔
+یہ لکھ لیں۔ The perpendicular gradient is minus one over m.
+Perpendicular bisector midpoint سے گزرتا ہے۔ Midpoint یعنی آدھے راستے کا point: دونوں x add کر کے half کریں، y کا بھی same کریں۔
+Step one۔ Given line کا gradient نکالیں۔
+Step two۔ Flip کریں، اور sign change کریں۔
+Step three۔ وہ point ڈھونڈیں جس سے new line گزرتی ہے۔ وہ given ہو سکتا ہے، یا midpoint۔
+Step four۔ دونوں کو line formula میں ڈالیں، پھر مانگی گئی form میں rearrange کریں۔
+Exam trap! آدھا کام کرنا۔ Two کے لیے صرف flipping سے one half آتا ہے۔ یہ wrong ہے۔ آپ کو minus one half چاہیے۔
+Second trap۔ Perpendicular bisector کے لیے line کا end استعمال نہ کریں۔ اس کا middle لیں۔
+ایک real exam question، January twenty twenty-two، Paper one۔ L one ہے y minus two x minus six equals zero۔ P ہے two, a، اور اس پر ہے۔ L two، L one کے perpendicular ہے اور P سے گزرتی ہے۔ Show that an equation of L two is x plus two y minus twenty-two equals zero. Four marks.
+پہلے P۔ Put x equals two۔ a minus four minus six zero ہے، تو a ہے ten۔ اب L one کو rearrange کریں۔ y equals two x plus six، تو gradient two ہے۔
+تو L two کا gradient minus one half ہے۔ یہ B mark ہے۔ Then y minus ten equals minus one half, times, x minus two۔
+Multiply کریں two سے۔ Two y minus twenty equals minus x plus two۔ Move کریں سب ایک side پر، اور printed line آ جاتی ہے۔
+یہ رہی mark scheme۔ ایک mark gradient کا، پھر line، پھر exact printed answer۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty-two، Paper one R۔ A ہے one, seven۔ B ہے nine, three۔ Line l، A B کی perpendicular bisector ہے۔ Find an equation of l. Five marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+Answer۔ A B کا midpoint five, five ہے۔
+A B کا gradient minus four over eight، یعنی minus one half۔ So l کا gradient two ہے۔
+So y minus five equals two times x minus five۔ اس سے gives ہوتا ہے y equals two x minus five۔
+یاد رکھیں۔ Flip کریں، sign change کریں، right point لیں۔ پھر مانگی گئی form دیں۔

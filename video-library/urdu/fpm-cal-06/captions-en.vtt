@@ -1,61 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.402
-Two ramps with the same steepness are parallel: equal gradients. So if the tangent at P is parallel to the tangent at A, then d y by d x at P equals d y by d x at A.
+00:00:01.200 --> 00:00:12.225
+Ride a motorbike over a round hill. At each spot, the bike tilts a different amount. That tilt is the gradient, the steepness.
 
-00:00:13.960 --> 00:00:25.784
-Perpendicular means at ninety degrees. A line perpendicular to gradient n has gradient minus one over n. Perpendicular to eight is minus one eighth.
+00:00:12.825 --> 00:00:20.598
+Now someone asks: where on the hill is the tilt exactly this much? You know the steepness, and you hunt for the place.
 
-00:00:26.360 --> 00:00:36.972
-A curve can have the same steepness at more than one point, like A and P here. Setting d y by d x equal to the target gradient finds them all.
+00:00:21.548 --> 00:00:33.748
+A curve's gradient is d y by d x. So put d y by d x equal to the steepness you want. In the exam, you write: d y by d x equals m.
 
-00:00:37.560 --> 00:00:44.604
-So these questions give a gradient, ask you to find the point, then use it for a tangent, a constant or a distance.
+00:00:34.348 --> 00:00:44.127
+Parallel lines have the same gradient. Perpendicular lines meet at a square corner. Then you flip the number and change its sign.
 
-00:00:45.720 --> 00:00:58.429
-Step one: find d y by d x. Step two: work out the target gradient. Parallel: the same. Perpendicular: flip and change the sign.
+00:00:46.877 --> 00:00:51.204
+Copy these. For parallel, the two gradients are equal.
 
-00:00:59.000 --> 00:01:09.089
-Step three: set d y by d x equal to the target and solve. The trap is a square: take both roots, then reject any x you already know.
+00:00:51.804 --> 00:00:57.511
+For perpendicular, the gradient of the normal is minus one over the gradient.
 
-00:01:09.640 --> 00:01:16.079
-Step four: find y from the curve, not from d y by d x. Then finish as asked.
+00:00:58.111 --> 00:01:03.309
+And the quotient rule, for a fraction with x on top and bottom.
 
-00:01:17.200 --> 00:01:38.322
-June twenty twenty five. The curve is y equals seven minus x, over two x plus three, through A, one half, thirteen eighths. It also passes through P, where the tangent is parallel to the tangent at A. Find the tangent at P, in integer form. Seven marks.
+00:01:06.059 --> 00:01:11.701
+Step one. Differentiate the curve, to get d y by d x.
 
-00:01:38.880 --> 00:01:51.520
-The quotient rule gives d y by d x as minus seventeen over two x plus three, squared. The earlier part showed the gradient at A is minus seventeen sixteenths. That is the target.
+00:01:12.301 --> 00:01:17.803
+Step two. Work out the gradient you need: same, or flipped.
 
-00:01:52.080 --> 00:02:02.113
-Set them equal. Minus seventeen over the square equals minus seventeen sixteenths, so the square is sixteen. Two x plus three is plus or minus four.
+00:01:18.403 --> 00:01:23.758
+Step three. Make them equal, and solve for every x.
 
-00:02:02.680 --> 00:02:16.671
-Plus four gives x equals one half. That is A itself, so reject it. Minus four gives x equals minus seven over two: that is P. Taking only plus four just finds A again.
+00:01:24.358 --> 00:01:29.777
+Step four. Find y from the curve itself, then finish what they ask.
 
-00:02:17.240 --> 00:02:27.937
-Find y from the curve. At x equals minus seven over two, the top is ten and a half and the bottom is minus four. So y is minus twenty one eighths.
+00:01:32.527 --> 00:01:44.282
+Exam trap! Something squared equals sixteen. A student takes only four. It can also be minus four.
 
-00:02:28.520 --> 00:02:38.574
-The tangent: y plus twenty one eighths equals minus seventeen sixteenths times x plus seven over two. Multiply by thirty two to clear fractions.
+00:01:44.882 --> 00:01:50.090
+And to find y, use the curve, never d y by d x.
 
-00:02:39.160 --> 00:02:48.834
-Rearrange. Thirty four x plus thirty two y plus two hundred and three equals nought. This explanation is by olevels dot com, not an official mark scheme.
+00:01:52.840 --> 00:02:11.062
+A real exam question, June twenty twenty-five, Paper two. A curve passes through A and P. The tangent at P is parallel to the tangent at A. Find the equation of the tangent at P. Seven marks.
 
-00:02:49.960 --> 00:02:58.367
-A common mistake is taking only the positive square root. Squared equals sixteen means plus or minus four.
+00:02:12.012 --> 00:02:23.266
+The quotient rule gives minus seventeen over two x plus three, squared. At A, x is a half, so the gradient is minus seventeen sixteenths.
 
-00:02:59.480 --> 00:03:24.199
-Now you try, from June twenty twenty five. Curve C is y equals two x squared minus four x plus nine. The line l, y minus eight x plus nine equals nought, is a tangent. The line k is perpendicular to l and is the tangent at x equals p. Find p. Write your answer, then choose Continue to Answer.
+00:02:23.866 --> 00:02:32.298
+Parallel means equal. So the bracket squared is sixteen, and two x plus three is four, or minus four.
 
-00:03:25.320 --> 00:03:36.874
-Rearrange l: y equals eight x minus nine, so its gradient is eight. Line k is perpendicular, so its gradient is minus one eighth.
+00:02:33.248 --> 00:02:44.073
+A half is point A again. So P has x equals minus three point five. From the curve, y is minus twenty one over eight.
 
-00:03:37.440 --> 00:03:48.932
-The curve's gradient is four x minus four. At x equals p it is minus one eighth. So four p is thirty one eighths, and p is thirty one over thirty two.
+00:02:44.673 --> 00:02:52.425
+Now the line through P, with the same gradient. Multiply by thirty two, to clear the fractions.
 
-00:03:49.520 --> 00:03:57.815
-The most common wrong answer sets d y by d x equal to eight. That finds where l touches the curve, not k.
+00:02:53.025 --> 00:03:02.003
+Put everything on one side. Thirty four x, plus thirty two y, plus two hundred and three, equals nought.
 
-00:03:58.400 --> 00:04:06.097
-Remember: derivative, target gradient, set equal and take every root, then y from the curve and finish as asked.
+00:03:02.953 --> 00:03:09.605
+The mark scheme. Equal gradients, solve, find P, then the tangent.
+
+00:03:10.205 --> 00:03:14.078
+Take a moment... and read the mark scheme.
+
+00:03:24.828 --> 00:03:43.040
+Your turn! June twenty twenty-five, Paper one R. The line l is a tangent to curve C. Line k is perpendicular to l, and is the tangent where x equals p. Find p. Five marks.
+
+00:03:43.640 --> 00:03:48.689
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:54.439 --> 00:04:05.498
+Answer. The line is y equals eight x minus nine, so its gradient is eight. Perpendicular to that is minus one eighth.
+
+00:04:06.098 --> 00:04:13.030
+The curve's gradient is four x minus four. Put it equal to minus one eighth.
+
+00:04:13.630 --> 00:04:18.188
+So x is thirty one over thirty two, and that is p.
+
+00:04:18.788 --> 00:04:27.207
+Remember. Find the gradient you need, make d y by d x equal to it. Keep every root.

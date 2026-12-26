@@ -1,11 +1,27 @@
-Idea۔ ایک جیسی steepness والی دو ramps parallel ہیں: gradients برابر۔ تو اگر P پر tangent، A کے tangent کے parallel ہے، تو P پر d y by d x برابر ہے A پر d y by d x کے۔ Perpendicular کا مطلب نوے degrees پر۔ gradient n کی perpendicular line کا gradient minus ایک over n ہوتا ہے۔ آٹھ کی perpendicular کا gradient minus ایک over آٹھ ہے۔ ایک curve کی steepness ایک سے زیادہ points پر ایک جیسی ہو سکتی ہے، جیسے یہاں A اور P۔ d y by d x کو target gradient کے برابر رکھنے سے سب points مل جاتے ہیں۔ تو ان سوالوں میں gradient دیا جاتا ہے، point نکالنا ہوتا ہے، پھر اسے tangent، constant یا distance کے لیے استعمال کرتے ہیں۔
-
-Method۔ Step ایک: d y by d x نکالیں۔ Step دو: target gradient معلوم کریں۔ Parallel: وہی۔ Perpendicular: الٹیں اور sign بدلیں۔ Step تین: d y by d x کو target کے برابر رکھ کر solve کریں۔ جال square ہے: دونوں roots لیں، پھر جو x پہلے سے معلوم ہو اسے reject کریں۔ Step چار: y، curve سے نکالیں، d y by d x سے نہیں۔ پھر جیسا مانگا گیا ہو ختم کریں۔
-
-Worked Example۔ جون دو ہزار پچیس۔ Curve ہے y برابر سات minus x، over دو x plus تین، جو A، ایک over دو، تیرہ over آٹھ سے گزرتی ہے۔ یہ P سے بھی گزرتی ہے، جہاں tangent، A کے tangent کے parallel ہے۔ P پر tangent کی equation integer form میں نکالیں۔ سات marks۔ Quotient rule سے d y by d x ملتا ہے، minus سترہ over، دو x plus تین، squared۔ پچھلے حصے میں دکھایا گیا تھا کہ A پر gradient، minus سترہ over سولہ ہے۔ یہی target ہے۔ دونوں کو برابر رکھیں۔ Minus سترہ over square برابر minus سترہ over سولہ، تو square سولہ ہے۔ دو x plus تین، plus یا minus چار ہے۔ Plus چار سے x برابر ایک over دو ملتا ہے۔ یہ خود A ہے، اس لیے reject کریں۔ Minus چار سے x برابر minus سات over دو ملتا ہے: یہ P ہے۔ صرف plus چار لیں تو دوبارہ A ہی ملتا ہے۔ y، curve سے نکالیں۔ x برابر minus سات over دو پر، top دس اور ایک over دو ہے اور bottom minus چار۔ تو y، minus اکیس over آٹھ ہے۔ Tangent: y plus اکیس over آٹھ برابر minus سترہ over سولہ times، x plus سات over دو۔ Fractions ختم کرنے کے لیے بتیس سے multiply کریں۔ Rearrange کریں۔ چونتیس x plus بتیس y plus دو سو تین برابر صفر۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی صرف positive square root لینا ہے۔ Squared برابر سولہ کا مطلب ہے plus یا minus چار۔
-
-Your Turn۔ اب آپ کوشش کریں، جون دو ہزار پچیس سے۔ Curve C ہے y برابر دو x squared minus چار x plus نو۔ Line l، یعنی y minus آٹھ x plus نو برابر صفر، ایک tangent ہے۔ Line k، l کی perpendicular ہے اور x برابر p پر tangent ہے۔ p نکالیں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ l کو rearrange کریں: y برابر آٹھ x minus نو، اس لیے gradient آٹھ ہے۔ Line k perpendicular ہے، اس لیے اس کا gradient minus ایک over آٹھ ہے۔ Curve کا gradient چار x minus چار ہے۔ x برابر p پر یہ minus ایک over آٹھ ہے۔ تو چار p، اکتیس over آٹھ ہے، اور p برابر اکتیس over بتیس۔ سب سے عام غلط جواب d y by d x کو آٹھ کے برابر رکھتا ہے۔ اس سے وہ جگہ ملتی ہے جہاں l، curve کو چھوتی ہے، k نہیں۔ یاد رکھیں: derivative، target gradient، برابر رکھیں اور ہر root لیں، پھر curve سے y نکالیں اور جیسا مانگا گیا ہو ختم کریں۔
+Motorbike پر ایک گول hill پر چڑھیں۔ ہر جگہ پر bike مختلف مقدار میں tilts ہوتی ہے۔ وہ tilt ہی gradient ہے، یعنی steepness۔
+اب کوئی پوچھے: hill پر where tilt بالکل اتنا ہے؟ Steepness آپ کو پتا ہے، اور place ڈھونڈنی ہے۔
+Curve کا gradient، d y by d x ہے۔ تو d y by d x کو مطلوبہ steepness کے برابر رکھیں۔ Exam میں آپ write کریں: d y by d x equals m.
+Parallel lines کا gradient same ہوتا ہے۔ Perpendicular lines square corner پر ملتی ہیں۔ پھر number کو flip کریں اور sign بدلیں۔
+یہ لکھ لیں۔ For parallel، دونوں gradients برابر۔
+For perpendicular، gradient of the normal، minus one over the gradient ہے۔
+اور quotient rule، اُس fraction کے لیے جس میں اوپر نیچے x ہو۔
+Step one۔ Curve کو differentiate کریں، d y by d x نکالیں۔
+Step two۔ جو gradient چاہیے وہ نکالیں: same، یا flip کیا ہوا۔
+Step three۔ دونوں کو برابر کریں، اور ہر x کے لیے solve کریں۔
+Step four۔ y خود curve سے نکالیں، پھر جو پوچھا ہے وہ مکمل کریں۔
+Exam trap! کسی چیز کا square sixteen ہے۔ Student صرف four takes کرتا ہے۔ یہ minus four بھی، یعنی also، ہو سکتا ہے۔
+اور y کے لیے curve use کریں، d y by d x کبھی نہیں۔
+ایک real exam question، June twenty twenty-five، Paper two۔ ایک curve A اور P سے گزرتا ہے۔ The tangent at P is parallel to the tangent at A. Find the equation of the tangent at P. Seven marks.
+Quotient rule سے minus seventeen over two x plus three, squared ملتا ہے۔ A پر x half ہے، تو gradient minus seventeen sixteenths ہے۔
+Parallel یعنی equal۔ So bracket squared، sixteen ہے، اور two x plus three، four یا minus four۔
+Half تو پھر point A ہی ہے۔ تو P کا x، minus three point five ہے۔ From the curve، y is minus twenty one over eight۔
+اب P سے گزرتی line، same gradient کے ساتھ۔ Fractions ختم کرنے کے لیے thirty two سے Multiply کریں۔
+سب کچھ ایک side پر لائیں۔ Thirty four x, plus thirty two y, plus two hundred and three, equals nought۔
+یہ رہی mark scheme۔ Equal gradients، solve، P نکالیں، پھر tangent۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper one R۔ Line l، curve C کا tangent ہے۔ Line k، l کے perpendicular ہے، اور x equals p پر tangent ہے۔ Find p. Five marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Line ہے y equals eight x minus nine، تو اس کا gradient eight ہے۔ اس کے Perpendicular کا، minus one eighth۔
+Curve کا gradient، four x minus four ہے۔ اسے minus one eighth کے equal رکھیں۔
+So x، thirty one over thirty two ہے، اور یہی p ہے۔
+یاد رکھیں۔ مطلوبہ gradient نکالیں، d y by d x کو اس کے equal کریں۔ ہر root رکھیں۔

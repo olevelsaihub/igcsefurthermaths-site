@@ -1,11 +1,25 @@
-Idea۔ r بدلنے سے can میں metal بدلتا ہے۔ بہت پتلا اور لمبا ہو تو زیادہ لگتا ہے۔ بہت چوڑا اور چپٹا ہو تو پھر زیادہ لگتا ہے۔ بیچ میں ایک سب سے نچلا point ہے، جہاں gradient صفر ہے۔ ایک سو اسّی pi over r کو differentiate کرنے کے لیے پہلے اسے ایک سو اسّی pi times r to the power minus ایک لکھیں۔ r to the power minus ایک کی derivative minus r to the power minus دو ہے۔ Justify کا مطلب ہے evidence دینا۔ صرف صفر gradient کافی نہیں۔ Minimum کے لیے second derivative positive ہونی چاہیے، یا maximum کے لیے negative، اور یہ آپ کو لکھنا ہے۔ تو ان سوالوں میں ایک letter میں formula دیا جاتا ہے۔ وہ value نکالیں جو اسے maximum یا minimum بنائے، اس کا justification دیں، اور کبھی optimum value بھی نکالیں۔
-
-Method۔ Step ایک: negative powers کے ساتھ لکھ کر differentiate کریں۔ Step دو: صفر کے برابر رکھ کر solve کریں۔ صرف معقول جواب رکھیں: length negative نہیں ہوتی۔ Step تین: second derivative نکالیں، value ڈالیں، اور اس کا sign لکھیں۔ جال: justification نہ دینا۔ صرف minimum لکھنے سے marks جاتے ہیں۔ Step چار: optimum value کے لیے unrounded r کو اصل formula میں ڈالیں۔ جلد rounding کرنے سے جواب بدل سکتا ہے۔
-
-Worked Example۔ جنوری دو ہزار بائیس۔ Cylinder کا surface area ہے دو pi r squared، plus ایک سو اسّی pi over r۔ r کو بدلنے کی اجازت ہو تو وہ r نکالیں جس پر S minimum ہو، اور justify کریں۔ پانچ marks۔ Step ایک: differentiate کریں۔ Derivative ہے چار pi r، minus ایک سو اسّی pi r to the power minus دو۔ ایک tempting غلط طریقہ: ایک سو اسّی pi over r کو differentiate کر کے ایک سو اسّی pi لکھ دینا۔ یہ r کو نظرانداز کرتا ہے۔ صحیح derivative ہے minus ایک سو اسّی pi over r squared۔ Step دو: صفر کے برابر رکھیں۔ چار pi r برابر ایک سو اسّی pi over r squared۔ r squared سے multiply کریں، چار pi سے divide کریں: r cubed پینتالیس ہے۔ Cube root تین اعشاریہ پانچ پانچ چھ نو ہے، جو تین significant figures میں تین اعشاریہ پانچ چھ ہے۔ پوری value رکھیں۔ Justify کریں۔ Second derivative ہے چار pi، plus تین سو ساٹھ pi over r cubed۔ r cubed پینتالیس ہو تو یہ بارہ pi ہے۔ Positive، تو minimum۔ Exam answer: r تین اعشاریہ پانچ چھ ہے، اور second derivative بارہ pi positive ہے، اس لیے S minimum ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی r کو جلدی round کر دینا ہے۔ بعد کی working میں تین اعشاریہ پانچ چھ استعمال کرنے سے تیسرا significant figure بدل سکتا ہے۔ پوری value رکھیں۔
-
-Your Turn۔ اب آپ کوشش کریں، جون دو ہزار پچیس سے۔ V ہے pi r times، تین سو پچاس minus r squared۔ r کو بدلنے کی اجازت ہو تو وہ r نکالیں جس پر V maximum ہو، اور justify کریں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ Expand کریں: V ہے تین سو پچاس pi r، minus pi r cubed۔ Derivative ہے تین سو پچاس pi، minus تین pi r squared۔ صفر کے برابر رکھیں: r squared ہے تین سو پچاس over تین۔ تو r دس اعشاریہ آٹھ ہے۔ Second derivative ہے minus چھ pi r، تقریباً minus دو سو چار۔ Negative، تو V maximum ہے۔ سب سے عام غلط جواب second derivative کے بغیر maximum لکھ دیتا ہے۔ صرف بیان دینے سے justification کا mark جاتا ہے۔ یاد رکھیں: differentiate کریں، صفر کے برابر رکھیں، solve کریں، پھر sign کے ساتھ second derivative لکھیں، اور r کو unrounded رکھیں۔
+Cooking oil کا ایک tin can سوچیں۔ Tall پتلے can میں بہت metal لگتا ہے۔ Wide چپٹے can میں بھی بہت لگتا ہے۔ Least metal کس shape میں لگے گا؟
+کتنا metal چاہیے، اس کا graph بنائیں۔ Graph پہلے down جاتا ہے، پھر up۔ نیچے ایک لمحے کے لیے وہ flat ہوتا ہے۔
+Flat یعنی steepness zero ہے۔ Exam میں آپ write کریں: d S by d r equals nought.
+Flat جگہ cup کا bottom بھی ہو سکتی ہے، یا cap کا top بھی۔ اس لیے justify کرنا ہے، یعنی proof دینا۔ Second derivative آپ کو بتاتا ہے۔
+یہ لکھ لیں۔ At a maximum or minimum، first derivative nought ہوتا ہے۔
+Second derivative positive ہو تو minimum۔ Negative ہو تو maximum۔
+Step one۔ Differentiate کریں۔ نیچے والا letter پہلے negative power بنتا ہے۔
+Step two۔ Derivative کو nought کے برابر رکھیں، اور solve کریں۔ Length negative نہیں ہو سکتی۔
+Step three۔ دوبارہ differentiate کریں، اپنی value ڈالیں، اور بتائیں positive ہے یا negative۔
+Step four۔ اگر biggest یا smallest value مانگیں، تو اپنا number پہلے formula میں واپس ڈالیں۔
+Exam trap! Student writes: r is three point five six, so minimum. یہاں کوئی proof نہیں۔ Show کریں second derivative اور اس کا sign۔
+اور جلدی round نہ کریں۔ r کی full value آخری line تک calculator میں رکھیں۔
+ایک real exam question، January twenty twenty-two، Paper one۔ ایک solid cylinder کا surface area S ہے۔ Given that r can vary, use calculus to find r for which S is a minimum, and justify it. Five marks.
+one hundred and eighty pi over r کو negative power میں Write کریں۔ Differentiate کریں، تو four pi r minus one hundred and eighty pi over r squared ملتا ہے۔
+اسے nought رکھیں۔ r squared سے Multiply کریں، four pi سے divide: r cubed، forty five ہے۔ So r is three point five six.
+اب justify کریں۔ دوبارہ Differentiate کریں۔ r cubed forty five ہو، تو یہ twelve pi ہے، تقریباً thirty seven point seven۔ Positive۔
+So S is a minimum.
+یہ رہی mark scheme۔ Differentiate، solve، value، second derivative، پھر conclusion۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper two۔ V is pi r, times, three hundred and fifty minus r squared. Find r for which V is a maximum, and justify it. Five marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ پہلے Multiply out کریں۔ پھر differentiate کریں: three hundred and fifty pi, minus three pi r squared۔
+So r squared، three hundred and fifty over three ہے، اور r ten point eight ہے۔
+The second derivative، minus six pi r ہے۔ وہ negative ہے، تو V maximum ہے۔
+یاد رکھیں۔ Differentiate کریں، nought کے برابر رکھیں، solve کریں۔ پھر second derivative سے justify کریں۔

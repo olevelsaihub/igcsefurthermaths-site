@@ -1,11 +1,24 @@
-Idea۔ Street grid پر ایک دوست تین blocks مشرق اور چار blocks شمال کی طرف چلتا ہے۔ سیدھا راستہ Pythagoras سے پانچ blocks ہے۔ Graph پر دو points کے درمیان length بھی اسی طرح نکلتی ہے۔ Distance formula میں پہلے x کی change کا square، اور y کی change کا square لیتے ہیں، انہیں add کرتے ہیں، پھر square root۔ Change یعنی دوسری value minus پہلی value۔ Exact کا مطلب ہے جواب surd رہے، decimal نہیں۔ Surd وہ square root ہے جو whole number نہ ہو۔ Simplify کرنے کے لیے سب سے بڑا square number باہر نکالیں: root بیس برابر root چار ضرب root پانچ، یعنی دو root پانچ۔ ان سوالوں میں exact length پوچھی جاتی ہے، یا show کرنا ہوتا ہے کہ triangle isosceles ہے۔ Length ایک tool ہے۔ ہمیشہ آخر میں لکھیں کہ lengths کیا prove کرتی ہیں۔
-
-Method۔ Step ایک: دونوں points لکھیں اور change in x اور change in y نکالیں۔ Negatives میں احتیاط کریں: تین minus minus چار برابر سات۔ Step دو: ہر ایک کو square کریں، add کریں، اور square root لیں۔ Step تین: سب سے بڑے square factor سے surd simplify کریں۔ Step چار: اگر lengths کا موازنہ ہو تو انہیں استعمال کریں اور conclusion لکھیں۔ Trap یہ ہے کہ صرف ایک change کو square کیا جائے۔
-
-Worked Example۔ جون دو ہزار انیس۔ A ہے دو، چھ۔ B ہے چھ، آٹھ۔ C ہے چار، دو۔ A B، B C اور A C کی exact length نکالیں۔ چار marks۔ A B: change in x، چھ minus دو، یعنی چار ہے۔ Change in y، آٹھ minus چھ، یعنی دو ہے۔ تو A B برابر square root of سولہ plus چار، یعنی root بیس۔ Root بیس simplest نہیں ہے۔ بیس برابر چار ضرب پانچ، اور چار square ہے۔ تو A B برابر دو root پانچ۔ B C: change in x، چار minus چھ، یعنی minus دو ہے۔ Change in y، دو minus آٹھ، یعنی minus چھ ہے۔ Squares positive ہوتے ہیں: چار plus چھتیس برابر چالیس۔ Root چالیس برابر دو root دس۔ A C: changes دو اور minus چار ہیں۔ چار plus سولہ برابر بیس۔ تو A C بھی دو root پانچ ہے۔ دیکھیں، A B اور A C برابر ہیں۔ ایک tempting غلط راستہ calculator سے چار اعشاریہ چار سات لکھنا ہے۔ سوال exact کہتا ہے، اس لیے decimal سے accuracy mark جاتا ہے۔ جواب دو root پانچ ہی رکھیں۔ تو A B، دو root پانچ ہے، B C، دو root دس ہے، اور A C، دو root پانچ ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی یہ ہے: root of سولہ plus چار کو چار plus دو لکھ دینا۔ یہ root بیس ہے، چھ نہیں۔ ہر حصے کا root الگ الگ نہیں لے سکتے۔
-
-Your Turn۔ اب آپ کریں، جون دو ہزار پچیس سے۔ A ہے تین، دو۔ B ہے آٹھ، تین۔ C ہے چار، سات۔ Show کریں کہ A B C ایک isosceles triangle ہے۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ A B: changes پانچ اور ایک، تو root پچیس plus ایک، یعنی root چھبیس۔ A C: changes ایک اور پانچ، تو root ایک plus پچیس، وہ بھی root چھبیس۔ A B اور A C دونوں root چھبیس ہیں، تو برابر ہیں۔ دو sides برابر ہیں، اس لیے triangle isosceles ہے۔ یہ جملہ وہ conclusion ہے جس پر mark ملتا ہے۔ سب سے عام غلط جواب صرف A B اور B C check کرتا ہے۔ B C، root بتیس ہے، تو student غلط کہتا ہے کہ isosceles نہیں۔ ہر pair of sides check کریں۔ یاد رکھیں: x اور y کی changes، square، add، root، simplify، پھر lengths استعمال کریں اور conclude کریں۔
+Bazaar جاتے ہوئے آپ four blocks across چلتے ہیں۔ پھر two blocks up۔ لیکن bird سیدھی اڑ سکتی ہے۔ وہ straight path کتنا لمبا ہے؟
+دونوں walks اور straight path ایک triangle بناتے ہیں، جس میں square corner ہے۔ تو Pythagoras use کریں۔ ہر walk کو square کریں، پھر add کریں۔ Exam میں آپ write کریں: use Pythagoras with a plus sign.
+Four squared plus two squared, twenty ہے۔ Path، square root of twenty ہے۔ جو square root پورا whole number نہ ہو، وہ surd ہے۔
+Twenty، four times five ہے، اور square root of four، two ہے۔ So square root of twenty equals two root five. یہ exact length ہے، بغیر decimals کے۔
+یہ لکھ لیں۔ The length is the square root of: change in x squared, plus change in y squared.
+Scheme کہتی ہے: use Pythagoras with a plus sign. اور ہر correct length کا ایک accuracy mark ہے۔
+Step one۔ Change in x اور change in y نکالیں۔ Change یعنی minus کرنا۔
+Step two۔ دونوں changes کو square کریں، add کریں، اور square root لیں۔
+Step three۔ Surd کو جتنا ہو سکے simple کریں۔
+Step four۔ اگر question کچھ show کرنے کو کہے، تو اپنی lengths use کریں اور ending words میں لکھیں۔
+Exam trap! Question exact مانگتا ہے۔ Student root twenty calculator میں ڈال کر four point four seven writes کرتا ہے۔ وہ decimal exact not ہے۔
+Scheme کہتی ہے: اگر تینوں lengths decimals ہوں، correct to at least three significant figures، تو آخری accuracy mark چلا جاتا ہے۔
+اور square root کو کبھی split نہ کریں۔ Square root of sixteen plus four، four plus two not ہے۔ پہلے Add کریں، پھر root لیں۔
+ایک real exam question، June twenty nineteen، Paper two۔ Point A کے coordinates two, six ہیں۔ B کے six, eight۔ C کے four, two۔ Find the exact length of A B, B C and A C. Four marks.
+A B سے شروع کریں۔ x میں change، six minus two، یعنی four۔ y میں eight minus six، یعنی two۔ اس substitution پر M mark ملتا ہے۔ So A B is two root five.
+اب B C۔ دونوں changes، minus two اور minus six ہیں۔ Minus number squared، positive ہوتا ہے۔ Four plus thirty six، forty، تو B C is two root ten.
+آخر میں A C۔ یہاں changes، two اور minus four ہیں۔ Four plus sixteen، twenty، تو A C بھی two root five ہے۔
+یہ رہی mark scheme۔ ایک method mark، پھر ہر length کا accuracy mark۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper one۔ A ہے three, two۔ B ہے eight, three۔ C ہے four, seven۔ Show that A B C is an isosceles triangle. Isosceles یعنی دو sides برابر۔ Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ For A B، changes five اور one ہیں، تو A B is root twenty six. For A C، changes one اور five ہیں۔ یہ بھی root twenty six ہے۔
+اب ending لکھیں۔ A B equals A C, hence isosceles. اس ending کے بغیر accuracy mark چلا جاتا ہے۔
+یاد رکھیں۔ Change in x، change in y، square، add، root۔ جواب exact رکھیں، اور آخر میں conclusion لکھیں۔

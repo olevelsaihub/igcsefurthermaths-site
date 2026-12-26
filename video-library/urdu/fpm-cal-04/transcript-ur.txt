@@ -1,11 +1,27 @@
-Idea۔ ایک ball کو string پر گھمائیں، پھر چھوڑ دیں۔ وہ سیدھی line میں اڑتی ہے جو circle کو ایک point پر چھوتی ہے۔ maths میں اس line کو tangent کہتے ہیں۔ Gradient یعنی steepness: x کے ساتھ ایک step چلنے پر y کتنا اوپر جاتا ہے۔ curve کا ہر point پر الگ gradient ہوتا ہے: اس x پر d y by d x۔ tangent کا gradient بھی وہی ہوتا ہے۔ gradient m اور point ہو تو سیدھی line لکھیں: y minus y ایک برابر m times، x minus x ایک۔ ان سوالوں میں tangent کی equation مانگی جاتی ہے، یا یہ کہ وہ کسی axis کو کہاں کاٹتا ہے۔ x-axis پر y صفر ہوتا ہے۔ y-axis پر x صفر ہوتا ہے۔
-
-Method۔ Step ایک: point نکالیں۔ صرف x دیا ہو تو اسے curve میں ڈال کر y نکالیں۔ Step دو: differentiate کریں، پھر x کو d y by d x میں ڈالیں۔ یہی gradient ہے۔ Step تین: لکھیں y minus y ایک برابر m times، x minus x ایک۔ Step چار: جیسا کہا گیا ہو rearrange کریں، یا axis کے لیے y یا x کو صفر کے برابر رکھیں۔ جال: height کو gradient بنا لینا۔ curve سے height ملتی ہے۔ gradient صرف d y by d x سے ملتا ہے۔
-
-Worked Example۔ نومبر دو ہزار بیس۔ Curve C ایک ہے y برابر پانچ e to the power minus دو x، plus چار۔ Curve C دو ہے y برابر e to the power دو x۔ یہ A پر ملتے ہیں۔ C ایک کا A پر tangent، x-axis کو B پر کاٹتا ہے۔ Show کریں کہ B کا x coordinate، ایک over دو times، پانچ plus ln پانچ ہے۔ پانچ marks۔ Step ایک: point۔ Part a میں A نکلتا ہے۔ curves کو برابر رکھیں، u کو e to the power دو x لیں، اور solve کریں: u پانچ ہے۔ تو x برابر ایک over دو ln پانچ، اور y پانچ ہے۔ Step دو: gradient۔ C ایک کو differentiate کریں: minus دس e to the power minus دو x۔ A پر e to the power minus دو x ایک over پانچ ہے، اس لیے gradient minus دو ہے۔ Step تین: tangent۔ y minus پانچ برابر minus دو times، x minus ایک over دو ln پانچ۔ Step چار: B، x-axis پر ہے، اس لیے y صفر ہے۔ Minus پانچ برابر minus دو times bracket، تو bracket پانچ over دو ہے۔ ایک over دو ln پانچ جمع کریں۔ x برابر پانچ over دو plus ایک over دو ln پانچ، یعنی ایک over دو times، پانچ plus ln پانچ۔ یہی printed result ہے۔ ایک tempting غلط طریقہ: A پر height پانچ کو gradient بنا لینا۔ gradient d y by d x ہونا چاہیے، جو minus دو ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی intercept نکالتے وقت sign کی چوک ہے۔ Minus پانچ تقسیم minus دو، positive ہے۔
-
-Your Turn۔ اب آپ کوشش کریں، جنوری دو ہزار بائیس سے۔ Curve ہے y برابر چار root x، اور A ہے نو، بارہ۔ A پر tangent، x-axis کو T پر کاٹتا ہے۔ T نکالیں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ y کو چار x to the power ایک over دو لکھیں۔ derivative دو x to the power minus ایک over دو ہے، یعنی دو over root x۔ x برابر نو پر یہ دو over تین ہے۔ Tangent: y minus بارہ برابر دو over تین times، x minus نو۔ y برابر صفر رکھیں۔ تو x minus نو، minus اٹھارہ ہے، اس لیے x، minus نو ہے۔ T ہے minus نو، صفر۔ سب سے عام غلط جواب minus sign کھو کر ستائیس دیتا ہے۔ لیکن gradient positive ہے، اس لیے T کو A کے بائیں طرف ہونا چاہیے۔ یاد رکھیں: point، d y by d x سے gradient، point سے گزرتی line، پھر axis کے لیے y یا x کو صفر کریں۔
+ایک ball کو Spin کریں، ایک string پر، پھر چھوڑ دیں۔ وہ straight line میں اڑ جاتی ہے۔ یہ line circle کو بس ایک point پر چھوتی ہے۔ اسے کیا کہتے ہیں؟
+Tangent وہ straight line ہے جو curve کو ایک point پر چھوتی ہے۔ وہاں اس کی steepness curve جیسی ہے۔ Steepness کو gradient کہتے ہیں۔
+Curve کو differentiate کریں، پھر x ڈالیں۔ Exam میں آپ write کریں: d y by d x. یہی number m ہے، یعنی gradient.
+پھر straight line کا formula لگائیں۔ y minus y one equals m times, x minus x one. یہاں x one اور y one وہ point ہے جہاں line چھوتی ہے۔
+یہ لکھ لیں۔ First، gradient of the tangent، اس point پر d y by d x ہے۔
+Second، equation of the tangent، جس میں آپ کا point ہو۔
+Meeting the x-axis یعنی y equals zero۔ x-axis نیچے والی سیدھی line ہے۔
+Step one۔ Point نکالیں۔ y چاہیے تو x کو curve میں ڈالیں۔
+Step two۔ Differentiate کریں، اور x ڈال کر m نکالیں۔
+Step three۔ m اور point کو line میں ڈالیں۔
+Step four۔ اگر پوچھے کہ line axis سے کہاں ملتی ہے، تو zero ڈالیں۔
+Exam trap! Point کی y value اس کی height ہے۔ وہ gradient نہیں۔ Gradient تو d y by d x سے آتا ہے۔
+اور Minus signs سنبھالیں۔ Minus five equals minus two times a bracket. تو bracket ہے plus five over two.
+ایک real exam question، November twenty twenty، Paper two۔ Curve ہے y equals five e to the minus two x, plus four۔ اس پر point A کا y equals five ہے۔ The tangent at A meets the x-axis at B. Show that the x coordinate of B is a half of, five plus ln five. Five marks.
+Part a سے point A ملتا ہے۔ اس کا x ہے a half ln five، اور y ہے five۔ Ln آپ کے calculator کا natural log button ہے۔
+Differentiate کریں۔ ملتا ہے minus ten e to the minus two x. یہ پہلا M mark ہے۔
+A پر، e to the minus two x ہے one fifth۔ تو gradient ہے minus two.
+اب tangent۔ y minus five equals minus two, times x minus a half ln five.
+x-axis پر y zero ہے۔ تو minus five equals minus two times the bracket۔ تو bracket ہے five over two۔ Add کریں half ln five، اور بس ہو گیا۔
+یہ رہی mark scheme۔ Differentiate، gradient، line، پھر printed answer۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! January twenty twenty-two، Paper two R۔ y equals four root x۔ A ہے point nine, twelve۔ The tangent to C at A meets the x-axis at T. Find the coordinates of T. Five marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ d y by d x ہے two over root x۔ x equals nine پر، root nine ہے three، تو gradient ہے two thirds.
+Tangent ہے y minus twelve equals two thirds, times x minus nine.
+y equals zero ڈالیں۔ x minus nine ہے minus eighteen۔ So x ہے minus nine، اور T ہے minus nine, zero.
+یاد رکھیں۔ Point، gradient، line۔ اور x-axis پر y ہمیشہ zero ہے۔

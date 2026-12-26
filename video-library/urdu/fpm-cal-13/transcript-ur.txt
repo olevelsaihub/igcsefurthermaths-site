@@ -1,11 +1,25 @@
-Idea۔ ایک smooth curve پر کافی zoom in کریں تو وہ اپنے tangent جیسی لگتی ہے۔ Gradient یعنی rise over run، اس لیے rise تقریباً gradient times run ہے۔ y میں چھوٹی change تقریباً d y by d x times، x میں چھوٹی change ہے۔ Rule: delta y، یعنی y میں چھوٹی change، تقریباً d y by d x times delta x ہے، جو x میں چھوٹی change ہے۔ y برابر x squared کے لیے، x برابر دو پر d y by d x چار ہے۔ x میں صفر اعشاریہ صفر ایک کا step، y میں تقریباً صفر اعشاریہ صفر چار دیتا ہے۔ Percentage change، change تقسیم original، times ایک سو ہے۔ اگر x تین per cent بڑھے، تو x میں چھوٹی change صفر اعشاریہ صفر تین x ہے، تین نہیں۔ تو ان سوالوں میں change یا percentage change کا estimate مانگا جاتا ہے۔ Differentiate کریں، x میں چھوٹی change لکھیں، rule استعمال کریں، اور percentage کے لیے y سے divide کریں۔
-
-Method۔ Step ایک: جس variable میں change ہو رہی ہے اس کے respect میں differentiate کریں۔ Step دو: x میں چھوٹی change کو x کے percentage کے طور پر لکھیں، سادہ number کے طور پر نہیں۔ Step تین: delta y برابر d y by d x times delta x۔ Step چار: percentage کے لیے y سے divide کریں اور ایک سو سے multiply کریں۔ جال: y سے divide کرنا بھول جانا۔
-
-Worked Example۔ نومبر دو ہزار اکیس۔ y برابر x times e to the power minus دو x۔ x کی value تین per cent بڑھتی ہے۔ y میں percentage change کا estimate x کی terms میں، a times b minus c x کی form میں، نکالیں۔ چھ marks۔ Step ایک: product کو differentiate کریں۔ Derivative ہے e to the power minus دو x، plus x times minus دو e to the power minus دو x۔ e to the power minus دو x باہر نکالیں: ایک minus دو x۔ Step دو: تین per cent اضافے کا مطلب ہے delta x صفر اعشاریہ صفر تین x۔ ایک tempting غلط طریقہ: تین لینا۔ وہ تین units ہیں، تین per cent نہیں۔ Step تین: delta y ہے e to the power minus دو x، times ایک minus دو x، times صفر اعشاریہ صفر تین x۔ Step چار: delta y کو y سے divide کریں، اور ایک سو سے multiply کریں۔ x اور e to the power minus دو x دونوں cancel ہو جاتے ہیں۔ صفر اعشاریہ صفر تین times ایک سو، تین ہے۔ Estimate ہے تین times، ایک minus دو x، per cent۔ تو a تین ہے، b ایک ہے، c دو ہے۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ ایک عام غلطی y سے divide کرنا بھول جانا ہے۔ تب آپ کے پاس y میں چھوٹی change ہوتی ہے، percentage change نہیں۔
-
-Your Turn۔ اب آپ کوشش کریں، جون دو ہزار انیس سے۔ ایک circle کا radius تین r اور area A ہے۔ r صفر اعشاریہ صفر پانچ per cent بڑھتا ہے، تو A میں percentage اضافے کا estimate لگائیں۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ Area ہے pi times، تین r squared، یعنی نو pi r squared۔ Differentiate کریں: اٹھارہ pi r۔ r میں چھوٹی change ہے صفر اعشاریہ صفر صفر صفر پانچ r۔ Delta A ہے اٹھارہ pi r times صفر اعشاریہ صفر صفر صفر پانچ r، یعنی صفر اعشاریہ صفر صفر نو pi r squared۔ نو pi r squared سے divide کریں، times ایک سو: صفر اعشاریہ ایک per cent۔ سب سے عام غلط جواب delta r کے لیے صفر اعشاریہ صفر پانچ r لیتا ہے۔ اس سے دس per cent آتا ہے۔ Percentage کو ایک سو سے divide کرنا ضروری ہے۔ یاد رکھیں: differentiate کریں، delta x کو x کے fraction کے طور پر لکھیں، delta y برابر d y by d x times delta x استعمال کریں، پھر y سے divide کریں۔
+ایک مڑتی ہوئی پہاڑی road سوچیں۔ اپنے shoe کے نیچے اس کا ایک چھوٹا سا حصہ دیکھیں۔ وہ ramp کی طرح تقریباً straight لگتا ہے۔
+اس چھوٹی ramp کی steepness، d y by d x ہے۔ تو across میں چھوٹا step، times steepness، آپ کو up میں چھوٹا step دیتا ہے۔
+یہ چھوٹا letter delta یعنی a small change in۔ تو delta x، x میں چھوٹی change ہے۔ Exam میں آپ write کریں: delta y is about d y by d x times delta x.
+آپ کی pocket money three per cent بڑھتی ہے۔ کیا یہ three rupees ہیں؟ نہیں۔ یہ ہر hundred میں سے three ہے۔ So x میں three per cent rise، nought point nought three x ہے۔
+یہ دو lines لکھ لیں۔ پہلی، small change کا rule۔
+دوسری، percentage change۔ Small change کو original سے divide کریں، پھر times one hundred۔
+Step one۔ Differentiate کریں۔ Differentiate یعنی steepness کا rule نکالنا۔
+Step two۔ x میں small change کو x کے حصے کے طور پر لکھیں، صرف number نہیں۔
+Step three۔ Steepness کو x کی small change سے multiply کریں۔
+Step four۔ اگر question percentage مانگے، تو y سے divide کریں اور times one hundred۔
+Exam trap! Rise three per cent ہے، اور student لکھتا ہے delta x equals three۔ وہ پورے three units ہیں، three per cent not۔
+دوسرا trap۔ آپ delta y نکال کر رک جاتے ہیں۔ وہ صرف amount ہے۔ Percentage کے لیے y سے divide کرنا ضروری ہے۔
+ایک real exam question، November twenty twenty-one، Paper two۔ y equals x times e to the minus two x۔ x increases by three per cent. Use calculus to find an estimate for the percentage change in y. Six marks.
+Step one۔ y دو چیزوں کا product ہے، x اور e to the minus two x۔ تو product rule لگائیں۔ e to the minus two x کو common Take کریں، اور one minus two x بچتا ہے۔
+Step two۔ Three per cent rise means delta x، nought point nought three x ہے۔ Step three۔ Multiply کریں۔
+Step four۔ delta y کو y سے Divide کریں، پھر times one hundred۔ x اور e to the minus two x اوپر نیچے cancel ہو جاتے ہیں۔
+Nought point nought three times one hundred، three ہے۔ So change، three times one minus two x per cent ہے۔
+یہ رہی mark scheme۔ Derivative کے three marks، دو method marks، اور آخری accuracy mark۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper one R۔ ایک circle کا radius three r ہے، اور area A۔ r increases by nought point nought five per cent. Estimate the percentage increase in A. Five marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Radius three r ہے، تو پورے کو square کریں۔ area، nine pi r squared ہے۔ Differentiate کریں، تو eighteen pi r ملتا ہے۔
+Nought point nought five per cent means delta r، nought point zero zero zero five r ہے۔ Then delta A، تقریباً d A by d r times delta r ہے۔
+Area سے Divide کریں، times one hundred۔ Estimate، nought point one per cent ہے۔
+یاد رکھیں۔ Differentiate کریں، small change لکھیں، multiply کریں۔ percentage کے لیے original سے divide کریں۔

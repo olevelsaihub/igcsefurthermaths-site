@@ -1,11 +1,27 @@
-Idea۔ دو runners ساتھ شروع کرتے ہیں۔ ایک مستقل رفتار سے دوڑتا ہے، جو graph پر سیدھی line ہے۔ دوسرا تیز ہوتا جاتا ہے، جو curve ہے۔ وہ وہاں برابر ہوتے ہیں جہاں graphs کا ایک مشترک point ہو۔ یہ point of intersection ہے۔ Meeting point پر دونوں equations ایک ساتھ true ہوتی ہیں۔ دونوں y دیتی ہیں، تو دونوں expressions کو برابر کریں۔ یہی simultaneous equations solve کرنا ہے۔ آپ کو quadratic ملتا ہے۔ دو solutions کا مطلب دو points۔ ہر y سیدھی line سے نکالیں، جو آسان ہے، اور ہر x کو اس کے اپنے y کے ساتھ رکھیں۔ سوال کہتا ہے: use algebra to find the coordinates۔ پورا method دکھائیں۔ Graph سے پڑھنے پر کوئی mark نہیں ملتا۔
-
-Method۔ پہلا step: linear equation میں ایک letter کو subject بنائیں، یا y کے دونوں expressions کو equate کریں۔ دوسرا step: rearrange کر کے quadratic equals صفر بنائیں۔ تیسرا step: quadratic solve کریں۔ چوتھا step: ہر x کو linear equation میں رکھ کر y نکالیں۔ پانچواں step: ہر جواب coordinate pair کی شکل میں لکھیں۔ Trap x اور y کی غلط جوڑی بنانا ہے۔ ہمیشہ اسی x سے linear equation کے ذریعے y نکالیں۔
-
-Worked Example۔ جنوری دو ہزار تئیس۔ The curve C has equation y equals f of x، which is آٹھ x squared plus دس x minus تین۔ The straight line l has equation y equals دو x plus تیرہ۔ Use algebra to find the coordinates of the two points of intersection۔ چار marks۔ پہلا step: equate کریں۔ آٹھ x squared، plus دس x، minus تین، equals دو x plus تیرہ۔ Rearrange کریں: آٹھ x squared plus آٹھ x minus سولہ equals صفر۔ آٹھ سے divide کریں: x squared plus x minus دو equals صفر۔ دوسرا step: factorise کریں۔ x plus دو، ضرب x minus ایک، equals صفر۔ تو x منفی دو ہے، یا x ایک ہے۔ تیسرا step: ہر y line سے نکالیں۔ جب x منفی دو ہو تو y، دو times منفی دو plus تیرہ، یعنی نو ہے۔ جب x ایک ہو تو y، دو plus تیرہ، یعنی پندرہ ہے۔ گراف پر یہ دونوں points ہیں۔ Curve پر check کریں: آٹھ times چار، minus بیس، minus تین، نو ہے۔ آٹھ plus دس minus تین پندرہ ہے۔ دونوں فٹ ہیں۔ غلط راستہ جوڑی بدل دینا ہے، یعنی منفی دو، پندرہ۔ Line پر check کریں: دو times منفی دو plus تیرہ نو ہے، پندرہ نہیں۔ تو وہ point line پر نہیں۔ تو points ہیں منفی دو، نو، اور ایک، پندرہ۔ یہ وضاحت olevels dot com کی ہے، یہ official mark scheme نہیں ہے۔
-
-Common Mistake۔ عام غلطی صرف x values دینا ہے۔ سوال coordinates مانگتا ہے۔ منفی دو، نو، اور ایک، پندرہ دیں۔
-
-Your Turn۔ اب آپ کوشش کریں، جون دو ہزار انیس سے۔ Use algebra to solve the equations۔ اپنا جواب لکھیں، پھر Continue to Answer کا بٹن دبائیں۔
-
-Answer۔ دوسری equation میں سے پہلی subtract کریں۔ اس سے x y ختم ہو جاتا ہے: x plus دو y equals سترہ۔ x y equals چھتیس میں substitute کریں۔ سترہ minus دو y، ضرب y، equals چھتیس۔ یہ دو y squared minus سترہ y plus چھتیس equals صفر ہے۔ Factorise کریں: دو y minus نو، ضرب y minus چار۔ تو y نو over دو ہے، یا چار۔ اب ہر x نکالیں۔ جب y نو over دو ہو تو x آٹھ ہے۔ جب y چار ہو تو x نو ہے۔ ایک عام غلط جواب جوڑیاں بدل دیتا ہے، جو fail ہوتا ہے: نو times نو over دو چھتیس نہیں ہے۔ یاد رکھیں: equate یا substitute کریں، quadratic میں rearrange کریں، solve کریں، پھر ہر partner نکالیں اور pairs لکھیں۔
+ایک سیدھی road ایک گول lake track کو کاٹتی ہے۔ دونوں پر ایک cyclist۔ وہ کہاں مل سکتے ہیں؟ صرف جہاں دونوں راستے cross کریں۔
+دو equations دو paths ہیں۔ Meeting point وہ ہے جہاں both ایک ساتھ true ہوں۔ یہ simultaneous equations ہیں، یعنی ایک ہی وقت میں۔
+ایک curve ہے، تو اسے non-linear کہتے ہیں۔ Linear یعنی straight line۔
+دونوں y کے برابر ہیں، تو انہیں آپس میں equal رکھیں۔ اب صرف x بچا۔
+یہ لکھ لیں۔ ایک equation کو Rearrange کر کے x یا y اکیلا کریں۔
+اسے دوسری میں ڈالیں، اور three terms والی quadratic بنائیں۔ Examiners اسے three T Q کہتے ہیں۔
+آخر میں دونوں pairs correct ہوں، اور clear ہو کہ کون سا x کس y کے ساتھ ہے۔
+Step one۔ Substitute کریں، یا دونوں کو equal رکھیں۔
+Step two۔ سب کچھ ایک side پر لا کر quadratic بنائیں۔
+Step three۔ اسے factorise یا formula سے solve کریں۔
+Step four۔ ہر answer کا partner نکالیں، اور pairs میں لکھیں۔
+Exam trap! x پر Stopping۔ Question coordinates مانگتا ہے، تو y بھی چاہیے۔ Coordinates means x اور y ایک ساتھ، brackets میں۔
+اور partners کبھی swap نہ کریں۔ Minus two, fifteen کو line پر check کریں۔ Line nine دیتی ہے، fifteen نہیں۔
+ایک real exam question، January twenty twenty-three، Paper two۔ Curve ہے y equals eight x squared plus ten x minus three۔ Line ہے y equals two x plus thirteen۔ Use algebra to find the coordinates of the two points of intersection. Four marks.
+دونوں کو equal رکھیں، اور سب کچھ left پر لائیں۔ Eight x squared plus eight x minus sixteen equals zero۔
+Divide کریں eight سے۔ x squared plus x minus two۔ یہ factorises ہوتا ہے x plus two, times x minus one میں۔
+So x ہے minus two, یا one۔
+اب ہر x کو line میں ڈالیں۔ Minus two سے nine۔ One سے fifteen۔
+یہ رہی mark scheme۔ Quadratic بنائیں، solve کریں، پھر دونوں points۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty nineteen، Paper two۔ Use algebra to solve the equations۔ x y equals thirty-six۔ اور x y plus x plus two y equals fifty-three۔ Six marks۔
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ x y کی جگہ thirty-six رکھیں۔ So x plus two y equals seventeen۔
+اسے x y equals thirty-six میں ڈالیں، into the equation۔ ملتا ہے two y squared minus seventeen y plus thirty-six equals zero۔
+Factorise کریں۔ Two y minus nine, times y minus four۔ تو y ہے nine over two, یا four۔
+اب partners۔ جب y, nine over two ہو، x eight ہے۔ جب y four ہو، x nine ہے۔
+یاد رکھیں۔ Substitute کریں، quadratic بنائیں، solve کریں، پھر matching pairs لکھیں۔

@@ -1,61 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:17.836
-Two runners start together. One runs at a steady speed, a straight line on a graph. The other speeds up, a curve. They are level where the graphs share a point. That is a point of intersection.
+00:00:01.200 --> 00:00:12.187
+A straight road cuts across a round lake track. A cyclist on each one. Where can they meet? Only where the two paths cross.
 
-00:00:18.400 --> 00:00:29.249
-At a meeting point both equations are true together. Both give y, so make the two expressions equal. This is solving simultaneous equations.
+00:00:13.137 --> 00:00:24.014
+Two equations are two paths. A meeting point makes both true at once. These are simultaneous equations, meaning at the same time.
 
-00:00:29.800 --> 00:00:40.442
-You get a quadratic. Two solutions mean two points. Find each y from the straight line, which is simpler, and keep each x with its own y.
+00:00:24.614 --> 00:00:30.369
+One is a curve, so this is called non-linear. Linear means a straight line.
 
-00:00:41.000 --> 00:00:49.701
-The question says use algebra to find the coordinates. Show the full method. Reading from a graph earns nothing.
+00:00:30.969 --> 00:00:37.064
+Both are equal to y, so set them equal to each other. Now there is only x.
 
-00:00:50.840 --> 00:01:03.010
-Step one: make one letter the subject of the linear equation, or equate the two expressions for y. Step two: rearrange to a quadratic equal to zero.
+00:00:39.814 --> 00:00:45.581
+Copy these. Rearrange one equation to get x or y alone.
 
-00:01:03.600 --> 00:01:14.935
-Step three: solve the quadratic. Step four: put each x into the linear equation to find y. Step five: write each answer as a coordinate pair.
+00:00:46.181 --> 00:00:53.764
+Put it into the other one, and get a quadratic with three terms. Examiners call that a three T Q.
 
-00:01:15.520 --> 00:01:22.249
-The trap is pairing x and y wrongly. Always find y from the same x using the linear equation.
+00:00:54.364 --> 00:01:00.416
+At the end, both pairs must be correct, and it must be clear which x goes with which y.
 
-00:01:23.360 --> 00:01:45.187
-January twenty twenty three. The curve C has equation y equals f of x, which is eight x squared plus ten x minus three. The straight line l has equation y equals two x plus thirteen. Use algebra to find the coordinates of the two points of intersection. Four marks.
+00:01:03.166 --> 00:01:07.601
+Step one. Substitute, or set them equal.
 
-00:01:45.760 --> 00:02:02.203
-Step one: equate. Eight x squared, plus ten x, minus three, equals two x plus thirteen. Rearrange: eight x squared plus eight x minus sixteen equals zero. Divide by eight: x squared plus x minus two equals zero.
+00:01:08.201 --> 00:01:12.930
+Step two. Bring everything to one side to make a quadratic.
 
-00:02:02.760 --> 00:02:11.113
-Step two: factorise. x plus two, times x minus one, equals zero. So x is minus two, or x is one.
+00:01:13.530 --> 00:01:18.188
+Step three. Solve it by factorising or with the formula.
 
-00:02:11.680 --> 00:02:23.164
-Step three: find each y from the line. When x is minus two, y is two times minus two plus thirteen, which is nine. When x is one, y is two plus thirteen, which is fifteen.
+00:01:18.788 --> 00:01:24.017
+Step four. Find the partner of each answer, and write them in pairs.
 
-00:02:23.720 --> 00:02:35.461
-Here are the two points on the graph. Check on the curve: eight times four, minus twenty, minus three, is nine. Eight plus ten minus three is fifteen. Both fit.
+00:01:26.767 --> 00:01:38.141
+Exam trap! Stopping at x. The question asks for coordinates, so you need y as well. Coordinates means x and y together, written in brackets.
 
-00:02:36.040 --> 00:02:46.743
-A tempting wrong route is to swap the pairing, giving minus two, fifteen. Check it on the line: two times minus two plus thirteen is nine, not fifteen. So that point is not on the line.
+00:01:38.741 --> 00:01:47.808
+And never swap partners. Check minus two, fifteen on the line. It gives nine, not fifteen.
 
-00:02:47.320 --> 00:02:54.183
-So the points are minus two, nine and one, fifteen. This explanation is by olevels dot com, not an official mark scheme.
+00:01:50.558 --> 00:02:15.934
+A real exam question, January twenty twenty-three, Paper two. The curve is y equals eight x squared plus ten x minus three. The line is y equals two x plus thirteen. Use algebra to find the coordinates of the two points of intersection. Four marks.
 
-00:02:55.320 --> 00:03:04.820
-A common mistake is to give only the x values. The question asks for coordinates. Give minus two, nine, and one, fifteen.
+00:02:16.884 --> 00:02:26.138
+Set them equal, and bring everything to the left. Eight x squared plus eight x minus sixteen equals zero.
 
-00:03:05.960 --> 00:03:17.329
-Now you try, from June twenty nineteen. Use algebra to solve the equations. Write your answer, then choose Continue to Answer.
+00:02:26.738 --> 00:02:37.258
+Divide by eight. x squared plus x minus two. It factorises to x plus two, times x minus one.
 
-00:03:18.440 --> 00:03:26.772
-Subtract the first equation from the second. That removes x y: x plus two y equals seventeen.
+00:02:37.858 --> 00:02:40.594
+So x is minus two, or one.
 
-00:03:27.360 --> 00:03:45.364
-Substitute into x y equals thirty six. Seventeen minus two y, times y, equals thirty six. That is two y squared minus seventeen y plus thirty six equals zero. Factorise: two y minus nine, times y minus four. So y is nine over two, or four.
+00:02:41.544 --> 00:02:47.680
+Now put each x into the line. Minus two gives nine. One gives fifteen.
 
-00:03:45.920 --> 00:03:59.987
-Now find each x. When y is nine over two, x is eight. When y is four, x is nine. A common wrong answer swaps the pairs, which fails: nine times nine over two is not thirty six.
+00:02:48.630 --> 00:02:54.439
+The mark scheme. Make the quadratic, solve it, then both points.
 
-00:04:00.560 --> 00:04:07.495
-Remember: equate or substitute, rearrange to a quadratic, solve, then find each partner and write pairs.
+00:02:55.039 --> 00:02:58.913
+Take a moment... and read the mark scheme.
+
+00:03:09.663 --> 00:03:25.821
+Your turn! June twenty nineteen, Paper two. Use algebra to solve the equations. x y equals thirty-six. And x y plus x plus two y equals fifty-three. Six marks.
+
+00:03:26.421 --> 00:03:31.470
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:37.220 --> 00:03:44.677
+Answer. Put thirty-six in place of x y. So x plus two y equals seventeen.
+
+00:03:45.277 --> 00:03:56.777
+Put that into x y equals thirty-six. You get two y squared minus seventeen y plus thirty-six equals zero.
+
+00:03:57.377 --> 00:04:06.331
+Factorise. Two y minus nine, times y minus four. So y is nine over two, or four.
+
+00:04:07.281 --> 00:04:15.557
+Now the partners. When y is nine over two, x is eight. When y is four, x is nine.
+
+00:04:16.157 --> 00:04:23.482
+Remember. Substitute, make a quadratic, solve, then write matching pairs.

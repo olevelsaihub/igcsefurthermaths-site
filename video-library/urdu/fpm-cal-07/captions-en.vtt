@@ -1,55 +1,85 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.752
-A curve can have letters like p and q standing for numbers you must find. Each clue gives one equation, so two letters need two clues.
+00:00:01.200 --> 00:00:11.460
+A shopkeeper says, I bought some pens, but I will not tell you the price. He gives you clues. Can you work the price out?
 
-00:00:12.320 --> 00:00:24.179
-A stationary point is where the curve is flat for a moment: the top of a hill or the bottom of a valley. The gradient is zero there. So d y by d x equals nought at that x.
+00:00:12.060 --> 00:00:22.924
+In maths the hidden numbers get letters, like p and q. Each clue gives you one equation. Two letters need two clues.
 
-00:00:24.760 --> 00:00:36.178
-A point on the curve is another clue. If the curve passes through three, minus five, then putting x equals three must give y equals minus five. That is a second equation.
+00:00:23.874 --> 00:00:35.097
+Picture a hill. At the very top you go neither up nor down. That spot is a stationary point. There the gradient, the steepness, is zero.
 
-00:00:36.760 --> 00:00:45.582
-So this type asks for the values of letters in a curve. Read each clue, decide whether it is a gradient or a point, and write one equation for each.
+00:00:35.697 --> 00:00:46.027
+A second kind of clue is a point the curve passes through. Its x and y must fit the curve. So the point goes into y.
 
-00:00:46.720 --> 00:00:59.928
-Step one: differentiate, keeping the letters. Step two: put the given x into d y by d x and set it equal to the known gradient, which is zero for a stationary point.
+00:00:48.777 --> 00:00:54.467
+Copy these. At a stationary point, d y by d x equals zero.
 
-00:01:00.480 --> 00:01:14.050
-Step three: put the known point into the curve. Step four: solve the equations. The trap is putting the point's coordinates into d y by d x, or setting y to zero instead of d y by d x.
+00:00:55.067 --> 00:01:00.046
+A known gradient means d y by d x equals that number.
 
-00:01:15.160 --> 00:01:33.923
-A real question from November twenty twenty one. The curve y equals two x squared plus p x plus q has a stationary point at three, minus five. p and q are integers. Show that p is minus twelve, and find q. Four marks.
+00:01:00.646 --> 00:01:06.808
+A point on the curve means you substitute into y. Substitute means put the numbers in.
 
-00:01:34.480 --> 00:01:46.620
-Step one: differentiate, treating p and q as constants. The derivative of two x squared is four x. The derivative of p x is p. The derivative of q is nought.
+00:01:07.408 --> 00:01:13.975
+And a star in the mark scheme means the answer is printed in the question, so show every step.
 
-00:01:47.200 --> 00:02:00.506
-Step two: the gradient clue. Stationary at x equals three, so d y by d x is zero there. Four times three plus p equals nought. So p is minus twelve, as required.
+00:01:16.725 --> 00:01:21.899
+Step one. Differentiate the curve, and keep the letters.
 
-00:02:01.080 --> 00:02:11.688
-A tempting wrong route is to say the gradient is minus five, because the point is three, minus five. But minus five is the height. The gradient is zero.
+00:01:22.499 --> 00:01:29.016
+Step two. Put the x value into d y by d x, and set it equal to the gradient.
 
-00:02:12.240 --> 00:02:20.361
-Step three: the point clue. Put x equals three and y equals minus five into the curve, using p equals minus twelve.
+00:01:29.616 --> 00:01:32.684
+Step three. Put the point into the curve.
 
-00:02:20.920 --> 00:02:32.696
-Eighteen minus thirty six is minus eighteen. So minus five equals minus eighteen plus q, and q is thirteen. This explanation is by olevels dot com, not an official mark scheme.
+00:01:33.284 --> 00:01:38.971
+Step four. Solve the equations, and write each letter clearly.
 
-00:02:33.800 --> 00:02:46.293
-A common mistake is putting the point's coordinates into d y by d x instead of into the curve. The gradient clue uses d y by d x. The point clue uses y.
+00:01:41.721 --> 00:01:55.280
+Exam trap! The point is three, minus five. A student sets the gradient equal to minus five. But minus five is the height, not the steepness.
 
-00:02:47.400 --> 00:03:06.494
-Now you try, from June twenty twenty one. The curve is y equals a x minus three, over x plus five. The gradient where x is two is eighteen forty ninths. Show that a is three. Write your answer, then choose Continue to Answer.
+00:01:55.880 --> 00:01:59.116
+The point is stationary, so the gradient is zero.
 
-00:03:07.600 --> 00:03:19.494
-Quotient rule. The bottom times a, minus the top times one, over the bottom squared. That simplifies to five a plus three, over x plus five, squared.
+00:01:59.716 --> 00:02:06.261
+And do not set y to zero. Stationary means d y by d x is zero.
 
-00:03:20.080 --> 00:03:31.767
-At x equals two, the bottom is seven squared, which is forty nine. So five a plus three, over forty nine, equals eighteen over forty nine. Five a plus three is eighteen, so a is three.
+00:02:09.011 --> 00:02:33.246
+A real exam question, November twenty twenty-one, Paper two. y equals two x squared plus p x plus q, where p and q are integers. The curve has a stationary point at three, minus five. Show that p equals minus twelve, and find q. Four marks.
 
-00:03:32.320 --> 00:03:42.603
-The most common wrong answer sets y equal to eighteen forty ninths. But that number is a gradient, not a height. The clue belongs in d y by d x.
+00:02:34.196 --> 00:02:46.031
+Differentiate. Two x squared becomes four x. p x becomes p. q has no x, so it disappears. This earns a method mark.
 
-00:03:43.160 --> 00:03:51.160
-Remember: differentiate with the letters, use the gradient clue in d y by d x, use a point clue in y, then solve.
+00:02:46.631 --> 00:02:56.968
+Stationary at x equals three, so four times three plus p equals zero. So p is minus twelve, exactly as printed.
+
+00:02:57.918 --> 00:03:03.867
+Now the point. Put in x equals three, and y equals minus five.
+
+00:03:04.467 --> 00:03:16.281
+Two times nine is eighteen. Twelve times three is thirty-six. So minus five equals minus eighteen plus q, and q is thirteen.
+
+00:03:17.231 --> 00:03:26.039
+The mark scheme. Method marks for differentiating, for the gradient and for the point. Then accuracy for q.
+
+00:03:26.639 --> 00:03:30.512
+Take a moment... and read the mark scheme.
+
+00:03:41.262 --> 00:03:59.525
+Your turn! June twenty twenty-one, Paper one. y equals a x minus three, over x plus five. The gradient where x equals two is eighteen over forty-nine. Show that a equals three. Three marks.
+
+00:04:00.125 --> 00:04:05.174
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:04:10.924 --> 00:04:23.641
+Answer. Use the quotient rule, the rule for a fraction. Bottom times a, take away top times one, over bottom squared. That gives five a plus three on top.
+
+00:04:24.241 --> 00:04:29.262
+When x equals two, the bottom is seven squared, forty-nine.
+
+00:04:29.862 --> 00:04:36.893
+The bottoms match, so five a plus three equals eighteen. So a equals three.
+
+00:04:37.843 --> 00:04:46.324
+Remember. Gradient clues go into d y by d x. Point clues go into y. Then solve.

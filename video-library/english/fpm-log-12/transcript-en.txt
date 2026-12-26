@@ -1,11 +1,27 @@
-Idea. Two clues, two mystery numbers: x plus y is ten, and x minus y is two. Simultaneous equations are two equations true at the same time. We find the x and y that fit both. Here the clues hide in powers or logs. The number e is about two point seven one eight. L N is the log to base e. L N of e to the k is k, so they undo each other. The plan: turn each equation into ordinary algebra. Match powers, or undo the log. Then you have a normal pair of equations. Then substitute. Make one letter the subject of one equation. Put it into the other. One unknown is left to solve. So you solve two equations with powers or logs for x and y. Then check every log has a positive number inside.
-
-Method. Step one: turn each equation into ordinary algebra. Step two: make one unknown, or one exponential like e to the two y, the subject. Step three: substitute and solve. Step four: find the other unknown. Step five: check the logs, and round only at the end. The trap: e to the two y plus one is e to the two y times e, not plus e.
-
-Worked example. January twenty twenty three. Solve these simultaneous equations to two decimal places: e to the two y minus x plus two equals zero, and L N of x plus three, minus two y, minus one, equals zero. Eight marks. Step one: from the first equation, e to the two y equals x minus two. Treat e to the two y as one unknown. Step two: in the second, L N of x plus three equals two y plus one. Undo L N with e: x plus three equals e to the two y plus one, which is e times e to the two y. Step three: substitute x minus two for e to the two y. We get x plus three equals e times x minus two. A tempting wrong route is adding the two equations. Nothing cancels, as x and y sit in different kinds of terms. Step four: collect x terms. Two e plus three equals x times e minus one. So x is two e plus three over e minus one, which is four point nine one. Step five: e to the two y is x minus two, about two point nine one. So y is half of its L N: nought point five three. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is writing x plus three as e to the two y plus e. Adding powers means multiplying: e to the two y times e.
-
-Your turn. Now you try, from November twenty twenty. Use algebra to solve these equations for x and y. Write your answer, then choose Continue to Answer.
-
-Answer. Write everything as powers of two. Sixteen is two to the four, eight is two cubed, a quarter is two to the minus two. Dividing subtracts powers: four x minus three y equals minus two. Second equation: four is two squared and sixteen is two to the four. Multiplying adds powers: two x plus y equals four. Substitute y equals four minus two x. Four x minus twelve plus six x equals minus two. Ten x equals ten, so x is one and y is two. The most common wrong answer divides the powers instead of subtracting them. Two to the four x, over two to the three y, is two to the power four x minus three y. Remember: same base or undo the log, make ordinary equations, substitute, then find the other letter.
+At the school canteen, a samosa and a juice together cost some money. If you only know the total, can you find each price?
+No. You need two clues. Two equations that are true together are called simultaneous equations.
+In the exam, the clues hide inside powers and logs. So first we make them into ordinary equations. If the bases match, the powers match.
+A log asks what power. To remove it, the base is raised to the number on the other side.
+Copy these. Dividing powers of the same base means taking the powers away.
+A square root is a power of a half, so it comes out as a half times the log.
+And a log of two, base four, is a half.
+Step one. Write the power equation with one base, then match the powers.
+Step two. Remove the logs from the other equation.
+Step three. Make one letter the subject, and put it into the other equation.
+Step four. Solve, then give your answers in pairs. Each x has its own y.
+Exam trap! Dividing powers does not mean dividing the little numbers. You take them away.
+Also, keep an eye on the logs. You can only take the log of a number bigger than zero.
+A real exam question, January twenty twenty-three, Paper two R. Nine to the three y, over twenty seven to the x minus two, equals two hundred and forty three. Log ten of the square root of six x y, equals log four of two. Solve the simultaneous equations. Nine marks.
+First equation. Everything is a power of three. Nine to the three y is three to the six y. And two hundred and forty three is three to the five.
+So we get a simple line: three x minus six y minus one equals zero.
+Second equation. Log four of two is a half. The square root also gives a half, so the halves cancel. Log ten of six x y is one, so six x y is ten.
+Substitute. From the line, six y is three x minus one. So x times that equals ten. That gives a quadratic.
+Factorise. x is two, or minus five thirds. Then y is five sixths, or minus one.
+Here is the mark scheme. Nine marks, step by step, ending in two pairs.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty, Paper one R. Sixteen to the x, over eight to the y, equals a quarter. Four to the x, times two to the y, equals sixteen. Find x and y. Seven marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Write everything as a power of two. The first equation gives four x minus three y equals minus two.
+In the second, multiplying adds the powers. So two x plus y equals four.
+Substitute y equals four minus two x. Ten x equals ten. So x is one, and y is two.
+Remember. One base, remove the logs, substitute. And always give your answers in pairs.
